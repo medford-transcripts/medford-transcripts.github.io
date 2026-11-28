@@ -1,22 +1,22 @@
 {
  "committee": "CC Community Development Board",
  "provider": "gemini",
- "model": "gemini-3.6-flash",
+ "model": "gemini-3-flash-preview",
  "model_requested": "gemini",
- "generated_at": "2026-11-15T10:10:29Z",
- "sources_sha": "677d3a63a46ac14f",
- "n_meetings": 111,
+ "generated_at": "2026-11-28T20:07:30Z",
+ "sources_sha": "afafc969bf6a69fc",
+ "n_meetings": 116,
  "period_style": "term",
  "span": [
   "2020-07-16",
-  "2026-10-07"
+  "2026-11-18"
  ],
- "overview": "The Medford Community Development Board is a municipal board responsible for evaluating proposed zoning ordinance amendments, conducting site plan reviews, and issuing decisions on special permits, subdivisions, and Approval Not Required plans. The board also reviews local planning documents, including the city's Comprehensive Plan and Community Development Block Grant reports. Across 111 recorded meetings convened between July 2020 and October 2026, the board guided major land-use updates, campus developments, commercial projects, and neighborhood overlay districts. At its most recent meeting, the board approved a site plan modification for a commercial project on Mystic Avenue and reviewed draft proposals for citywide zoning cleanup amendments regarding formatting, height definitions, and development incentives.",
+ "overview": "The Medford Community Development Board is the city's primary planning and development review body, responsible for zoning amendments, site plan reviews, and subdivision oversight. Since meeting began in July 2020, the board has transitioned from evaluating individual commercial developments to executing a comprehensive, multi-year recodification of the city's zoning ordinances. Its work includes managing the city’s Community Development Block Grant (CDBG) program and reviewing large-scale institutional expansions, particularly those involving Tufts University. As of November 2026, the board is finalizing a district-by-district zoning rollout and has recommended that the City Council prioritize the creation of a new institutional district for the Tufts campus.",
  "threads": [
   {
-   "name": "Comprehensive zoning recodification and reform",
+   "name": "Zoning Recodification and Technical Cleanup",
    "status": "ongoing",
-   "summary": "The board initiated formal reviews of citywide zoning recodification proposals to update legacy land-use regulations and definitions. Following public hearings and text adjustments, the board recommended approval of a comprehensive recodification package to the City Council. The city subsequently engaged consultants for an extended multi-year effort to align zoning districts with the Comprehensive Plan. Throughout this process, the board held public sessions regarding performance standards, use tables, parking minimums, and green score ecological requirements. Most recently, the board reviewed draft cleanup amendments to standardize formatting and consolidate citywide development incentives.",
+   "summary": "Beginning in 2020, the board initiated a long-term project to modernize the city’s 1965 zoning ordinance, led by consultant Mark Bobrowski and Planning Director Alicia Hunt. Early efforts focused on a comprehensive overhaul of general provisions, dimensional regulations, and use tables to bring the code in line with current state statutes. In late 2023, the board announced a new 18-month project to align all local ordinances with the city's comprehensive plan. Recent work in 2026 has focused on a series of 'zoning cleanups' to standardize formatting, update citywide height definitions, and consolidate developer incentive tables.",
    "citations": [
     {
      "video_id": "8oEn2KkMIiU",
@@ -55,300 +55,63 @@
      "label": "M43#5"
     },
     {
-     "video_id": "oM84wx0fXIk",
-     "t": 4308,
-     "date": "2024-10-30",
-     "base": "2025-06-26_oM84wx0fXIk",
-     "meeting_title": "Community Development Board 10-30-24",
-     "title": "Zoning Updates Status Report",
-     "label": "M60#3"
-    },
-    {
-     "video_id": "-2bR_RbuznY",
-     "t": 6046,
-     "date": "2025-02-05",
-     "base": "2025-06-26_-2bR_RbuznY",
-     "meeting_title": "Community Development Board 02-05-25",
-     "title": "Green Score Zoning Amendment Recommendation",
-     "label": "M68#4"
-    },
-    {
-     "video_id": "CAS00002557",
-     "t": 1189,
-     "date": "2026-10-07",
-     "base": "2026-10-08_CAS00002557",
-     "meeting_title": "Community Development Board 10/07/26",
-     "title": "Zoning Cleanup Draft Amendments",
-     "label": "M111#2"
+     "video_id": "CAS00002590",
+     "t": 92,
+     "date": "2026-11-04",
+     "base": "2026-11-05_CAS00002590",
+     "meeting_title": "Community Development Board 11/04/26",
+     "title": "Discussion of Zoning Cleanup Draft Amendment",
+     "label": "M115#1"
     }
    ]
   },
   {
-   "name": "Medford Square zoning and redevelopment",
-   "status": "ongoing",
-   "summary": "The board regularly considered site plans and zoning initiatives affecting Medford Square. Early work included site plan review recommendations for historic building renovations along Salem Street and monitoring city planning initiatives for municipal land. The board later held public information sessions and joint hearings with the City Council to establish a dedicated Medford Square mixed-use district. The board also recommended approval of the City Hall Overlay District to enable the Transom mixed-use redevelopment project on municipal parking lots. After refining sub-district boundaries, height limits, and historic preservation incentives, the board recommended adoption of the Medford Square District Zoning Amendment.",
-   "citations": [
-    {
-     "video_id": "r8QPRIQzk4U",
-     "t": 11835,
-     "date": "2020-08-20",
-     "base": "2025-06-26_r8QPRIQzk4U",
-     "meeting_title": "Community Development Board 08-20-20",
-     "title": "30-36 Salem Street Site Plan Review",
-     "label": "M02#5"
-    },
-    {
-     "video_id": "Qf7XgUqJFIM",
-     "t": 1145,
-     "date": "2024-08-21",
-     "base": "2025-06-26_Qf7XgUqJFIM",
-     "meeting_title": "Community Development Board 08-21-24",
-     "title": "Zoning Overhaul and City Planning Updates",
-     "label": "M57#2"
-    },
-    {
-     "video_id": "EO-vAhUJAKo",
-     "t": 589,
-     "date": "2025-05-08",
-     "base": "2025-06-26_EO-vAhUJAKo",
-     "meeting_title": "Zoning Q&A/Info Session - Medford Square 05-08-25",
-     "title": "Medford Square Zoning Framework",
-     "label": "M76#3"
-    },
-    {
-     "video_id": "xl-rVBoybgA",
-     "t": 872,
-     "date": "2026-01-21",
-     "base": "2026-01-22_xl-rVBoybgA",
-     "meeting_title": "Special Joint Meeting of the Medford City Council and Community Development Board 01-21-26",
-     "title": "Paper 26-023: Proposed Amendments to Medford Zoning Ordinance - Medford Square",
-     "label": "M86#2"
-    },
-    {
-     "video_id": "9XhnRoIfu_I",
-     "t": 1672,
-     "date": "2026-03-31",
-     "base": "2026-03-31_9XhnRoIfu_I",
-     "meeting_title": "City Council and Community Development Board Special Joint Meeting 03-31-26",
-     "title": "Public Hearing: City Hall Overlay District/Transom Project (Paper 26058)",
-     "label": "M95#3"
-    },
-    {
-     "video_id": "CAS00002385",
-     "t": 6660,
-     "date": "2026-04-15",
-     "base": "2026-04-16_CAS00002385",
-     "meeting_title": "Community Development Board 04/15/26",
-     "title": "Medford Square District Zoning Amendment",
-     "label": "M96#3"
-    }
-   ]
-  },
-  {
-   "name": "Boston Avenue corridor zoning and developments",
+   "name": "The Comprehensive Plan",
    "status": "settled",
-   "summary": "The board managed commercial laboratory additions, mixed-use proposals, and rezoning along the Boston Avenue corridor. Initial reviews included downsized research additions at 200 Boston Avenue and recommended zoning map changes to Office 2 districts. As part of broader zoning reform, the City Council referred the Boston Avenue Neighborhood Corridor District proposal to the board for review. Across several joint hearings and working sessions, the board evaluated height limits, sub-district boundaries, sidewalk standards, and rules for private student housing. The board finalized its work on the corridor by submitting its formal recommendation on the district zoning amendment to the City Council.",
-   "citations": [
-    {
-     "video_id": "jBTv0vMcUC8",
-     "t": 4727,
-     "date": "2021-07-21",
-     "base": "2025-06-26_jBTv0vMcUC8",
-     "meeting_title": "Community Development Board 07-21-21",
-     "title": "Site Plan Review Recommendation: 200 Boston Avenue",
-     "label": "M05#4"
-    },
-    {
-     "video_id": "BjCn4D5TbjU",
-     "t": 290,
-     "date": "2022-07-14",
-     "base": "2025-06-26_BjCn4D5TbjU",
-     "meeting_title": "Community Development Board 07-14-22",
-     "title": "Public Hearing: Boston Avenue and North Street Rezoning",
-     "label": "M16#2"
-    },
-    {
-     "video_id": "39QZXkKLDII",
-     "t": 3054,
-     "date": "2023-05-17",
-     "base": "2025-06-26_39QZXkKLDII",
-     "meeting_title": "Community Development Board 05-17-23",
-     "title": "200 Boston Ave Site Plan Review and Dimensional Special Permit",
-     "label": "M31#3"
-    },
-    {
-     "video_id": "UXjoTYnBHEI",
-     "t": 869,
-     "date": "2026-05-13",
-     "base": "2026-05-13_UXjoTYnBHEI",
-     "meeting_title": "Joint Meeting of the Medford City Council and Community Development Board 05-13-26",
-     "title": "Boston Avenue Neighborhood Corridor District Zoning (Paper 26093)",
-     "label": "M98#1"
-    },
-    {
-     "video_id": "P8rHfRVDKLQ",
-     "t": 11101,
-     "date": "2026-06-24",
-     "base": "2026-06-24_P8rHfRVDKLQ",
-     "meeting_title": "Joint Meeting of the City Council and Community Development Board 06-24-26",
-     "title": "Approval of BA3 Height Limits",
-     "label": "M105#7"
-    },
-    {
-     "video_id": "TSZw6HVZ9Dk",
-     "t": 3330,
-     "date": "2026-09-02",
-     "base": "2026-09-07_TSZw6HVZ9Dk",
-     "meeting_title": "Community Development Board 09-02-26",
-     "title": "Boston Avenue Neighborhood Corridor District Zoning",
-     "label": "M108#2"
-    }
-   ]
-  },
-  {
-   "name": "Mystic Avenue corridor development and zoning",
-   "status": "ongoing",
-   "summary": "Development along Mystic Avenue encompassed site plan reviews for retail dispensaries, commercial reuse, and life science facilities. The board reviewed and approved site plans for projects such as the Great American Beer Hall and the Herb Chambers Toyota redevelopment. It also considered Planned Development District proposals for speculative biotech buildings and denied a car wash permit based on corridor planning goals. The board recommended the creation of a specialized Mystic Avenue Corridor District to encourage walkable, mixed-use development. Ongoing oversight continued with recent site plan modifications approved for commercial properties along the avenue.",
-   "citations": [
-    {
-     "video_id": "4i_C-C_jjiM",
-     "t": 3713,
-     "date": "2022-08-18",
-     "base": "2025-06-26_4i_C-C_jjiM",
-     "meeting_title": "Community Development Board 08-18-22",
-     "title": "162 Mystic Avenue Site Plan Review",
-     "label": "M17#2"
-    },
-    {
-     "video_id": "eytfxLwMk5s",
-     "t": 103,
-     "date": "2022-10-26",
-     "base": "2025-06-26_eytfxLwMk5s",
-     "meeting_title": "Community Development Board 10-26-22",
-     "title": "142 Mystic Avenue Site Plan Review",
-     "label": "M21#1"
-    },
-    {
-     "video_id": "R6eVZD_7YLY",
-     "t": 162,
-     "date": "2023-09-20",
-     "base": "2025-06-26_R6eVZD_7YLY",
-     "meeting_title": "Community Development Board 09-20-23",
-     "title": "243 Mystic Avenue PDD Zoning Amendment",
-     "label": "M38#2"
-    },
-    {
-     "video_id": "pgAMiNw28q8",
-     "t": 117,
-     "date": "2024-07-17",
-     "base": "2025-06-26_pgAMiNw28q8",
-     "meeting_title": "Community Development Board 07-17-24",
-     "title": "400 Mystic Ave Special Permit and Site Plan Review",
-     "label": "M55#1"
-    },
-    {
-     "video_id": "oM84wx0fXIk",
-     "t": 122,
-     "date": "2024-10-30",
-     "base": "2025-06-26_oM84wx0fXIk",
-     "meeting_title": "Community Development Board 10-30-24",
-     "title": "Public Hearing: 200 Mystic Avenue Special Permit",
-     "label": "M60#1"
-    },
-    {
-     "video_id": "KaEkSOLEwkQ",
-     "t": 227,
-     "date": "2024-12-04",
-     "base": "2025-06-26_KaEkSOLEwkQ",
-     "meeting_title": "Community Development Board 12-04-24",
-     "title": "Mystic Avenue Corridor District Zoning Amendment",
-     "label": "M64#3"
-    },
-    {
-     "video_id": "CAS00002557",
-     "t": 125,
-     "date": "2026-10-07",
-     "base": "2026-10-08_CAS00002557",
-     "meeting_title": "Community Development Board 10/07/26",
-     "title": "161 Mystic Avenue Site Plan Modification",
-     "label": "M111#1"
-    }
-   ]
-  },
-  {
-   "name": "Subdivisions and Approval Not Required (ANR) plans",
-   "status": "ongoing",
-   "summary": "The board routinely evaluated residential lot configurations, Approval Not Required (ANR) endorsements, and definitive subdivision applications. Major subdivision actions included approving the Mary Kenny Way 10-lot subdivision and reviewing performance bond releases across multiple projects. The board also reviewed and approved the multi-lot Bridal Path definitive subdivision off Franklin Avenue under detailed engineering conditions. Over time, the board authorized lot line adjustments, ANR plans, and covenant releases as infrastructure requirements were fulfilled.",
+   "summary": "The board began the process of creating a new citywide planning framework in late 2020 by issuing a Request for Proposals for a consultant to develop a 10-year action framework. Throughout 2022, the board reviewed draft recommendations and implementation strategies with city staff and consultants. The final Comprehensive Plan, structured around five core themes including climate resiliency and supportive neighborhoods, was formally adopted by the board as the city's official planning document in January 2023. This plan now serves as the foundational guide for the board's ongoing zoning reform efforts.",
    "citations": [
     {
      "video_id": "nqVIJ3wsDWg",
-     "t": 2646,
+     "t": 20317,
      "date": "2020-07-16",
      "base": "2025-06-26_nqVIJ3wsDWg",
      "meeting_title": "Community Development Board 07-16-20",
-     "title": "Public Hearing: Winthrop Estates Definitive Subdivision and Site Plan Review (541 & 551 Winthrop Street)",
-     "label": "M01#3"
+     "title": "Comprehensive Master Plan Request for Proposals (RFP) Discussion",
+     "label": "M01#7"
     },
     {
-     "video_id": "r8QPRIQzk4U",
-     "t": 2470,
-     "date": "2020-08-20",
-     "base": "2025-06-26_r8QPRIQzk4U",
-     "meeting_title": "Community Development Board 08-20-20",
-     "title": "Winthrop Estates Definitive Subdivision (Mary Kenny Way)",
-     "label": "M02#4"
+     "video_id": "wuHHEvEZQfk",
+     "t": 2560,
+     "date": "2022-05-04",
+     "base": "2025-06-26_wuHHEvEZQfk",
+     "meeting_title": "Community Development Board 05-04-22",
+     "title": "Miscellaneous and Other Updates",
+     "label": "M12#5"
     },
     {
-     "video_id": "jBTv0vMcUC8",
-     "t": 13885,
-     "date": "2021-07-21",
-     "base": "2025-06-26_jBTv0vMcUC8",
-     "meeting_title": "Community Development Board 07-21-21",
-     "title": "Bond Release: Macklin Road Definitive Subdivision",
-     "label": "M05#5"
+     "video_id": "BjCn4D5TbjU",
+     "t": 3106,
+     "date": "2022-07-14",
+     "base": "2025-06-26_BjCn4D5TbjU",
+     "meeting_title": "Community Development Board 07-14-22",
+     "title": "Comprehensive Plan Draft Presentation",
+     "label": "M16#3"
     },
     {
-     "video_id": "l9sbFKsBmFs",
-     "t": 143,
-     "date": "2022-09-08",
-     "base": "2025-06-26_l9sbFKsBmFs",
-     "meeting_title": "Community Development Board 09-08-22",
-     "title": "Approval Not Required Plan: 69 Horn Ave",
-     "label": "M18#1"
-    },
-    {
-     "video_id": "-2bR_RbuznY",
-     "t": 4490,
-     "date": "2025-02-05",
-     "base": "2025-06-26_-2bR_RbuznY",
-     "meeting_title": "Community Development Board 02-05-25",
-     "title": "Bridal Path Definitive Subdivision",
-     "label": "M68#2"
-    },
-    {
-     "video_id": "CAS00002437",
-     "t": 2260,
-     "date": "2026-05-20",
-     "base": "2026-05-22_CAS00002437",
-     "meeting_title": "Community Development Board 05/20/26",
-     "title": "Release of Covenants: Mary Kenny Way",
-     "label": "M99#2"
-    },
-    {
-     "video_id": "7aH06uh3ViM",
-     "t": 130,
-     "date": "2026-07-15",
-     "base": "2026-09-07_7aH06uh3ViM",
-     "meeting_title": "Community Development Board 07-15-26",
-     "title": "ANR Plan Endorsement: 145 Jerome Street and 166 Arlington Street",
-     "label": "M106#1"
+     "video_id": "oefytL6ycdo",
+     "t": 155,
+     "date": "2023-01-18",
+     "base": "2025-06-26_oefytL6ycdo",
+     "meeting_title": "Community Development Board 01-18-23",
+     "title": "Comprehensive Plan Presentation and Adoption",
+     "label": "M24#1"
     }
    ]
   },
   {
-   "name": "Tufts University campus development and Dover Amendment reviews",
+   "name": "Tufts University Campus Development",
    "status": "ongoing",
-   "summary": "The board reviewed numerous institutional proposals for Tufts University under Dover Amendment statutory protections. Projects submitted for site plan review included residence halls on Capen Street and Winthrop Street, the Eaton Hall addition, and athletic facilities on College Avenue. The board deliberated on scale, shadow impacts, and neighborhood mitigation for a 10-story student housing development at 401 Boston Avenue before granting approval with reporting conditions. It also held informational sessions regarding dedicated institutional zoning districts for campus lands and approved site plans for a new aquatic center.",
+   "summary": "The board regularly reviews expansion projects for Tufts University, often navigating the limited municipal authority provided under the state's Dover Amendment. Notable projects include the construction of dormitories at Capen and Winthrop Streets and a major 10-story, 677-bed residence hall on Boston Avenue that required extensive mitigation for shadow and noise impacts. The board also approved a site plan for a new aquatic center on College Avenue, conditioning approval on community swim access and pedestrian safety improvements. In 2026, the board advised the City Council to initiate a dedicated institutional zoning district to better regulate campus heights and setbacks.",
    "citations": [
     {
      "video_id": "LaD96QjuMPs",
@@ -360,31 +123,13 @@
      "label": "M20#5"
     },
     {
-     "video_id": "MCM00000997",
-     "t": 2011,
-     "date": "2023-02-15",
-     "base": "2024-07-25_MCM00000997",
-     "meeting_title": "Medford Community Development Board 02-15-23",
-     "title": "Tufts University Tennis Courts Site Plan Review",
-     "label": "M26#3"
-    },
-    {
-     "video_id": "XmUZLMvFw8s",
-     "t": 169,
-     "date": "2023-06-07",
-     "base": "2025-06-26_XmUZLMvFw8s",
-     "meeting_title": "Community Development Board 06-07-23",
-     "title": "Tufts University Eaton Hall Addition",
-     "label": "M32#1"
-    },
-    {
-     "video_id": "pNq06c2r0cA",
-     "t": 323,
-     "date": "2023-07-19",
-     "base": "2025-06-26_pNq06c2r0cA",
-     "meeting_title": "Community Development Board 07-19-23",
-     "title": "550 Boston Avenue Site Plan Review",
-     "label": "M34#2"
+     "video_id": "mWDt7WwQEq8",
+     "t": 440,
+     "date": "2024-11-20",
+     "base": "2025-06-26_mWDt7WwQEq8",
+     "meeting_title": "Community Development Board 11-20-24",
+     "title": "Site Plan Review: 401 Boston Avenue",
+     "label": "M63#2"
     },
     {
      "video_id": "-2bR_RbuznY",
@@ -396,29 +141,167 @@
      "label": "M68#1"
     },
     {
-     "video_id": "jJ8nibzobNI",
-     "t": 19,
-     "date": "2025-05-01",
-     "base": "2025-06-26_jJ8nibzobNI",
-     "meeting_title": "Zoning Q&A/Info Session - Tufts Institutional Zoning 05-01-25",
-     "title": "Zoning Project Timeline and Framework",
-     "label": "M74#1"
-    },
-    {
      "video_id": "CAS00002437",
      "t": 2678,
      "date": "2026-05-20",
      "base": "2026-05-22_CAS00002437",
      "meeting_title": "Community Development Board 05/20/26",
      "title": "Site Plan Review: 130 College Avenue (Tufts Aquatic Center)",
-     "label": "M99#3"
+     "label": "M102#3"
+    },
+    {
+     "video_id": "CAS00002590",
+     "t": 5541,
+     "date": "2026-11-04",
+     "base": "2026-11-05_CAS00002590",
+     "meeting_title": "Community Development Board 11/04/26",
+     "title": "Zoning Schedule and Administrative Updates",
+     "label": "M115#2"
     }
    ]
   },
   {
-   "name": "Community Development Block Grant (CDBG) administration",
+   "name": "Commercial Corridor Rezoning",
+   "status": "settled",
+   "summary": "Following the adoption of the Comprehensive Plan, the board moved to rezone major commercial transit corridors into walkable, mixed-use districts. This effort successfully established the Mystic Avenue Corridor District and the Salem Street Corridor District, which both incorporated new density and height standards. The most recent phase involved the Boston Avenue Neighborhood Corridor, where the board, led by Chair Doug Carr, finalized sub-district boundaries and standards for student housing. These amendments were recommended to the City Council in late 2026 with specific guidance on building step-backs and historic preservation incentives.",
+   "citations": [
+    {
+     "video_id": "R6eVZD_7YLY",
+     "t": 162,
+     "date": "2023-09-20",
+     "base": "2025-06-26_R6eVZD_7YLY",
+     "meeting_title": "Community Development Board 09-20-23",
+     "title": "243 Mystic Avenue PDD Zoning Amendment",
+     "label": "M38#2"
+    },
+    {
+     "video_id": "mWDt7WwQEq8",
+     "t": 9262,
+     "date": "2024-11-20",
+     "base": "2025-06-26_mWDt7WwQEq8",
+     "meeting_title": "Community Development Board 11-20-24",
+     "title": "Mystic Avenue Corridor District Zoning Amendment",
+     "label": "M63#3"
+    },
+    {
+     "video_id": "TdrPH5HfJeg",
+     "t": 1565,
+     "date": "2025-03-05",
+     "base": "2025-06-26_TdrPH5HfJeg",
+     "meeting_title": "Community Development Board 03-05-25",
+     "title": "Salem Street Corridor Zoning Amendments",
+     "label": "M69#3"
+    },
+    {
+     "video_id": "IdtnKgt5ogU",
+     "t": 3616,
+     "date": "2026-06-03",
+     "base": "2026-06-04_IdtnKgt5ogU",
+     "meeting_title": "Joint Meeting of the Medford City Council and Community Development Board 06-03-26",
+     "title": "Presentation of Alternative Boundary and Height Proposals",
+     "label": "M104#5"
+    },
+    {
+     "video_id": "TSZw6HVZ9Dk",
+     "t": 3330,
+     "date": "2026-09-02",
+     "base": "2026-09-07_TSZw6HVZ9Dk",
+     "meeting_title": "Community Development Board 09-02-26",
+     "title": "Boston Avenue Neighborhood Corridor District Zoning",
+     "label": "M111#2"
+    }
+   ]
+  },
+  {
+   "name": "Residential Zoning and Accessory Dwelling Units",
+   "status": "paused",
+   "summary": "The board explored citywide residential zoning reform to increase housing density, including a major proposal for new 'Neighborhood' and 'Urban Residential' districts. In 2025, the board held numerous sessions on Accessory Dwelling Units (ADUs) to align local rules with new state mandates, including 900-square-foot size caps and parking exemptions. However, after concerns regarding infrastructure and school capacity were raised by Mayor Breanna Lungo-Koehn and the public, the draft residential amendments were withdrawn. The board shifted its immediate focus to commercial districts, intending to return to residential reform in approximately two years.",
+   "citations": [
+    {
+     "video_id": "4FsPfOqpqG0",
+     "t": 924,
+     "date": "2025-03-27",
+     "base": "2025-06-26_4FsPfOqpqG0",
+     "meeting_title": "Zoning Q&A/Info Session - Neighborhood And Urban Residential Zoning Proposal 03-27-25",
+     "title": "Proposed Residential Districts Presentation",
+     "label": "M71#2"
+    },
+    {
+     "video_id": "hLm7uOhMYTQ",
+     "t": 424,
+     "date": "2025-06-18",
+     "base": "2025-06-26_hLm7uOhMYTQ",
+     "meeting_title": "Community Development Board 06-18-25",
+     "title": "ADU and Residential Zoning Districts Hearing",
+     "label": "M80#1"
+    },
+    {
+     "video_id": "-nzz6eWSWpU",
+     "t": 1676,
+     "date": "2025-07-09",
+     "base": "2025-07-10_-nzz6eWSWpU",
+     "meeting_title": "Community Development Board 07-09-25",
+     "title": "Mayor's Comments",
+     "label": "M82#4"
+    },
+    {
+     "video_id": "CAS00002287",
+     "t": 4663,
+     "date": "2025-12-17",
+     "base": "2025-12-18_CAS00002287",
+     "meeting_title": "Community Development Board 12/17/25",
+     "title": "Zoning Ordinance Amendments and ADUs",
+     "label": "M87#2"
+    }
+   ]
+  },
+  {
+   "name": "Wellington Station and MBTA Communities Compliance",
    "status": "ongoing",
-   "summary": "The board conducted regular public hearings to oversee the implementation of federally funded Community Development Block Grant programs. City planning staff presented updates on grant allocations, infrastructure projects, housing rehabilitation, and public service funding. The hearings provided opportunities for public input on Annual Action Plans and Consolidated Annual Performance and Evaluation Reports (CAPER). The board maintained this administrative oversight cycle, holding public hearings at the close of each program year to review municipal achievements.",
+   "summary": "To comply with state mandates for transit-oriented housing, the board developed a multifamily overlay district centered on the Wellington MBTA station. The board recommended a zoning plan with a capacity for over 6,400 units, featuring reduced parking minimums to disincentivize excessive infrastructure near the transit hub. Continued oversight included a 'Wellington Transformation Study' presented in 2026, which analyzed fiscal impacts and potential land use scenarios. The board recently approved site modifications for the 99 Revere Beach Parkway project to accommodate pipeline easements while maintaining passive house standards.",
+   "citations": [
+    {
+     "video_id": "m2kzyUMwUOc",
+     "t": 119,
+     "date": "2023-11-15",
+     "base": "2025-06-26_m2kzyUMwUOc",
+     "meeting_title": "Community Development Board 11-15-23",
+     "title": "Wellington Station Multifamily Overlay District Hearing",
+     "label": "M42#1"
+    },
+    {
+     "video_id": "o3BXgn2s6XE",
+     "t": 4000,
+     "date": "2023-12-06",
+     "base": "2025-06-26_o3BXgn2s6XE",
+     "meeting_title": "Community Development Board 12-06-23",
+     "title": "Wellington Station Multifamily Overlay Recommendation",
+     "label": "M43#6"
+    },
+    {
+     "video_id": "CAS00002351",
+     "t": 137,
+     "date": "2026-03-18",
+     "base": "2026-03-19_CAS00002351",
+     "meeting_title": "Community Development Board 03/18/26",
+     "title": "Wellington Transformation Study Update",
+     "label": "M96#1"
+    },
+    {
+     "video_id": "CAS00002437",
+     "t": 6036,
+     "date": "2026-05-20",
+     "base": "2026-05-22_CAS00002437",
+     "meeting_title": "Community Development Board 05/20/26",
+     "title": "Site Plan Modification: 99 Revere Beach Parkway",
+     "label": "M102#5"
+    }
+   ]
+  },
+  {
+   "name": "Community Development Block Grants (CDBG)",
+   "status": "ongoing",
+   "summary": "The board oversees the annual allocation and performance evaluation of federal HUD grants intended for low- and moderate-income residents. Staff including Ashley Williams and Laurel Siegel have detailed expenditures on infrastructure projects like sidewalk installations, fire station renovations, and affordable housing rehabilitation loans. Annual public hearings provide a venue for resident input on funding priorities such as park improvements and social services. Most recently, the board reviewed the program year ending in 2026, which expended over $1 million on community achievements and housing support.",
    "citations": [
     {
      "video_id": "MCM00000984",
@@ -430,22 +313,13 @@
      "label": "M19#1"
     },
     {
-     "video_id": "MCM00001493",
-     "t": 1,
-     "date": "2023-03-29",
-     "base": "2024-09-20_MCM00001493",
-     "meeting_title": "Medford Community Development Block Grant Public Hearing 03-29-23",
-     "title": "CDBG Program Presentation",
-     "label": "M28#1"
-    },
-    {
      "video_id": "MCM00001488",
-     "t": 0,
+     "t": 29,
      "date": "2023-10-16",
      "base": "2024-09-20_MCM00001488",
      "meeting_title": "Medford Community Development Block Grant Public Hearing 10-16-23",
-     "title": "Call to Order and Introduction",
-     "label": "M40#1"
+     "title": "Consolidated Annual Performance and Evaluation Report Presentation",
+     "label": "M40#2"
     },
     {
      "video_id": "MCM00001817",
@@ -463,25 +337,15 @@
      "base": "2026-09-25_CAS00002536",
      "meeting_title": "Community Development Block Grant CAPER Hearing 09/23/26",
      "title": "Introduction to the CDBG CAPER Hearing",
-     "label": "M110#1"
+     "label": "M113#1"
     }
    ]
-  }
- ],
- "periods": [
+  },
   {
-   "period": "2020-2021 term",
-   "narrative": "The board evaluated initial citywide zoning recodification drafts, reviewed subdivision applications such as Mary Kenny Way, and granted special permits and site plan approvals for commercial and life science facilities.",
+   "name": "Subdivision and Site Oversight",
+   "status": "ongoing",
+   "summary": "The board manages long-term residential subdivisions, notably the Mary Kenny Way (Winthrop Estates) and Bridal Path projects. For Mary Kenny Way, the board approved initial plans in 2020 and continued oversight through 2026, eventually releasing lot covenants as construction milestones were reached. Similarly, the Bridal Path subdivision involved multi-year coordination with city engineering on blasting schedules and construction management plans. In addition to these major sites, the board frequently endorses 'Approval Not Required' (ANR) plans to reconfigure existing lots for single-family or two-family developments across the city.",
    "citations": [
-    {
-     "video_id": "nqVIJ3wsDWg",
-     "t": 238,
-     "date": "2020-07-16",
-     "base": "2025-06-26_nqVIJ3wsDWg",
-     "meeting_title": "Community Development Board 07-16-20",
-     "title": "Public Hearing: Adult-Use Marijuana Zoning Ordinance Amendment",
-     "label": "M01#2"
-    },
     {
      "video_id": "r8QPRIQzk4U",
      "t": 2470,
@@ -492,121 +356,83 @@
      "label": "M02#4"
     },
     {
-     "video_id": "iBK3j7OZv7A",
-     "t": 0,
-     "date": "2021-11-18",
-     "base": "2025-06-26_iBK3j7OZv7A",
-     "meeting_title": "Community Development Board 11-18-21",
-     "title": "Introduction to Zoning Recodification",
-     "label": "M08#1"
+     "video_id": "fZTCR91cjd8",
+     "t": 12234,
+     "date": "2024-12-18",
+     "base": "2025-06-26_fZTCR91cjd8",
+     "meeting_title": "Community Development Board 12-18-24",
+     "title": "Bridle Path Definitive Subdivision",
+     "label": "M65#3"
     },
     {
-     "video_id": "Bt0EnfVDBk0",
-     "t": 11064,
-     "date": "2022-01-13",
-     "base": "2025-06-26_Bt0EnfVDBk0",
-     "meeting_title": "Community Development Board 01-13-22",
-     "title": "Final Vote on Zoning Recodification Recommendations",
-     "label": "M11#10"
+     "video_id": "TdrPH5HfJeg",
+     "t": 321,
+     "date": "2025-03-05",
+     "base": "2025-06-26_TdrPH5HfJeg",
+     "meeting_title": "Community Development Board 03-05-25",
+     "title": "Mary Kenny Way Subdivision Requests",
+     "label": "M69#2"
+    },
+    {
+     "video_id": "CAS00002319",
+     "t": 176,
+     "date": "2026-02-04",
+     "base": "2026-02-05_CAS00002319",
+     "meeting_title": "Community Development Board 2/4/26",
+     "title": "ANR Plan Endorsement for Bridle Path Lots 4 & 5",
+     "label": "M90#1"
+    },
+    {
+     "video_id": "CAS00002437",
+     "t": 2260,
+     "date": "2026-05-20",
+     "base": "2026-05-22_CAS00002437",
+     "meeting_title": "Community Development Board 05/20/26",
+     "title": "Release of Covenants: Mary Kenny Way",
+     "label": "M102#2"
     }
    ]
   },
   {
-   "period": "2022-2023 term",
-   "narrative": "The board adopted the city's Comprehensive Plan, recommended major Planned Development Districts and MBTA Communities overlay zoning, and acted on site plans for commercial developments and institutional facilities.",
+   "name": "Life Sciences and Mixed-Use Redevelopment",
+   "status": "ongoing",
+   "summary": "The board reviews complex special permits for life science facilities and mixed-use buildings, often requiring developers to mitigate traffic and environmental impacts. Key projects include the 'Rise Together' lab building at 4054 Mystic Valley Parkway and the Great American Beer Hall, which received numerous site plan amendments during its construction. While the board has approved significant industrial renovations, it also denied a car wash permit at 200 Mystic Avenue, citing a conflict with the pedestrian-oriented goals of the Comprehensive Plan. More recently, the board recommended approval for the 'Transom' project, which includes a grocery store and 300 residential units.",
    "citations": [
     {
-     "video_id": "oefytL6ycdo",
-     "t": 155,
-     "date": "2023-01-18",
-     "base": "2025-06-26_oefytL6ycdo",
-     "meeting_title": "Community Development Board 01-18-23",
-     "title": "Comprehensive Plan Presentation and Adoption",
-     "label": "M24#1"
+     "video_id": "WpieqDvHvyY",
+     "t": 241,
+     "date": "2022-06-22",
+     "base": "2025-06-26_WpieqDvHvyY",
+     "meeting_title": "Community Development Board 06-22-22",
+     "title": "Site Plan Review: 4054 Mystic Valley Parkway",
+     "label": "M15#2"
     },
     {
-     "video_id": "aCJcADLEqaY",
-     "t": 66,
-     "date": "2023-08-02",
-     "base": "2025-06-26_aCJcADLEqaY",
-     "meeting_title": "Community Development Board 08-02-23",
-     "title": "243 Mystic Avenue Planned Development District Rezoning",
-     "label": "M35#1"
+     "video_id": "eytfxLwMk5s",
+     "t": 103,
+     "date": "2022-10-26",
+     "base": "2025-06-26_eytfxLwMk5s",
+     "meeting_title": "Community Development Board 10-26-22",
+     "title": "142 Mystic Avenue Site Plan Review",
+     "label": "M21#1"
     },
     {
-     "video_id": "qefSwzu_K1A",
-     "t": 131,
-     "date": "2023-08-16",
-     "base": "2025-06-26_qefSwzu_K1A",
-     "meeting_title": "Community Development Board 08-16-23",
-     "title": "Site Plan Review for 285-295 Middlesex Avenue",
-     "label": "M36#1"
+     "video_id": "5GOoqKbpo08",
+     "t": 1872,
+     "date": "2024-05-15",
+     "base": "2025-06-26_5GOoqKbpo08",
+     "meeting_title": "Community Development Board 05-15-24",
+     "title": "142 Mystic Avenue (Great American Beer Hall) site plan amendment",
+     "label": "M52#2"
     },
     {
-     "video_id": "o3BXgn2s6XE",
-     "t": 4000,
-     "date": "2023-12-06",
-     "base": "2025-06-26_o3BXgn2s6XE",
-     "meeting_title": "Community Development Board 12-06-23",
-     "title": "Wellington Station Multifamily Overlay Recommendation",
-     "label": "M43#6"
-    }
-   ]
-  },
-  {
-   "period": "2024-2025 term",
-   "narrative": "The board reviewed multi-family residential developments and Dover Amendment proposals, while conducting public hearings and information sessions on citywide zoning overhaul efforts across residential, corridor, and commercial districts.",
-   "citations": [
-    {
-     "video_id": "TnJNLyjh-qU",
-     "t": 109,
-     "date": "2024-02-07",
-     "base": "2025-06-26_TnJNLyjh-qU",
-     "meeting_title": "Community Development Board 02-07-24",
-     "title": "Walkling Court Site Plan Review and Special Permit Recommendation",
-     "label": "M45#1"
-    },
-    {
-     "video_id": "KaEkSOLEwkQ",
-     "t": 227,
-     "date": "2024-12-04",
-     "base": "2025-06-26_KaEkSOLEwkQ",
-     "meeting_title": "Community Development Board 12-04-24",
-     "title": "Mystic Avenue Corridor District Zoning Amendment",
-     "label": "M64#3"
-    },
-    {
-     "video_id": "-2bR_RbuznY",
-     "t": 183,
-     "date": "2025-02-05",
-     "base": "2025-06-26_-2bR_RbuznY",
-     "meeting_title": "Community Development Board 02-05-25",
-     "title": "401 Boston Avenue Site Plan Review",
-     "label": "M68#1"
-    },
-    {
-     "video_id": "vrRzYV4mIZk",
-     "t": 741,
-     "date": "2025-08-06",
-     "base": "2025-08-11_vrRzYV4mIZk",
-     "meeting_title": "Community Development Board 08-06-25",
-     "title": "Continued Public Hearings on Zoning Amendments",
-     "label": "M83#3"
-    }
-   ]
-  },
-  {
-   "period": "2026-2027 term",
-   "narrative": "The board participated in joint hearings and working sessions to finalize district zoning for Medford Square and Boston Avenue, while managing site plan reviews, subdivision plan modifications, and annual CDBG evaluations.",
-   "citations": [
-    {
-     "video_id": "xl-rVBoybgA",
-     "t": 872,
-     "date": "2026-01-21",
-     "base": "2026-01-22_xl-rVBoybgA",
-     "meeting_title": "Special Joint Meeting of the Medford City Council and Community Development Board 01-21-26",
-     "title": "Paper 26-023: Proposed Amendments to Medford Zoning Ordinance - Medford Square",
-     "label": "M86#2"
+     "video_id": "oM84wx0fXIk",
+     "t": 122,
+     "date": "2024-10-30",
+     "base": "2025-06-26_oM84wx0fXIk",
+     "meeting_title": "Community Development Board 10-30-24",
+     "title": "Public Hearing: 200 Mystic Avenue Special Permit",
+     "label": "M60#1"
     },
     {
      "video_id": "9XhnRoIfu_I",
@@ -615,53 +441,232 @@
      "base": "2026-03-31_9XhnRoIfu_I",
      "meeting_title": "City Council and Community Development Board Special Joint Meeting 03-31-26",
      "title": "Public Hearing: City Hall Overlay District/Transom Project (Paper 26058)",
-     "label": "M95#3"
+     "label": "M98#3"
+    }
+   ]
+  }
+ ],
+ "periods": [
+  {
+   "period": "2020-2021 term",
+   "narrative": "This period focused on initial zoning recodification efforts, the approval of the Winthrop Street subdivision, and the review of the city's first commercial marijuana and brewery regulations.",
+   "citations": [
+    {
+     "video_id": "nqVIJ3wsDWg",
+     "t": null,
+     "date": "2020-07-16",
+     "base": "2025-06-26_nqVIJ3wsDWg",
+     "meeting_title": "Community Development Board 07-16-20",
+     "title": "Community Development Board 07-16-20",
+     "label": "M01"
     },
     {
-     "video_id": "CAS00002437",
-     "t": 2678,
-     "date": "2026-05-20",
-     "base": "2026-05-22_CAS00002437",
-     "meeting_title": "Community Development Board 05/20/26",
-     "title": "Site Plan Review: 130 College Avenue (Tufts Aquatic Center)",
-     "label": "M99#3"
+     "video_id": "r8QPRIQzk4U",
+     "t": null,
+     "date": "2020-08-20",
+     "base": "2025-06-26_r8QPRIQzk4U",
+     "meeting_title": "Community Development Board 08-20-20",
+     "title": "Community Development Board 08-20-20",
+     "label": "M02"
+    },
+    {
+     "video_id": "8oEn2KkMIiU",
+     "t": null,
+     "date": "2020-10-14",
+     "base": "2025-06-26_8oEn2KkMIiU",
+     "meeting_title": "Community Development Board 10-14-20",
+     "title": "Community Development Board 10-14-20",
+     "label": "M04"
+    },
+    {
+     "video_id": "iBK3j7OZv7A",
+     "t": null,
+     "date": "2021-11-18",
+     "base": "2025-06-26_iBK3j7OZv7A",
+     "meeting_title": "Community Development Board 11-18-21",
+     "title": "Community Development Board 11-18-21",
+     "label": "M08"
+    },
+    {
+     "video_id": "Bt0EnfVDBk0",
+     "t": null,
+     "date": "2022-01-13",
+     "base": "2025-06-26_Bt0EnfVDBk0",
+     "meeting_title": "Community Development Board 01-13-22",
+     "title": "Community Development Board 01-13-22",
+     "label": "M11"
+    }
+   ]
+  },
+  {
+   "period": "2022-2023 term",
+   "narrative": "The board adopted the citywide Comprehensive Plan and implemented the state-mandated Wellington Station multifamily overlay to facilitate transit-oriented housing.",
+   "citations": [
+    {
+     "video_id": "BjCn4D5TbjU",
+     "t": null,
+     "date": "2022-07-14",
+     "base": "2025-06-26_BjCn4D5TbjU",
+     "meeting_title": "Community Development Board 07-14-22",
+     "title": "Community Development Board 07-14-22",
+     "label": "M16"
+    },
+    {
+     "video_id": "oefytL6ycdo",
+     "t": null,
+     "date": "2023-01-18",
+     "base": "2025-06-26_oefytL6ycdo",
+     "meeting_title": "Community Development Board 01-18-23",
+     "title": "Community Development Board 01-18-23",
+     "label": "M24"
+    },
+    {
+     "video_id": "m2kzyUMwUOc",
+     "t": null,
+     "date": "2023-11-15",
+     "base": "2025-06-26_m2kzyUMwUOc",
+     "meeting_title": "Community Development Board 11-15-23",
+     "title": "Community Development Board 11-15-23",
+     "label": "M42"
+    },
+    {
+     "video_id": "o3BXgn2s6XE",
+     "t": null,
+     "date": "2023-12-06",
+     "base": "2025-06-26_o3BXgn2s6XE",
+     "meeting_title": "Community Development Board 12-06-23",
+     "title": "Community Development Board 12-06-23",
+     "label": "M43"
+    }
+   ]
+  },
+  {
+   "period": "2024-2025 term",
+   "narrative": "Work was dominated by major institutional reviews for Tufts University student housing and extensive public hearings regarding a now-paused comprehensive residential zoning reform.",
+   "citations": [
+    {
+     "video_id": "mWDt7WwQEq8",
+     "t": null,
+     "date": "2024-11-20",
+     "base": "2025-06-26_mWDt7WwQEq8",
+     "meeting_title": "Community Development Board 11-20-24",
+     "title": "Community Development Board 11-20-24",
+     "label": "M63"
+    },
+    {
+     "video_id": "-2bR_RbuznY",
+     "t": null,
+     "date": "2025-02-05",
+     "base": "2025-06-26_-2bR_RbuznY",
+     "meeting_title": "Community Development Board 02-05-25",
+     "title": "Community Development Board 02-05-25",
+     "label": "M68"
+    },
+    {
+     "video_id": "cVXztsVnS3Y",
+     "t": null,
+     "date": "2025-04-02",
+     "base": "2025-06-26_cVXztsVnS3Y",
+     "meeting_title": "Community Development Board 04-02-25",
+     "title": "Community Development Board 04-02-25",
+     "label": "M72"
+    },
+    {
+     "video_id": "fVaQLb3MmlA",
+     "t": null,
+     "date": "2025-05-07",
+     "base": "2025-06-26_fVaQLb3MmlA",
+     "meeting_title": "Community Development Board 05-07-25",
+     "title": "Community Development Board 05-07-25",
+     "label": "M75"
+    },
+    {
+     "video_id": "hLm7uOhMYTQ",
+     "t": null,
+     "date": "2025-06-18",
+     "base": "2025-06-26_hLm7uOhMYTQ",
+     "meeting_title": "Community Development Board 06-18-25",
+     "title": "Community Development Board 06-18-25",
+     "label": "M80"
+    },
+    {
+     "video_id": "-nzz6eWSWpU",
+     "t": null,
+     "date": "2025-07-09",
+     "base": "2025-07-10_-nzz6eWSWpU",
+     "meeting_title": "Community Development Board 07-09-25",
+     "title": "Community Development Board 07-09-25",
+     "label": "M82"
+    }
+   ]
+  },
+  {
+   "period": "2026-2027 term",
+   "narrative": "The board finalized corridor-specific zoning for Medford Square and Boston Avenue while beginning a technical 'cleanup' to standardize definitions and formatting across the zoning ordinance.",
+   "citations": [
+    {
+     "video_id": "IdtnKgt5ogU",
+     "t": null,
+     "date": "2026-06-03",
+     "base": "2026-06-04_IdtnKgt5ogU",
+     "meeting_title": "Joint Meeting of the Medford City Council and Community Development Board 06-03-26",
+     "title": "Joint Meeting of the Medford City Council and Community Development Board 06-03-26",
+     "label": "M104"
+    },
+    {
+     "video_id": "P8rHfRVDKLQ",
+     "t": null,
+     "date": "2026-06-24",
+     "base": "2026-06-24_P8rHfRVDKLQ",
+     "meeting_title": "Joint Meeting of the City Council and Community Development Board 06-24-26",
+     "title": "Joint Meeting of the City Council and Community Development Board 06-24-26",
+     "label": "M108"
     },
     {
      "video_id": "TSZw6HVZ9Dk",
-     "t": 3330,
+     "t": null,
      "date": "2026-09-02",
      "base": "2026-09-07_TSZw6HVZ9Dk",
      "meeting_title": "Community Development Board 09-02-26",
-     "title": "Boston Avenue Neighborhood Corridor District Zoning",
-     "label": "M108#2"
+     "title": "Community Development Board 09-02-26",
+     "label": "M111"
     },
     {
-     "video_id": "CAS00002557",
-     "t": 1189,
-     "date": "2026-10-07",
-     "base": "2026-10-08_CAS00002557",
-     "meeting_title": "Community Development Board 10/07/26",
-     "title": "Zoning Cleanup Draft Amendments",
-     "label": "M111#2"
+     "video_id": "CAS00002590",
+     "t": null,
+     "date": "2026-11-04",
+     "base": "2026-11-05_CAS00002590",
+     "meeting_title": "Community Development Board 11/04/26",
+     "title": "Community Development Board 11/04/26",
+     "label": "M115"
+    },
+    {
+     "video_id": "CAS00002610",
+     "t": null,
+     "date": "2026-11-18",
+     "base": "2026-11-23_CAS00002610",
+     "meeting_title": "Community Development Board 11/18/26",
+     "title": "Community Development Board 11/18/26",
+     "label": "M116"
     }
    ]
   }
  ],
  "dropped": 0,
  "coverage": {
-  "citations": 62,
-  "meetings_cited": 43,
-  "of_meetings": 111,
-  "max_share": 0.065,
-  "even_share": 0.009,
-  "concentration_ratio": 7.22,
-  "most_cited": "-2bR_RbuznY",
+  "citations": 61,
+  "meetings_cited": 39,
+  "of_meetings": 116,
+  "max_share": 0.049,
+  "even_share": 0.0086,
+  "concentration_ratio": 5.68,
+  "most_cited": "o3BXgn2s6XE",
   "periods_covered": 4,
   "of_periods": 4
  },
  "usage": {
-  "input_tokens": 37533,
-  "output_tokens": 1906,
-  "model_version": "gemini-3.6-flash"
+  "input_tokens": 39243,
+  "output_tokens": 2256,
+  "model_version": "gemini-3-flash-preview"
  }
 }
