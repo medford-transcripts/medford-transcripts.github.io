@@ -1,118 +1,39 @@
 {
  "committee": "CC Energy & Environment Committee",
  "provider": "gemini",
- "model": "gemini-3.6-flash",
+ "model": "gemini-3.8-flash",
  "model_requested": "gemini",
- "generated_at": "2026-11-01T19:08:08Z",
- "sources_sha": "567df62405c13b4e",
- "n_meetings": 35,
+ "generated_at": "2026-11-29T00:11:05Z",
+ "sources_sha": "525f3a2f6511b803",
+ "n_meetings": 40,
  "period_style": "term",
  "span": [
-  "2022-06-06",
+  "2022-04-04",
   "2026-10-05"
  ],
- "overview": "The CC Energy & Environment Committee is an advisory public body in Medford dedicated to environmental policy, municipal sustainability, waste reduction, climate adaptation, and community outreach. Meeting over 35 sessions from June 2022 through October 2026, the committee has reviewed municipal building decarbonization, draft tree ordinances, solid waste contracts, urban ecology, and regional climate legislation. Major lines of work include endorsing local tree ordinances, supporting the launch of the Electrify Medford heat pump coaching campaign, expanding annual Harvest Your Energy Festival programming, and tracking citywide Climate Action Plan implementation. As of the October 2026 meeting, the committee is tracking progress on the five-year review of the Climate Action and Adaptation Plan, reviewing anticoagulant rodenticide restrictions, and assisting with municipal school solar and electrification planning.",
+ "overview": "The CC Energy & Environment Committee serves as an advisory and community outreach body supporting Medford's climate action, clean energy adoption, waste reduction, and urban conservation efforts. Meeting monthly from April 2022 through October 2026, the committee collaborates closely with the city's Office of Planning, Development, and Sustainability on local ordinances and public education programs. Over this period, the committee has organized annual environmental festivals, endorsed building code and tree preservation policies, and supported campaigns like Electrify Medford and curbside composting. At its most recent meetings, the committee has focused on tracking the implementation of the city's Climate Action and Adaptation Plan, debating municipal solid waste collection changes, and addressing the ecological harms of anticoagulant rodenticides.",
  "threads": [
   {
-   "name": "Harvest Your Energy Festival",
+   "name": "Tree protection ordinances and canopy conservation",
    "status": "ongoing",
-   "summary": "The committee plans and conducts the annual Harvest Your Energy Festival to engage the community on sustainability and waste reduction. Early meetings focused on vendor logistics, music lineups, recycling fees, and recognizing net-zero municipal facilities (M01#3, M03#5, M06#5). In subsequent years, the committee refined festival operations by introducing shuttle services, wind turbine tours, and expanding electronics recycling and thin-film plastic collection (M13#3, M15#5, M23#3, M29#5). Planning for the festival remains an annual focus, with volunteer recruitment and logistical coordination continuing into late 2026 (M33#3, M35#1).",
+   "summary": "The committee regularly advised on drafts of municipal tree preservation ordinances covering both public and private canopy, initially urging temporary protections against clear-cutting [M01#3, M02#5]. As City Council deliberated splitting the ordinance into public trees, private trees, and a tree commission [M05#7, M06#7], the committee formally voted in October 2022 and again in January 2024 to endorse strong comprehensive ordinances [M05#8, M19#4]. Members coordinated closely with the Trees Medford group on inventorying landmark trees and monitoring enforcement capacity and removal fee structures [M21#3, M26#5]. By mid-2026, the City Council Committee of the Whole voted favorably on the public tree ordinance [M38#4], while the committee continued monitoring private canopy protections, a replacement Tree Warden hire, and related state insurance bills [M39#3, M39#8].",
    "citations": [
     {
-     "video_id": "MCM00000549",
-     "t": 1389,
-     "date": "2022-06-06",
-     "base": "2024-05-10_MCM00000549",
-     "meeting_title": "Medford Energy And Environment Commmittee 06-06-22",
-     "title": "Harvest Your Energy Festival",
+     "video_id": "MCM00000552",
+     "t": 970,
+     "date": "2022-04-04",
+     "base": "2024-05-10_MCM00000552",
+     "meeting_title": "Medford Energy And Environment Commmittee 04-04-22",
+     "title": "Tree and Urban Canopy Subcommittee Report",
      "label": "M01#3"
     },
     {
-     "video_id": "MCM00000550",
-     "t": 1369,
-     "date": "2022-10-03",
-     "base": "2024-05-10_MCM00000550",
-     "meeting_title": "Medford Energy And Environment Commmittee 10-03-22",
-     "title": "Harvest Your Energy Festival Planning",
-     "label": "M03#5"
-    },
-    {
-     "video_id": "MCM00000547",
-     "t": 988,
-     "date": "2022-12-05",
-     "base": "2024-05-10_MCM00000547",
-     "meeting_title": "Medford Energy And Environment Commmittee 12-05-22",
-     "title": "Harvest Your Energy Festival Logistics",
-     "label": "M06#5"
-    },
-    {
-     "video_id": "MCM00000558",
-     "t": 782,
-     "date": "2023-10-02",
-     "base": "2024-05-10_MCM00000558",
-     "meeting_title": "Medford Energy And Environment Commmittee 10-02-23",
-     "title": "Harvest Your Energy Festival Planning",
-     "label": "M13#3"
-    },
-    {
-     "video_id": "MCM00000559",
-     "t": 1189,
-     "date": "2023-11-06",
-     "base": "2024-05-10_MCM00000559",
-     "meeting_title": "Medford Energy And Environment Commmittee 11-06-23",
-     "title": "2023 Harvester Energy Festival Review",
-     "label": "M15#5"
-    },
-    {
-     "video_id": "MCM00001626",
-     "t": 565,
-     "date": "2024-10-07",
-     "base": "2024-12-05_MCM00001626",
-     "meeting_title": "Medford Energy And Environment Committee 10-07-24",
-     "title": "Harvest Your Energy Festival Logistics",
-     "label": "M23#3"
-    },
-    {
-     "video_id": "MCM00001823",
-     "t": 1961,
-     "date": "2025-10-06",
-     "base": "2025-10-10_MCM00001823",
-     "meeting_title": "Medford Energy And Environment Committee 10-06-25",
-     "title": "Harvest Your Energy Festival Preparation",
-     "label": "M29#5"
-    },
-    {
-     "video_id": "CAS00002489",
-     "t": 643,
-     "date": "2026-07-20",
-     "base": "2026-07-21_CAS00002489",
-     "meeting_title": "Energy and Environment 07/20/26",
-     "title": "Harvest Your Energy Festival Planning",
-     "label": "M33#3"
-    },
-    {
-     "video_id": "CAS00002550",
-     "t": 2,
-     "date": "2026-10-05",
-     "base": "2026-10-06_CAS00002550",
-     "meeting_title": "Energy and Environment 10/05/26",
-     "title": "Meeting Opening and Volunteer Appeals",
-     "label": "M35#1"
-    }
-   ]
-  },
-  {
-   "name": "Tree Ordinances and Canopy Protection",
-   "status": "ongoing",
-   "summary": "The committee regularly reviewed and advised on draft municipal tree ordinances governing public and private tree canopy protections. Initial discussions covered splitting the draft ordinance into separate sections for public trees, private trees, and establishing a tree committee (M02#5, M03#7, M07#7). The committee formally voted to endorse revised ordinance drafts for City Council consideration in early 2024 (M17#4). Deliberations and revisions with city departments and Trees Medford continued through subsequent years (M24#5, M25#5), leading to a favorable vote on the public tree ordinance by the City Council Committee of the Whole in 2026 (M33#4, M34#3).",
-   "citations": [
-    {
-     "video_id": "MCM00000548",
-     "t": 4235,
-     "date": "2022-09-12",
-     "base": "2024-05-10_MCM00000548",
-     "meeting_title": "Medford Energy And Environment Commmittee 09-12-22",
-     "title": "Tree Ordinance Discussion with Councillor Morell",
+     "video_id": "MCM00000556",
+     "t": 5963,
+     "date": "2022-05-02",
+     "base": "2024-05-10_MCM00000556",
+     "meeting_title": "Medford Energy And Environment Commmittee 05-02-22",
+     "title": "Subcommittee Reports",
      "label": "M02#5"
     },
     {
@@ -122,16 +43,25 @@
      "base": "2024-05-10_MCM00000550",
      "meeting_title": "Medford Energy And Environment Commmittee 10-03-22",
      "title": "Medford Tree Ordinance Discussion",
-     "label": "M03#7"
+     "label": "M05#7"
     },
     {
-     "video_id": "MCM00000564",
-     "t": 2776,
-     "date": "2023-01-09",
-     "base": "2024-05-10_MCM00000564",
-     "meeting_title": "Medford Energy And Environment Commmittee 01-09-23",
-     "title": "Legislative and Ordinance Updates",
-     "label": "M07#7"
+     "video_id": "MCM00000550",
+     "t": 5859,
+     "date": "2022-10-03",
+     "base": "2024-05-10_MCM00000550",
+     "meeting_title": "Medford Energy And Environment Commmittee 10-03-22",
+     "title": "Motion to Support Tree Ordinance",
+     "label": "M05#8"
+    },
+    {
+     "video_id": "MCM00000551",
+     "t": 4005,
+     "date": "2022-11-07",
+     "base": "2024-05-10_MCM00000551",
+     "meeting_title": "Medford Energy And Environment Commmittee 11-07-22",
+     "title": "Draft Tree Ordinance Status",
+     "label": "M06#7"
     },
     {
      "video_id": "MCM00000568",
@@ -140,7 +70,16 @@
      "base": "2024-05-10_MCM00000568",
      "meeting_title": "Medford Energy And Environment Commmittee 01-08-24",
      "title": "Tree Ordinance Endorsement",
-     "label": "M17#4"
+     "label": "M19#4"
+    },
+    {
+     "video_id": "MCM00000570",
+     "t": 1957,
+     "date": "2024-03-04",
+     "base": "2024-05-10_MCM00000570",
+     "meeting_title": "Medford Energy And Environment Commmittee 03-04-24",
+     "title": "Trees Medford and Tree Ordinances Update",
+     "label": "M21#3"
     },
     {
      "video_id": "MCM00001631",
@@ -149,16 +88,7 @@
      "base": "2024-12-06_MCM00001631",
      "meeting_title": "Medford Energy And Environment Committee 11-13-24",
      "title": "Trees Medford Ordinances and Significant Trees Project",
-     "label": "M24#5"
-    },
-    {
-     "video_id": "MCM00001610",
-     "t": 3294,
-     "date": "2024-12-02",
-     "base": "2024-12-03_MCM00001610",
-     "meeting_title": "Medford Energy And Environment Committee 12-02-24",
-     "title": "Trees Medford and Draft Tree Ordinances Update",
-     "label": "M25#5"
+     "label": "M26#5"
     },
     {
      "video_id": "CAS00002489",
@@ -167,7 +97,7 @@
      "base": "2026-07-21_CAS00002489",
      "meeting_title": "Energy and Environment 07/20/26",
      "title": "Member Updates and Public Tree Ordinance",
-     "label": "M33#4"
+     "label": "M38#4"
     },
     {
      "video_id": "CAS00002522",
@@ -176,14 +106,129 @@
      "base": "2026-09-15_CAS00002522",
      "meeting_title": "Energy and Environment 09/14/26",
      "title": "Local Tree Initiative Updates",
-     "label": "M34#3"
+     "label": "M39#3"
+    },
+    {
+     "video_id": "CAS00002522",
+     "t": 3568,
+     "date": "2026-09-14",
+     "base": "2026-09-15_CAS00002522",
+     "meeting_title": "Energy and Environment 09/14/26",
+     "title": "Homeowner Tree Insurance Protection Legislation",
+     "label": "M39#8"
     }
    ]
   },
   {
-   "name": "Building Decarbonization and Electrify Medford Campaign",
+   "name": "Annual Harvest Your Energy Festival",
    "status": "ongoing",
-   "summary": "The committee pursued residential and building electrification initiatives, examining heat pump technology, regional coaching models, and financing options (M05#2, M07#8, M12#6). Using a grant from MassCEC, the city launched the Electrify Medford program to recruit and train energy coaches to assist residents with heat pump retrofits and energy assessments (M13#5, M17#6, M21#2). The committee also tracked decarbonization efforts across municipal properties, including school HVAC upgrades and heat pump installations (M18#3, M22#3, M26#5). Electrify Medford outreach and home electrification support continued alongside advocacy for Mass Save funding (M28#4, M31#2, M31#5, M34#2).",
+   "summary": "Each year, the committee coordinates logistics, recruitment, and event planning for the autumn Harvest Your Energy Festival [M01#1, M03#3]. The event serves as a central venue for community outreach, hosting exhibitors, wind turbine tours, and recycling collections for electronics and textiles [M05#5, M06#5, M15#3]. The festival continually refined its operations over the years, introducing recycling fees to cover television and monitor processing costs [M08#5, M15#3] and providing free shuttle transit to improve accessibility [M25#3]. Across successive years, the event maintained strong community participation [M26#4], with logistics, volunteer recruitment, and specialty recycling vendor demonstrations remaining an active priority through autumn 2026 [M31#5, M38#3, M40#1].",
+   "citations": [
+    {
+     "video_id": "MCM00000552",
+     "t": 151,
+     "date": "2022-04-04",
+     "base": "2024-05-10_MCM00000552",
+     "meeting_title": "Medford Energy And Environment Commmittee 04-04-22",
+     "title": "Administrative and Festival Updates",
+     "label": "M01#1"
+    },
+    {
+     "video_id": "MCM00000549",
+     "t": 1389,
+     "date": "2022-06-06",
+     "base": "2024-05-10_MCM00000549",
+     "meeting_title": "Medford Energy And Environment Commmittee 06-06-22",
+     "title": "Harvest Your Energy Festival",
+     "label": "M03#3"
+    },
+    {
+     "video_id": "MCM00000550",
+     "t": 1369,
+     "date": "2022-10-03",
+     "base": "2024-05-10_MCM00000550",
+     "meeting_title": "Medford Energy And Environment Commmittee 10-03-22",
+     "title": "Harvest Your Energy Festival Planning",
+     "label": "M05#5"
+    },
+    {
+     "video_id": "MCM00000551",
+     "t": 2930,
+     "date": "2022-11-07",
+     "base": "2024-05-10_MCM00000551",
+     "meeting_title": "Medford Energy And Environment Commmittee 11-07-22",
+     "title": "Harvester Energy Festival Review",
+     "label": "M06#5"
+    },
+    {
+     "video_id": "MCM00000547",
+     "t": 988,
+     "date": "2022-12-05",
+     "base": "2024-05-10_MCM00000547",
+     "meeting_title": "Medford Energy And Environment Commmittee 12-05-22",
+     "title": "Harvest Your Energy Festival Logistics",
+     "label": "M08#5"
+    },
+    {
+     "video_id": "MCM00000558",
+     "t": 782,
+     "date": "2023-10-02",
+     "base": "2024-05-10_MCM00000558",
+     "meeting_title": "Medford Energy And Environment Commmittee 10-02-23",
+     "title": "Harvest Your Energy Festival Planning",
+     "label": "M15#3"
+    },
+    {
+     "video_id": "MCM00001626",
+     "t": 565,
+     "date": "2024-10-07",
+     "base": "2024-12-05_MCM00001626",
+     "meeting_title": "Medford Energy And Environment Committee 10-07-24",
+     "title": "Harvest Your Energy Festival Logistics",
+     "label": "M25#3"
+    },
+    {
+     "video_id": "MCM00001631",
+     "t": 1729,
+     "date": "2024-11-13",
+     "base": "2024-12-06_MCM00001631",
+     "meeting_title": "Medford Energy And Environment Committee 11-13-24",
+     "title": "Harvest Your Energy Festival Debrief",
+     "label": "M26#4"
+    },
+    {
+     "video_id": "MCM00001823",
+     "t": 1961,
+     "date": "2025-10-06",
+     "base": "2025-10-10_MCM00001823",
+     "meeting_title": "Medford Energy And Environment Committee 10-06-25",
+     "title": "Harvest Your Energy Festival Preparation",
+     "label": "M31#5"
+    },
+    {
+     "video_id": "CAS00002489",
+     "t": 643,
+     "date": "2026-07-20",
+     "base": "2026-07-21_CAS00002489",
+     "meeting_title": "Energy and Environment 07/20/26",
+     "title": "Harvest Your Energy Festival Planning",
+     "label": "M38#3"
+    },
+    {
+     "video_id": "CAS00002550",
+     "t": 2,
+     "date": "2026-10-05",
+     "base": "2026-10-06_CAS00002550",
+     "meeting_title": "Energy and Environment 10/05/26",
+     "title": "Meeting Opening and Volunteer Appeals",
+     "label": "M40#1"
+    }
+   ]
+  },
+  {
+   "name": "Residential building electrification and heat pumps",
+   "status": "ongoing",
+   "summary": "The committee prioritized residential decarbonization, receiving early briefings on Arlington and Melrose heat pump coaching models [M09#8, M14#6] and hosting technical webinars on electrification incentives [M07#2, M07#3]. In 2024, the city launched the MassCEC-funded Electrify Medford outreach campaign, with the committee providing input on coach recruitment, volunteer training, and resident case studies to alleviate concerns over heating reliability [M19#6, M21#2, M23#2]. The committee also tracked the city's acceptance into the Mass Save Community First Partnership [M28#5] and monitored school HVAC heat pump upgrades [M23#5, M29#2]. In 2026, the committee formally approved sending advocacy letters to state legislators opposing proposed funding cuts to Mass Save [M35#2, M36#5].",
    "citations": [
     {
      "video_id": "MCM00000557",
@@ -192,7 +237,16 @@
      "base": "2024-05-10_MCM00000557",
      "meeting_title": "Medford Energy And Environment Commmittee 11-17-22",
      "title": "Presentation on Building Electrification and Heat Pump Technology",
-     "label": "M05#2"
+     "label": "M07#2"
+    },
+    {
+     "video_id": "MCM00000557",
+     "t": 1393,
+     "date": "2022-11-17",
+     "base": "2024-05-10_MCM00000557",
+     "meeting_title": "Medford Energy And Environment Commmittee 11-17-22",
+     "title": "Overview of State and Federal Financial Incentives",
+     "label": "M07#3"
     },
     {
      "video_id": "MCM00000564",
@@ -201,7 +255,7 @@
      "base": "2024-05-10_MCM00000564",
      "meeting_title": "Medford Energy And Environment Commmittee 01-09-23",
      "title": "Electrify Arlington Presentation",
-     "label": "M07#8"
+     "label": "M09#8"
     },
     {
      "video_id": "MCM00000563",
@@ -210,16 +264,7 @@
      "base": "2024-05-10_MCM00000563",
      "meeting_title": "Medford Energy And Environment Commmittee 06-05-23",
      "title": "Melrose Heat Pump Program Presentation",
-     "label": "M12#6"
-    },
-    {
-     "video_id": "MCM00000558",
-     "t": 4263,
-     "date": "2023-10-02",
-     "base": "2024-05-10_MCM00000558",
-     "meeting_title": "Medford Energy And Environment Commmittee 10-02-23",
-     "title": "Decarbonization Outreach Campaign Grant",
-     "label": "M13#5"
+     "label": "M14#6"
     },
     {
      "video_id": "MCM00000568",
@@ -228,16 +273,16 @@
      "base": "2024-05-10_MCM00000568",
      "meeting_title": "Medford Energy And Environment Commmittee 01-08-24",
      "title": "Electrify Medford Outreach Plan",
-     "label": "M17#6"
+     "label": "M19#6"
     },
     {
-     "video_id": "MCM00000569",
-     "t": 724,
-     "date": "2024-02-05",
-     "base": "2024-05-10_MCM00000569",
-     "meeting_title": "Medford Energy And Environment Commmittee 02-05-24",
-     "title": "Climate Policy Initiatives and Sustainability Updates",
-     "label": "M18#3"
+     "video_id": "MCM00000570",
+     "t": 383,
+     "date": "2024-03-04",
+     "base": "2024-05-10_MCM00000570",
+     "meeting_title": "Medford Energy And Environment Commmittee 03-04-24",
+     "title": "Municipal Staff Updates",
+     "label": "M21#2"
     },
     {
      "video_id": "MCM00000572",
@@ -246,16 +291,16 @@
      "base": "2024-05-10_MCM00000572",
      "meeting_title": "Medford Energy And Environment Commmittee 05-06-24",
      "title": "Electrify Medford and Energy Coaching",
-     "label": "M21#2"
+     "label": "M23#2"
     },
     {
-     "video_id": "MCM00000770",
-     "t": 605,
-     "date": "2024-06-03",
-     "base": "2024-06-24_MCM00000770",
-     "meeting_title": "Medford Energy And Environment Committee 06-03-24",
-     "title": "City Climate Initiatives Update",
-     "label": "M22#3"
+     "video_id": "MCM00000572",
+     "t": 761,
+     "date": "2024-05-06",
+     "base": "2024-05-10_MCM00000572",
+     "meeting_title": "Medford Energy And Environment Commmittee 05-06-24",
+     "title": "School HVAC Upgrades and Resilience Hubs",
+     "label": "M23#5"
     },
     {
      "video_id": "MCM00001700",
@@ -264,25 +309,25 @@
      "base": "2025-01-09_MCM00001700",
      "meeting_title": "Medford Energy And Environment Committee 01-06-25",
      "title": "City Climate Planner Updates",
-     "label": "M26#5"
+     "label": "M28#5"
     },
     {
-     "video_id": "MCM00001758",
-     "t": 1970,
-     "date": "2025-03-03",
-     "base": "2025-03-04_MCM00001758",
-     "meeting_title": "Medford Energy And Environment Committee 03-03-25",
-     "title": "Municipal Energy Updates",
-     "label": "M28#4"
+     "video_id": "MCM00001725",
+     "t": 429,
+     "date": "2025-02-03",
+     "base": "2025-02-04_MCM00001725",
+     "meeting_title": "Medford Energy And Environment Committee 02-03-25",
+     "title": "Municipal Updates",
+     "label": "M29#2"
     },
     {
-     "video_id": "CAS00002372",
-     "t": 231,
-     "date": "2026-04-06",
-     "base": "2026-04-08_CAS00002372",
-     "meeting_title": "Energy and Environment 04/06/26",
-     "title": "City Staff Updates",
-     "label": "M31#2"
+     "video_id": "CAS00002338",
+     "t": 318,
+     "date": "2026-03-02",
+     "base": "2026-03-05_CAS00002338",
+     "meeting_title": "Energy and Environment 03/02/26",
+     "title": "City Updates and Mass Save Legislation",
+     "label": "M35#2"
     },
     {
      "video_id": "CAS00002372",
@@ -291,24 +336,24 @@
      "base": "2026-04-08_CAS00002372",
      "meeting_title": "Energy and Environment 04/06/26",
      "title": "Mass Save Advocacy Letter",
-     "label": "M31#5"
-    },
-    {
-     "video_id": "CAS00002522",
-     "t": 152,
-     "date": "2026-09-14",
-     "base": "2026-09-15_CAS00002522",
-     "meeting_title": "Energy and Environment 09/14/26",
-     "title": "Residential Sustainability and Heat Pump Rebates",
-     "label": "M34#2"
+     "label": "M36#5"
     }
    ]
   },
   {
-   "name": "Waste Management, Composting, and Zero-Waste Programs",
+   "name": "Solid waste policy, collection changes, and plastic reduction",
    "status": "ongoing",
-   "summary": "Committee discussions on solid waste encompassed long-term waste contract procurement, recycling contamination reduction, and curbside composting expansion (M02#4, M03#6, M07#3). The city launched curbside composting and expanded public sign-ups while exploring zero-waste goals and container reduction initiatives (M18#3, M21#4, M28#3). In 2026, the committee debated staff proposals for bi-weekly trash collection and pay-as-you-throw systems to reduce waste volumes, while addressing public concerns about service changes and pest control (M30#2, M31#4, M32#7).",
+   "summary": "Beginning with the formation of the city's Solid Waste Task Force and contract procurement [M02#2, M04#4], the committee actively promoted municipal zero-waste goals and the rollout of free curbside composting [M20#3, M23#4]. In late 2025 and early 2026, discussion turned to a contentious city proposal to move to bi-weekly trash collection and implement a pay-as-you-throw framework, prompting committee debates regarding rodent control, sanitation, diaper disposal, and resident communication [M32#5, M33#2, M35#4, M37#7]. Concurrently, the committee targeted container waste by surveying restaurants and voting to approve an advisory memo against the use of non-recyclable black plastic takeout containers [M30#3, M35#3, M39#1]. Members also organized zero-waste swap events, evaluated commercial specialty recyclers, and tracked state plastics legislation [M36#6, M37#6, M38#5].",
    "citations": [
+    {
+     "video_id": "MCM00000556",
+     "t": 491,
+     "date": "2022-05-02",
+     "base": "2024-05-10_MCM00000556",
+     "meeting_title": "Medford Energy And Environment Commmittee 05-02-22",
+     "title": "Administrative Updates and Announcements",
+     "label": "M02#2"
+    },
     {
      "video_id": "MCM00000548",
      "t": 3275,
@@ -316,25 +361,7 @@
      "base": "2024-05-10_MCM00000548",
      "meeting_title": "Medford Energy And Environment Commmittee 09-12-22",
      "title": "Solid Waste Contract and Zero-Waste Initiatives",
-     "label": "M02#4"
-    },
-    {
-     "video_id": "MCM00000550",
-     "t": 4023,
-     "date": "2022-10-03",
-     "base": "2024-05-10_MCM00000550",
-     "meeting_title": "Medford Energy And Environment Commmittee 10-03-22",
-     "title": "Solid Waste Contract and Task Force Progress",
-     "label": "M03#6"
-    },
-    {
-     "video_id": "MCM00000564",
-     "t": 734,
-     "date": "2023-01-09",
-     "base": "2024-05-10_MCM00000564",
-     "meeting_title": "Medford Energy And Environment Commmittee 01-09-23",
-     "title": "Waste Initiatives Status",
-     "label": "M07#3"
+     "label": "M04#4"
     },
     {
      "video_id": "MCM00000569",
@@ -343,7 +370,7 @@
      "base": "2024-05-10_MCM00000569",
      "meeting_title": "Medford Energy And Environment Commmittee 02-05-24",
      "title": "Climate Policy Initiatives and Sustainability Updates",
-     "label": "M18#3"
+     "label": "M20#3"
     },
     {
      "video_id": "MCM00000572",
@@ -352,7 +379,7 @@
      "base": "2024-05-10_MCM00000572",
      "meeting_title": "Medford Energy And Environment Commmittee 05-06-24",
      "title": "Curbside Composting and Rain Barrel Events",
-     "label": "M21#4"
+     "label": "M23#4"
     },
     {
      "video_id": "MCM00001758",
@@ -361,7 +388,16 @@
      "base": "2025-03-04_MCM00001758",
      "meeting_title": "Medford Energy And Environment Committee 03-03-25",
      "title": "Single-Use Plastic Takeout Containers Project",
-     "label": "M28#3"
+     "label": "M30#3"
+    },
+    {
+     "video_id": "CAS00002273",
+     "t": 2342,
+     "date": "2025-12-01",
+     "base": "2025-12-02_CAS00002273",
+     "meeting_title": "Energy and Environment 12/01/25",
+     "title": "Proposed Bi-Weekly Trash Collection Program",
+     "label": "M32#5"
     },
     {
      "video_id": "MCM00001831",
@@ -370,77 +406,34 @@
      "base": "2026-01-09_MCM00001831",
      "meeting_title": "Medford Energy And Environment Committee 1-5-26",
      "title": "Trash Policy and Zero Waste Initiatives",
-     "label": "M30#2"
+     "label": "M33#2"
+    },
+    {
+     "video_id": "CAS00002338",
+     "t": 1959,
+     "date": "2026-03-02",
+     "base": "2026-03-05_CAS00002338",
+     "meeting_title": "Energy and Environment 03/02/26",
+     "title": "Black Plastic Reduction Memo",
+     "label": "M35#3"
+    },
+    {
+     "video_id": "CAS00002338",
+     "t": 3528,
+     "date": "2026-03-02",
+     "base": "2026-03-05_CAS00002338",
+     "meeting_title": "Energy and Environment 03/02/26",
+     "title": "Pay-As-You-Throw Waste Management Discussion",
+     "label": "M35#4"
     },
     {
      "video_id": "CAS00002372",
-     "t": 2964,
+     "t": 5158,
      "date": "2026-04-06",
      "base": "2026-04-08_CAS00002372",
      "meeting_title": "Energy and Environment 04/06/26",
-     "title": "Discussion on Proposed Biweekly Trash Pickup",
-     "label": "M31#4"
-    },
-    {
-     "video_id": "CAS00002418",
-     "t": 4491,
-     "date": "2026-05-05",
-     "base": "2026-05-05_CAS00002418",
-     "meeting_title": "Energy and Environment MM/DD/YY",
-     "title": "Pay-As-You-Throw and Waste Management Discussion",
-     "label": "M32#7"
-    }
-   ]
-  },
-  {
-   "name": "Integrated Pest Management and Rodenticide Restrictions",
-   "status": "ongoing",
-   "summary": "Following wildlife poisoning deaths, the committee began advocating for non-toxic rodent control methods and alternatives to anticoagulant rodenticides (M10#6, M11#6, M12#4). Members monitored state-level rodenticide legislation, engaged with public safety concerns, and discussed municipal options for restricting harmful pest control toxins (M24#8, M25#7, M32#6). Educational presentations from wildlife conservation advocates highlighted alternative pest management techniques and local policy frameworks (M34#6, M35#7).",
-   "citations": [
-    {
-     "video_id": "MCM00000561",
-     "t": 4447,
-     "date": "2023-04-12",
-     "base": "2024-05-10_MCM00000561",
-     "meeting_title": "Medford Energy And Environment Commmittee 04-12-23",
-     "title": "Rodent Control and Rodenticide Alternatives",
-     "label": "M10#6"
-    },
-    {
-     "video_id": "MCM00000565",
-     "t": 2792,
-     "date": "2023-05-01",
-     "base": "2024-05-10_MCM00000565",
-     "meeting_title": "Medford Energy And Environment Commmittee 05-01-23",
-     "title": "Report on Meeting with the Mayor",
-     "label": "M11#6"
-    },
-    {
-     "video_id": "MCM00000563",
-     "t": 969,
-     "date": "2023-06-05",
-     "base": "2024-05-10_MCM00000563",
-     "meeting_title": "Medford Energy And Environment Commmittee 06-05-23",
-     "title": "Rodent Control Education",
-     "label": "M12#4"
-    },
-    {
-     "video_id": "MCM00001631",
-     "t": 4668,
-     "date": "2024-11-13",
-     "base": "2024-12-06_MCM00001631",
-     "meeting_title": "Medford Energy And Environment Committee 11-13-24",
-     "title": "Rodent Control and State Climate Legislation",
-     "label": "M24#8"
-    },
-    {
-     "video_id": "MCM00001610",
-     "t": 5473,
-     "date": "2024-12-02",
-     "base": "2024-12-03_MCM00001610",
-     "meeting_title": "Medford Energy And Environment Committee 12-02-24",
-     "title": "New Business and Rodenticide Advocacy Update",
-     "label": "M25#7"
+     "title": "Zero Waste and Urban Forestry Updates",
+     "label": "M36#6"
     },
     {
      "video_id": "CAS00002418",
@@ -449,365 +442,7 @@
      "base": "2026-05-05_CAS00002418",
      "meeting_title": "Energy and Environment MM/DD/YY",
      "title": "Legislative and Environmental Updates",
-     "label": "M32#6"
-    },
-    {
-     "video_id": "CAS00002522",
-     "t": 2431,
-     "date": "2026-09-14",
-     "base": "2026-09-15_CAS00002522",
-     "meeting_title": "Energy and Environment 09/14/26",
-     "title": "Rodenticide Restrictions and Pest Management",
-     "label": "M34#6"
-    },
-    {
-     "video_id": "CAS00002550",
-     "t": 1576,
-     "date": "2026-10-05",
-     "base": "2026-10-06_CAS00002550",
-     "meeting_title": "Energy and Environment 10/05/26",
-     "title": "Rodenticide Impacts on Wildlife",
-     "label": "M35#7"
-    }
-   ]
-  },
-  {
-   "name": "Climate Action and Adaptation Plan Tracking",
-   "status": "ongoing",
-   "summary": "The committee tracked municipal climate policies, building energy codes, and greenhouse gas reduction targets (M04#9, M09#8, M15#6). Staff presented updated greenhouse gas emissions inventories showing reductions in building energy emissions over time (M29#4). The committee established a framework to monitor implementation across approximately 150 action points in the city's Climate Action and Adaptation Plan (M29#6, M31#3, M32#5). Work on data collection and the five-year review of the climate plan continued into late 2026 (M34#9, M35#6).",
-   "citations": [
-    {
-     "video_id": "MCM00000551",
-     "t": 5898,
-     "date": "2022-11-07",
-     "base": "2024-05-10_MCM00000551",
-     "meeting_title": "Medford Energy And Environment Commmittee 11-07-22",
-     "title": "Solid Waste and Climate Policy Updates",
-     "label": "M04#9"
-    },
-    {
-     "video_id": "MCM00000560",
-     "t": 5773,
-     "date": "2023-03-06",
-     "base": "2024-05-10_MCM00000560",
-     "meeting_title": "Medford Energy And Environment Commmittee 03-06-23",
-     "title": "Specialized Opt-In Stretch Code",
-     "label": "M09#8"
-    },
-    {
-     "video_id": "MCM00000559",
-     "t": 2898,
-     "date": "2023-11-06",
-     "base": "2024-05-10_MCM00000559",
-     "meeting_title": "Medford Energy And Environment Commmittee 11-06-23",
-     "title": "Municipal Energy and Climate Updates",
-     "label": "M15#6"
-    },
-    {
-     "video_id": "MCM00001823",
-     "t": 1280,
-     "date": "2025-10-06",
-     "base": "2025-10-10_MCM00001823",
-     "meeting_title": "Medford Energy And Environment Committee 10-06-25",
-     "title": "Greenhouse Gas Inventory",
-     "label": "M29#4"
-    },
-    {
-     "video_id": "MCM00001823",
-     "t": 2766,
-     "date": "2025-10-06",
-     "base": "2025-10-10_MCM00001823",
-     "meeting_title": "Medford Energy And Environment Committee 10-06-25",
-     "title": "Climate Action Plan Monitoring",
-     "label": "M29#6"
-    },
-    {
-     "video_id": "CAS00002372",
-     "t": 829,
-     "date": "2026-04-06",
-     "base": "2026-04-08_CAS00002372",
-     "meeting_title": "Energy and Environment 04/06/26",
-     "title": "Climate Action Monitoring",
-     "label": "M31#3"
-    },
-    {
-     "video_id": "CAS00002418",
-     "t": 2004,
-     "date": "2026-05-05",
-     "base": "2026-05-05_CAS00002418",
-     "meeting_title": "Energy and Environment MM/DD/YY",
-     "title": "Climate Action Plan Progress Review",
-     "label": "M32#5"
-    },
-    {
-     "video_id": "CAS00002522",
-     "t": 3630,
-     "date": "2026-09-14",
-     "base": "2026-09-15_CAS00002522",
-     "meeting_title": "Energy and Environment 09/14/26",
-     "title": "Climate Action and Adaptation Plan Tracking",
-     "label": "M34#9"
-    },
-    {
-     "video_id": "CAS00002550",
-     "t": 1000,
-     "date": "2026-10-05",
-     "base": "2026-10-06_CAS00002550",
-     "meeting_title": "Energy and Environment 10/05/26",
-     "title": "Climate Action and Adaptation Plan Tracking",
-     "label": "M35#6"
-    }
-   ]
-  },
-  {
-   "name": "Ecological Restoration, Urban Meadows, and Green Space",
-   "status": "ongoing",
-   "summary": "The committee promoted urban meadows, pollinator gardens, and tree canopy analysis to enhance local biodiversity and climate resilience (M08#2, M09#4, M10#7). Members coordinated with student groups and regional organizations to propose native pollinator plantings across city parks (M20#4, M22#6). The committee also evaluated zoning proposals, such as a green score requirement for developments, and supported community initiatives like pocket forests (M27#3, M29#7, M34#3).",
-   "citations": [
-    {
-     "video_id": "MCM00000566",
-     "t": 1339,
-     "date": "2023-02-06",
-     "base": "2024-05-10_MCM00000566",
-     "meeting_title": "Medford Energy And Environment Commmittee 02-06-23",
-     "title": "iTree Software Tree Canopy Presentation",
-     "label": "M08#2"
-    },
-    {
-     "video_id": "MCM00000560",
-     "t": 833,
-     "date": "2023-03-06",
-     "base": "2024-05-10_MCM00000560",
-     "meeting_title": "Medford Energy And Environment Commmittee 03-06-23",
-     "title": "Committee Priorities for 2023",
-     "label": "M09#4"
-    },
-    {
-     "video_id": "MCM00000561",
-     "t": 5800,
-     "date": "2023-04-12",
-     "base": "2024-05-10_MCM00000561",
-     "meeting_title": "Medford Energy And Environment Commmittee 04-12-23",
-     "title": "Urban Meadows Presentation",
-     "label": "M10#7"
-    },
-    {
-     "video_id": "MCM00000571",
-     "t": 2818,
-     "date": "2024-04-01",
-     "base": "2024-05-10_MCM00000571",
-     "meeting_title": "Medford Energy And Environment Commmittee 04-01-24",
-     "title": "Discussion of Committee Priorities",
-     "label": "M20#4"
-    },
-    {
-     "video_id": "MCM00000770",
-     "t": 2520,
-     "date": "2024-06-03",
-     "base": "2024-06-24_MCM00000770",
-     "meeting_title": "Medford Energy And Environment Committee 06-03-24",
-     "title": "City Park Pollinator Gardens",
-     "label": "M22#6"
-    },
-    {
-     "video_id": "MCM00001725",
-     "t": 702,
-     "date": "2025-02-03",
-     "base": "2025-02-04_MCM00001725",
-     "meeting_title": "Medford Energy And Environment Committee 02-03-25",
-     "title": "Green Score Zoning Overhaul",
-     "label": "M27#3"
-    },
-    {
-     "video_id": "MCM00001823",
-     "t": 3787,
-     "date": "2025-10-06",
-     "base": "2025-10-10_MCM00001823",
-     "meeting_title": "Medford Energy And Environment Committee 10-06-25",
-     "title": "Project Updates and New Business",
-     "label": "M29#7"
-    },
-    {
-     "video_id": "CAS00002522",
-     "t": 258,
-     "date": "2026-09-14",
-     "base": "2026-09-15_CAS00002522",
-     "meeting_title": "Energy and Environment 09/14/26",
-     "title": "Local Tree Initiative Updates",
-     "label": "M34#3"
-    }
-   ]
-  }
- ],
- "periods": [
-  {
-   "period": "2022-2023 term",
-   "narrative": "During this term, the committee disbanded formal subcommittees to comply with Open Meeting Law, launched planning for annual Harvest Your Energy Festivals, and evaluated draft tree ordinances and building heat pump programs. Members also reviewed waste contract planning, flooding resilience, and non-toxic rodent control options.",
-   "citations": [
-    {
-     "video_id": "MCM00000549",
-     "t": 2143,
-     "date": "2022-06-06",
-     "base": "2024-05-10_MCM00000549",
-     "meeting_title": "Medford Energy And Environment Commmittee 06-06-22",
-     "title": "Open Meeting Law and Subcommittee Disbandment",
-     "label": "M01#4"
-    },
-    {
-     "video_id": "MCM00000550",
-     "t": 5246,
-     "date": "2022-10-03",
-     "base": "2024-05-10_MCM00000550",
-     "meeting_title": "Medford Energy And Environment Commmittee 10-03-22",
-     "title": "Medford Tree Ordinance Discussion",
-     "label": "M03#7"
-    },
-    {
-     "video_id": "MCM00000557",
-     "t": 627,
-     "date": "2022-11-17",
-     "base": "2024-05-10_MCM00000557",
-     "meeting_title": "Medford Energy And Environment Commmittee 11-17-22",
-     "title": "Presentation on Building Electrification and Heat Pump Technology",
-     "label": "M05#2"
-    },
-    {
-     "video_id": "MCM00000561",
-     "t": 4447,
-     "date": "2023-04-12",
-     "base": "2024-05-10_MCM00000561",
-     "meeting_title": "Medford Energy And Environment Commmittee 04-12-23",
-     "title": "Rodent Control and Rodenticide Alternatives",
-     "label": "M10#6"
-    },
-    {
-     "video_id": "MCM00000558",
-     "t": 4263,
-     "date": "2023-10-02",
-     "base": "2024-05-10_MCM00000558",
-     "meeting_title": "Medford Energy And Environment Commmittee 10-02-23",
-     "title": "Decarbonization Outreach Campaign Grant",
-     "label": "M13#5"
-    },
-    {
-     "video_id": "MCM00000567",
-     "t": 213,
-     "date": "2023-11-01",
-     "base": "2024-05-10_MCM00000567",
-     "meeting_title": "Medford Energy And Environment Commmittee 11-01-23",
-     "title": "Resilient Mystic Collaborative Overview",
-     "label": "M14#2"
-    },
-    {
-     "video_id": "MCM00000559",
-     "t": 3800,
-     "date": "2023-11-06",
-     "base": "2024-05-10_MCM00000559",
-     "meeting_title": "Medford Energy And Environment Commmittee 11-06-23",
-     "title": "Tree Ordinance Revisions",
-     "label": "M15#7"
-    }
-   ]
-  },
-  {
-   "period": "2024-2025 term",
-   "narrative": "The committee endorsed draft public and private tree ordinances, launched the MassCEC-funded Electrify Medford outreach campaign, and tracked citywide curbside composting expansion. Discussions also encompassed state climate legislation, Green Score zoning proposals, greenhouse gas inventory tracking, and initial monitoring of the city's Climate Action Plan.",
-   "citations": [
-    {
-     "video_id": "MCM00000568",
-     "t": 2309,
-     "date": "2024-01-08",
-     "base": "2024-05-10_MCM00000568",
-     "meeting_title": "Medford Energy And Environment Commmittee 01-08-24",
-     "title": "Tree Ordinance Endorsement",
-     "label": "M17#4"
-    },
-    {
-     "video_id": "MCM00000571",
-     "t": 1646,
-     "date": "2024-04-01",
-     "base": "2024-05-10_MCM00000571",
-     "meeting_title": "Medford Energy And Environment Commmittee 04-01-24",
-     "title": "Resolution on Climate Change Superfund Bill",
-     "label": "M20#3"
-    },
-    {
-     "video_id": "MCM00000572",
-     "t": 185,
-     "date": "2024-05-06",
-     "base": "2024-05-10_MCM00000572",
-     "meeting_title": "Medford Energy And Environment Commmittee 05-06-24",
-     "title": "Electrify Medford and Energy Coaching",
-     "label": "M21#2"
-    },
-    {
-     "video_id": "MCM00000572",
-     "t": 1728,
-     "date": "2024-05-06",
-     "base": "2024-05-10_MCM00000572",
-     "meeting_title": "Medford Energy And Environment Commmittee 05-06-24",
-     "title": "State Climate Legislation and Siting Reform",
-     "label": "M21#7"
-    },
-    {
-     "video_id": "MCM00001725",
-     "t": 702,
-     "date": "2025-02-03",
-     "base": "2025-02-04_MCM00001725",
-     "meeting_title": "Medford Energy And Environment Committee 02-03-25",
-     "title": "Green Score Zoning Overhaul",
-     "label": "M27#3"
-    },
-    {
-     "video_id": "MCM00001823",
-     "t": 1280,
-     "date": "2025-10-06",
-     "base": "2025-10-10_MCM00001823",
-     "meeting_title": "Medford Energy And Environment Committee 10-06-25",
-     "title": "Greenhouse Gas Inventory",
-     "label": "M29#4"
-    },
-    {
-     "video_id": "MCM00001823",
-     "t": 2766,
-     "date": "2025-10-06",
-     "base": "2025-10-10_MCM00001823",
-     "meeting_title": "Medford Energy And Environment Committee 10-06-25",
-     "title": "Climate Action Plan Monitoring",
-     "label": "M29#6"
-    }
-   ]
-  },
-  {
-   "period": "2026-2027 term",
-   "narrative": "The committee focused on waste collection proposals, including bi-weekly trash pickup and pay-as-you-throw systems, while continuing to track the implementation of the Climate Action and Adaptation Plan. Work also addressed public tree ordinance progress, Mass Save funding advocacy, data center regulatory impacts, and rodenticide restrictions.",
-   "citations": [
-    {
-     "video_id": "MCM00001831",
-     "t": 227,
-     "date": "2026-01-05",
-     "base": "2026-01-09_MCM00001831",
-     "meeting_title": "Medford Energy And Environment Committee 1-5-26",
-     "title": "Trash Policy and Zero Waste Initiatives",
-     "label": "M30#2"
-    },
-    {
-     "video_id": "CAS00002372",
-     "t": 4317,
-     "date": "2026-04-06",
-     "base": "2026-04-08_CAS00002372",
-     "meeting_title": "Energy and Environment 04/06/26",
-     "title": "Mass Save Advocacy Letter",
-     "label": "M31#5"
-    },
-    {
-     "video_id": "CAS00002418",
-     "t": 2004,
-     "date": "2026-05-05",
-     "base": "2026-05-05_CAS00002418",
-     "meeting_title": "Energy and Environment MM/DD/YY",
-     "title": "Climate Action Plan Progress Review",
-     "label": "M32#5"
+     "label": "M37#6"
     },
     {
      "video_id": "CAS00002418",
@@ -816,25 +451,210 @@
      "base": "2026-05-05_CAS00002418",
      "meeting_title": "Energy and Environment MM/DD/YY",
      "title": "Pay-As-You-Throw and Waste Management Discussion",
-     "label": "M32#7"
+     "label": "M37#7"
     },
     {
      "video_id": "CAS00002489",
-     "t": 1802,
+     "t": 2419,
      "date": "2026-07-20",
      "base": "2026-07-21_CAS00002489",
      "meeting_title": "Energy and Environment 07/20/26",
-     "title": "Member Updates and Public Tree Ordinance",
-     "label": "M33#4"
+     "title": "Ridwell Specialty Recycling Discussion",
+     "label": "M38#5"
     },
     {
      "video_id": "CAS00002522",
-     "t": 1320,
+     "t": 2,
      "date": "2026-09-14",
      "base": "2026-09-15_CAS00002522",
      "meeting_title": "Energy and Environment 09/14/26",
-     "title": "Environmental Impacts of Data Centers",
-     "label": "M34#5"
+     "title": "Black Plastic Zero Waste Initiative Update",
+     "label": "M39#1"
+    }
+   ]
+  },
+  {
+   "name": "Climate Action and Adaptation Plan implementation and tracking",
+   "status": "ongoing",
+   "summary": "Following the completion of the city's Climate Action Plan [M02#2], the committee established a systematic process to monitor municipal progress across its goals [M31#6, M32#6]. In early 2026, co-chair Josh Ekhart-Lee developed a dedicated spreadsheet framework enabling members to volunteer as liaisons to city departments tracking energy, building, and stormwater strategies [M34#4, M35#5, M36#3]. The committee conducted regular progress reviews covering greenhouse gas emissions trends, net-zero high school designs, and zoning recodification [M31#4, M37#4, M37#5]. By late 2026, tracking efforts had expanded to cover approximately 150 action points in preparation for a formal five-year plan review and gap analysis [M39#9, M40#6].",
+   "citations": [
+    {
+     "video_id": "MCM00000556",
+     "t": 491,
+     "date": "2022-05-02",
+     "base": "2024-05-10_MCM00000556",
+     "meeting_title": "Medford Energy And Environment Commmittee 05-02-22",
+     "title": "Administrative Updates and Announcements",
+     "label": "M02#2"
+    },
+    {
+     "video_id": "MCM00001823",
+     "t": 1280,
+     "date": "2025-10-06",
+     "base": "2025-10-10_MCM00001823",
+     "meeting_title": "Medford Energy And Environment Committee 10-06-25",
+     "title": "Greenhouse Gas Inventory",
+     "label": "M31#4"
+    },
+    {
+     "video_id": "MCM00001823",
+     "t": 2766,
+     "date": "2025-10-06",
+     "base": "2025-10-10_MCM00001823",
+     "meeting_title": "Medford Energy And Environment Committee 10-06-25",
+     "title": "Climate Action Plan Monitoring",
+     "label": "M31#6"
+    },
+    {
+     "video_id": "CAS00002273",
+     "t": 3805,
+     "date": "2025-12-01",
+     "base": "2025-12-02_CAS00002273",
+     "meeting_title": "Energy and Environment 12/01/25",
+     "title": "Additional Priorities and Climate Action Plan Monitoring",
+     "label": "M32#6"
+    },
+    {
+     "video_id": "CAS00002314",
+     "t": 5460,
+     "date": "2026-02-02",
+     "base": "2026-02-03_CAS00002314",
+     "meeting_title": "Energy and Environment 2/2/26",
+     "title": "Climate Action Plan Tracking Framework",
+     "label": "M34#4"
+    },
+    {
+     "video_id": "CAS00002338",
+     "t": 5580,
+     "date": "2026-03-02",
+     "base": "2026-03-05_CAS00002338",
+     "meeting_title": "Energy and Environment 03/02/26",
+     "title": "Climate Action Plan Monitoring",
+     "label": "M35#5"
+    },
+    {
+     "video_id": "CAS00002372",
+     "t": 829,
+     "date": "2026-04-06",
+     "base": "2026-04-08_CAS00002372",
+     "meeting_title": "Energy and Environment 04/06/26",
+     "title": "Climate Action Monitoring",
+     "label": "M36#3"
+    },
+    {
+     "video_id": "CAS00002418",
+     "t": 1547,
+     "date": "2026-05-05",
+     "base": "2026-05-05_CAS00002418",
+     "meeting_title": "Energy and Environment MM/DD/YY",
+     "title": "New High School Sustainability Goals",
+     "label": "M37#4"
+    },
+    {
+     "video_id": "CAS00002418",
+     "t": 2004,
+     "date": "2026-05-05",
+     "base": "2026-05-05_CAS00002418",
+     "meeting_title": "Energy and Environment MM/DD/YY",
+     "title": "Climate Action Plan Progress Review",
+     "label": "M37#5"
+    },
+    {
+     "video_id": "CAS00002522",
+     "t": 3630,
+     "date": "2026-09-14",
+     "base": "2026-09-15_CAS00002522",
+     "meeting_title": "Energy and Environment 09/14/26",
+     "title": "Climate Action and Adaptation Plan Tracking",
+     "label": "M39#9"
+    },
+    {
+     "video_id": "CAS00002550",
+     "t": 1000,
+     "date": "2026-10-05",
+     "base": "2026-10-06_CAS00002550",
+     "meeting_title": "Energy and Environment 10/05/26",
+     "title": "Climate Action and Adaptation Plan Tracking",
+     "label": "M40#6"
+    }
+   ]
+  },
+  {
+   "name": "Pest management and rodenticide restrictions",
+   "status": "ongoing",
+   "summary": "Prompted by local wildlife deaths, the committee began examining the hazards of second-generation anticoagulant rodenticides in early 2023, exploring non-toxic alternatives like carbon dioxide and fertility control [M12#6, M13#6, M14#4]. Members tracked state-level rodenticide restriction bills and advocated for local pest management alternatives to protect predators [M26#8, M27#7, M30#8]. The issue gained renewed momentum in 2026 as members discussed municipal policy levers for bans [M37#6, M39#6]. In October 2026, Save Arlington Wildlife presented to the committee on the ecological impacts of rodenticides, presenting municipal restriction models and integrated pest management practices for the committee to examine [M40#7].",
+   "citations": [
+    {
+     "video_id": "MCM00000561",
+     "t": 4447,
+     "date": "2023-04-12",
+     "base": "2024-05-10_MCM00000561",
+     "meeting_title": "Medford Energy And Environment Commmittee 04-12-23",
+     "title": "Rodent Control and Rodenticide Alternatives",
+     "label": "M12#6"
+    },
+    {
+     "video_id": "MCM00000565",
+     "t": 2792,
+     "date": "2023-05-01",
+     "base": "2024-05-10_MCM00000565",
+     "meeting_title": "Medford Energy And Environment Commmittee 05-01-23",
+     "title": "Report on Meeting with the Mayor",
+     "label": "M13#6"
+    },
+    {
+     "video_id": "MCM00000563",
+     "t": 969,
+     "date": "2023-06-05",
+     "base": "2024-05-10_MCM00000563",
+     "meeting_title": "Medford Energy And Environment Commmittee 06-05-23",
+     "title": "Rodent Control Education",
+     "label": "M14#4"
+    },
+    {
+     "video_id": "MCM00001631",
+     "t": 4668,
+     "date": "2024-11-13",
+     "base": "2024-12-06_MCM00001631",
+     "meeting_title": "Medford Energy And Environment Committee 11-13-24",
+     "title": "Rodent Control and State Climate Legislation",
+     "label": "M26#8"
+    },
+    {
+     "video_id": "MCM00001610",
+     "t": 5473,
+     "date": "2024-12-02",
+     "base": "2024-12-03_MCM00001610",
+     "meeting_title": "Medford Energy And Environment Committee 12-02-24",
+     "title": "New Business and Rodenticide Advocacy Update",
+     "label": "M27#7"
+    },
+    {
+     "video_id": "MCM00001758",
+     "t": 4514,
+     "date": "2025-03-03",
+     "base": "2025-03-04_MCM00001758",
+     "meeting_title": "Medford Energy And Environment Committee 03-03-25",
+     "title": "New Business and Mayor's Meeting Preparation",
+     "label": "M30#8"
+    },
+    {
+     "video_id": "CAS00002418",
+     "t": 3331,
+     "date": "2026-05-05",
+     "base": "2026-05-05_CAS00002418",
+     "meeting_title": "Energy and Environment MM/DD/YY",
+     "title": "Legislative and Environmental Updates",
+     "label": "M37#6"
+    },
+    {
+     "video_id": "CAS00002522",
+     "t": 2431,
+     "date": "2026-09-14",
+     "base": "2026-09-15_CAS00002522",
+     "meeting_title": "Energy and Environment 09/14/26",
+     "title": "Rodenticide Restrictions and Pest Management",
+     "label": "M39#6"
     },
     {
      "video_id": "CAS00002550",
@@ -843,26 +663,233 @@
      "base": "2026-10-06_CAS00002550",
      "meeting_title": "Energy and Environment 10/05/26",
      "title": "Rodenticide Impacts on Wildlife",
-     "label": "M35#7"
+     "label": "M40#7"
+    }
+   ]
+  },
+  {
+   "name": "Building codes and clean energy zoning",
+   "status": "settled",
+   "summary": "The committee evaluated regional building energy standards, beginning in 2022 with discussions of the state's draft net-zero stretch code [M01#8]. In early 2023, the committee weighed participation in a fossil-fuel ban pilot against adopting the state's specialized opt-in stretch energy code, favoring the specialized code to support rigorous Home Energy Rating System standards without deterring development [M09#6, M11#8]. The committee monitored City Council's consideration through its third reading in late 2023 [M17#6, M18#7]. By early 2024, the specialized code took effect as the city appointed a new building commissioner to oversee implementation and conducted contractor training [M20#2, M21#2].",
+   "citations": [
+    {
+     "video_id": "MCM00000552",
+     "t": 5957,
+     "date": "2022-04-04",
+     "base": "2024-05-10_MCM00000552",
+     "meeting_title": "Medford Energy And Environment Commmittee 04-04-22",
+     "title": "Stretch Code and Net Zero Building Standards",
+     "label": "M01#8"
+    },
+    {
+     "video_id": "MCM00000564",
+     "t": 2010,
+     "date": "2023-01-09",
+     "base": "2024-05-10_MCM00000564",
+     "meeting_title": "Medford Energy And Environment Commmittee 01-09-23",
+     "title": "Fossil Fuel Ban Pilot Program",
+     "label": "M09#6"
+    },
+    {
+     "video_id": "MCM00000560",
+     "t": 5773,
+     "date": "2023-03-06",
+     "base": "2024-05-10_MCM00000560",
+     "meeting_title": "Medford Energy And Environment Commmittee 03-06-23",
+     "title": "Specialized Opt-In Stretch Code",
+     "label": "M11#8"
+    },
+    {
+     "video_id": "MCM00000559",
+     "t": 2898,
+     "date": "2023-11-06",
+     "base": "2024-05-10_MCM00000559",
+     "meeting_title": "Medford Energy And Environment Commmittee 11-06-23",
+     "title": "Municipal Energy and Climate Updates",
+     "label": "M17#6"
+    },
+    {
+     "video_id": "MCM00000562",
+     "t": 5253,
+     "date": "2023-12-04",
+     "base": "2024-05-10_MCM00000562",
+     "meeting_title": "Medford Energy And Environment Commmittee 12-04-23",
+     "title": "Municipal Climate Update",
+     "label": "M18#7"
+    },
+    {
+     "video_id": "MCM00000569",
+     "t": 425,
+     "date": "2024-02-05",
+     "base": "2024-05-10_MCM00000569",
+     "meeting_title": "Medford Energy And Environment Commmittee 02-05-24",
+     "title": "Administrative Updates",
+     "label": "M20#2"
+    },
+    {
+     "video_id": "MCM00000570",
+     "t": 383,
+     "date": "2024-03-04",
+     "base": "2024-05-10_MCM00000570",
+     "meeting_title": "Medford Energy And Environment Commmittee 03-04-24",
+     "title": "Municipal Staff Updates",
+     "label": "M21#2"
+    }
+   ]
+  }
+ ],
+ "periods": [
+  {
+   "period": "2022-2023 term",
+   "narrative": "During this term, the committee restructured its subcommittees to ensure Open Meeting Law compliance while focusing on draft tree preservation ordinances, community heat pump outreach, and the annual Harvest Your Energy Festival.",
+   "citations": [
+    {
+     "video_id": "MCM00000549",
+     "t": 2143,
+     "date": "2022-06-06",
+     "base": "2024-05-10_MCM00000549",
+     "meeting_title": "Medford Energy And Environment Commmittee 06-06-22",
+     "title": "Open Meeting Law and Subcommittee Disbandment",
+     "label": "M03#4"
+    },
+    {
+     "video_id": "MCM00000550",
+     "t": 5859,
+     "date": "2022-10-03",
+     "base": "2024-05-10_MCM00000550",
+     "meeting_title": "Medford Energy And Environment Commmittee 10-03-22",
+     "title": "Motion to Support Tree Ordinance",
+     "label": "M05#8"
+    },
+    {
+     "video_id": "MCM00000557",
+     "t": 627,
+     "date": "2022-11-17",
+     "base": "2024-05-10_MCM00000557",
+     "meeting_title": "Medford Energy And Environment Commmittee 11-17-22",
+     "title": "Presentation on Building Electrification and Heat Pump Technology",
+     "label": "M07#2"
+    },
+    {
+     "video_id": "MCM00000558",
+     "t": 782,
+     "date": "2023-10-02",
+     "base": "2024-05-10_MCM00000558",
+     "meeting_title": "Medford Energy And Environment Commmittee 10-02-23",
+     "title": "Harvest Your Energy Festival Planning",
+     "label": "M15#3"
+    }
+   ]
+  },
+  {
+   "period": "2024-2025 term",
+   "narrative": "The committee endorsed the public and private tree ordinances to City Council, supported the rollout of the Electrify Medford coaching campaign and curbside composting, and established a framework to monitor the city's Climate Action Plan.",
+   "citations": [
+    {
+     "video_id": "MCM00000568",
+     "t": 2309,
+     "date": "2024-01-08",
+     "base": "2024-05-10_MCM00000568",
+     "meeting_title": "Medford Energy And Environment Commmittee 01-08-24",
+     "title": "Tree Ordinance Endorsement",
+     "label": "M19#4"
+    },
+    {
+     "video_id": "MCM00000572",
+     "t": 185,
+     "date": "2024-05-06",
+     "base": "2024-05-10_MCM00000572",
+     "meeting_title": "Medford Energy And Environment Commmittee 05-06-24",
+     "title": "Electrify Medford and Energy Coaching",
+     "label": "M23#2"
+    },
+    {
+     "video_id": "MCM00000572",
+     "t": 638,
+     "date": "2024-05-06",
+     "base": "2024-05-10_MCM00000572",
+     "meeting_title": "Medford Energy And Environment Commmittee 05-06-24",
+     "title": "Curbside Composting and Rain Barrel Events",
+     "label": "M23#4"
+    },
+    {
+     "video_id": "MCM00001823",
+     "t": 2766,
+     "date": "2025-10-06",
+     "base": "2025-10-10_MCM00001823",
+     "meeting_title": "Medford Energy And Environment Committee 10-06-25",
+     "title": "Climate Action Plan Monitoring",
+     "label": "M31#6"
+    }
+   ]
+  },
+  {
+   "period": "2026-2027 term",
+   "narrative": "This period was dominated by intense debate over proposed municipal shifts to bi-weekly trash collection, ongoing volunteer tracking of the Climate Action and Adaptation Plan, advocacy against Mass Save funding cuts, and initiatives targeting anticoagulant rodenticides and black plastics.",
+   "citations": [
+    {
+     "video_id": "MCM00001831",
+     "t": 227,
+     "date": "2026-01-05",
+     "base": "2026-01-09_MCM00001831",
+     "meeting_title": "Medford Energy And Environment Committee 1-5-26",
+     "title": "Trash Policy and Zero Waste Initiatives",
+     "label": "M33#2"
+    },
+    {
+     "video_id": "CAS00002338",
+     "t": 1959,
+     "date": "2026-03-02",
+     "base": "2026-03-05_CAS00002338",
+     "meeting_title": "Energy and Environment 03/02/26",
+     "title": "Black Plastic Reduction Memo",
+     "label": "M35#3"
+    },
+    {
+     "video_id": "CAS00002372",
+     "t": 4317,
+     "date": "2026-04-06",
+     "base": "2026-04-08_CAS00002372",
+     "meeting_title": "Energy and Environment 04/06/26",
+     "title": "Mass Save Advocacy Letter",
+     "label": "M36#5"
+    },
+    {
+     "video_id": "CAS00002418",
+     "t": 2004,
+     "date": "2026-05-05",
+     "base": "2026-05-05_CAS00002418",
+     "meeting_title": "Energy and Environment MM/DD/YY",
+     "title": "Climate Action Plan Progress Review",
+     "label": "M37#5"
+    },
+    {
+     "video_id": "CAS00002550",
+     "t": 1576,
+     "date": "2026-10-05",
+     "base": "2026-10-06_CAS00002550",
+     "meeting_title": "Energy and Environment 10/05/26",
+     "title": "Rodenticide Impacts on Wildlife",
+     "label": "M40#7"
     }
    ]
   }
  ],
  "dropped": 0,
  "coverage": {
-  "citations": 85,
-  "meetings_cited": 33,
-  "of_meetings": 35,
-  "max_share": 0.071,
-  "even_share": 0.0286,
-  "concentration_ratio": 2.48,
-  "most_cited": "MCM00001823",
+  "citations": 88,
+  "meetings_cited": 36,
+  "of_meetings": 40,
+  "max_share": 0.068,
+  "even_share": 0.025,
+  "concentration_ratio": 2.72,
+  "most_cited": "CAS00002418",
   "periods_covered": 3,
   "of_periods": 3
  },
  "usage": {
-  "input_tokens": 14520,
-  "output_tokens": 2332,
-  "model_version": "gemini-3.6-flash"
+  "input_tokens": 16358,
+  "output_tokens": 2649,
+  "model_version": "gemini-3.8-flash"
  }
 }

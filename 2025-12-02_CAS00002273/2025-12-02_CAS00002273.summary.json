@@ -1,18 +1,19 @@
 {
  "video_id": "CAS00002273",
  "provider": "gemini",
- "generated_at": "2026-11-28T23:12:30Z",
+ "generated_at": "2026-11-29T00:14:43Z",
  "model": "gemini-3.8-flash",
  "model_requested": "gemini",
- "transcript_sha": "0952f04c8051d668",
+ "transcript_sha": "faa8df4981106905",
  "subject": "",
- "overview": "The committee elected co-chairs for the coming year, debriefed the Urban Forest Master Plan, and discussed 2026 priorities, including municipal artificial turf bans and monitoring the Climate Action and Adaptation Plan. Members also voiced significant concerns regarding the city's proposal to shift to bi-weekly trash collection.",
+ "overview": "The Medford Energy and Environment Committee elected Will Sherwood and Josh Ekhart-Lee as co-chairs for 2026 and discussed upcoming priorities, including tracking the Climate Action Plan and proposing a municipal artificial turf ban. Members also raised concerns regarding the city's proposal to move to bi-weekly trash collection and received updates on city energy and sustainability programs.",
  "items": [
   {
    "title": "Approval of Minutes",
    "t": 50,
-   "summary": "The committee approved the previous meeting minutes as amended to reflect additional contributors to the municipal tree report.",
+   "summary": "Approved the prior meeting minutes with an amendment adding Curtis Tudin and Carolyn Mechelberg as co-authors of the municipal tree report.",
    "speakers": [
+    "Will Sherwood",
     "Lauretta James",
     "Josh Ekhart-Lee"
    ]
@@ -20,42 +21,45 @@
   {
    "title": "Urban Forest Master Plan Debrief",
    "t": 174,
-   "summary": "Members discussed findings from the Urban Forest Master Plan briefing, noting tree canopy heat impacts and defining their supportive role alongside Trees Medford.",
+   "summary": "Members reviewed the recent Urban Forest Master Plan presentation, discussing tree maintenance, canopy coverage in heat-vulnerable neighborhoods, and future coordination with Trees Medford.",
    "speakers": [
+    "Will Sherwood",
     "Lauretta James",
     "Barry Ingber",
     "Robert Paine"
    ]
   },
   {
-   "title": "Co-Chair Election and Membership Commitments",
+   "title": "2026 Committee Leadership and Membership",
    "t": 720,
-   "summary": "The committee voted to approve Will Sherwood and Josh Ekhart-Lee as co-chairs for 2026 and asked members to confirm their renewal plans before January 5.",
+   "summary": "Approved the nomination of Will Sherwood and Josh Ekhart-Lee as co-chairs for 2026, and established January 5 as the deadline for members to notify staff regarding their continued service.",
    "speakers": [
+    "Will Sherwood",
     "Josh Ekhart-Lee",
     "Robert Paine",
     "Barry Ingber",
     "Kathleen McKenna",
-    "Lauretta James",
     "John Rogers",
     "Brenda Pike"
    ]
   },
   {
-   "title": "2026 Initiatives: Artificial Turf and Black Plastic",
-   "t": 1272,
-   "summary": "Members debated pursuing a ban on artificial turf in public renovations due to environmental and health concerns, and discussed reviving a proposed municipal ban on black plastic.",
+   "title": "Artificial Turf Ban Proposal",
+   "t": 1276,
+   "summary": "Members discussed launching an initiative to ban artificial turf on municipal property due to concerns over chemical toxicity, disposal waste, and urban heat island impacts.",
    "speakers": [
+    "Will Sherwood",
     "Barry Ingber",
     "John Rogers",
     "Brenda Pike"
    ]
   },
   {
-   "title": "Proposed Bi-Weekly Trash Collection Program",
+   "title": "Proposed Bi-Weekly Trash Collection",
    "t": 2342,
-   "summary": "Members voiced strong opposition and concerns about rodent risks and service reductions regarding the city's proposal to shift trash collection to an alternating weekly schedule in 2027.",
+   "summary": "The committee discussed the city's proposal to transition to alternating-week trash collection in July 2027, with multiple members raising objections regarding pest control, sanitation, and framing conservation as service cuts.",
    "speakers": [
+    "Will Sherwood",
     "Josh Ekhart-Lee",
     "Brenda Pike",
     "John Rogers",
@@ -65,24 +69,24 @@
    ]
   },
   {
-   "title": "Additional Priorities and Climate Action Plan Monitoring",
-   "t": 3805,
-   "summary": "The committee discussed tracking rodenticide and construction waste policies and agreed to implement regular reviews of specific Climate Action and Adaptation Plan objectives in 2026.",
+   "title": "Climate Action Plan Monitoring and 2026 Priorities",
+   "t": 4035,
+   "summary": "Members discussed establishing a regular schedule to track municipal progress on Climate Action Plan objectives and considered supporting Medford's pursuit of LEED for Cities certification.",
    "speakers": [
-    "Lauretta James",
     "Josh Ekhart-Lee",
+    "Will Sherwood",
     "Brenda Pike"
    ]
   },
   {
-   "title": "City Sustainability Updates",
+   "title": "City Staff Sustainability Updates",
    "t": 4504,
-   "summary": "Staff reported on community outreach events, air quality grant applications, curbside composting sign-ups, and the approval of a 20-year solar power purchase agreement for the McGlynn school.",
+   "summary": "Brenda Pike reported on outreach events, Electrify Medford coaching, high participation in the municipal compost program, an air quality sensor grant application, and School Committee approval of the McGlynn solar power purchase agreement.",
    "speakers": [
     "Brenda Pike",
+    "Will Sherwood",
     "Lauretta James",
     "John Rogers",
-    "Barry Ingber",
     "Kathleen McKenna"
    ]
   }
@@ -90,7 +94,7 @@
  "dropped": 0,
  "usage": {
   "input_tokens": 26355,
-  "output_tokens": 739,
+  "output_tokens": 727,
   "model_version": "gemini-3.8-flash"
  }
 }
