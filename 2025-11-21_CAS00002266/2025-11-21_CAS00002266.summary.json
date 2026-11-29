@@ -1,26 +1,26 @@
 {
  "video_id": "CAS00002266",
  "provider": "gemini",
- "generated_at": "2026-11-29T19:13:07Z",
- "model": "gemini-3.8-flash",
+ "generated_at": "2026-11-29T20:14:17Z",
+ "model": "gemini-3-flash-preview",
  "model_requested": "gemini",
- "transcript_sha": "cb1916219da5989f",
+ "transcript_sha": "cabbc2aa66e8475c",
  "subject": "Shanghai Moon Disciplinary Hearing",
- "overview": "The commission approved multiple one-day liquor licenses and held a disciplinary hearing concerning an alleged over-service and altercation at Shanghai Moon. Commissioners took the disciplinary matter under advisement pending review of video footage and discussed future surveillance camera requirements.",
+ "overview": "The Commission approved several one-day licenses for holiday events and university programs. A significant portion of the meeting was dedicated to a disciplinary hearing regarding an assault and alleged over-serving at Asia Palace, which the Commission took under advisement.",
  "items": [
   {
-   "title": "Approval of Minutes",
+   "title": "Minutes Approval",
    "t": 9,
-   "summary": "Approved the meeting minutes from October 15, 2025.",
+   "summary": "Approved the minutes from the October 15, 2025, meeting.",
    "speakers": [
     "Robert Delafano",
     "Allan Martorana"
    ]
   },
   {
-   "title": "One-Day License: Trustees of Tufts College",
+   "title": "Trustees of Tufts College One-Day License",
    "t": 64,
-   "summary": "Approved a one-day liquor license for Tufts University's Senior Bingo Night scheduled for December 6, 2025, at 51 Winthrop Street.",
+   "summary": "Approved a one-day license for Senior Bingo Night at 51 Winthrop Street on December 6, 2025.",
    "speakers": [
     "Robert Delafano",
     "Tamara Kenny",
@@ -28,9 +28,9 @@
    ]
   },
   {
-   "title": "One-Day Licenses: Medford Brewing Company",
+   "title": "Medford Brewing Company One-Day Licenses",
    "t": 276,
-   "summary": "Approved three one-day licenses for the City Winter Extravaganza and two upcoming library events, conditioned on submitting updated certificates of insurance and site diagrams.",
+   "summary": "Approved three one-day licenses for the City Winter Extravaganza and two library events, contingent upon the submission of updated insurance certificates and site diagrams.",
    "speakers": [
     "Robert Delafano",
     "Nick Bolitho",
@@ -38,9 +38,9 @@
    ]
   },
   {
-   "title": "One-Day License: Event Them Studios",
+   "title": "Event M Studios One-Day License",
    "t": 785,
-   "summary": "Approved a one-day license for an indoor holiday art market at 344 Salem Street on November 29, 2025, subject to receipt of updated insurance and a layout diagram.",
+   "summary": "Approved a one-day license for a holiday art market on November 29, 2025, contingent upon receipt of updated insurance and a diagram.",
    "speakers": [
     "Robert Delafano",
     "Brian McOsker",
@@ -49,31 +49,33 @@
    ]
   },
   {
-   "title": "Disciplinary Hearing: Asia Palace Inc. d/b/a Shanghai Moon",
+   "title": "Asia Palace Disciplinary Hearing",
    "t": 1228,
-   "summary": "The commission took under advisement an alleged over-service and disturbance violation regarding an August 23, 2025 fight outside the premises, pending submission and review of police video evidence.",
+   "summary": "Held a hearing regarding an August 23, 2025, incident involving an intoxicated patron and a physical altercation that resulted in serious injury. The matter was taken under advisement pending the review of additional video evidence and police documentation.",
    "speakers": [
     "Robert Delafano",
+    "Allan Martorana",
+    "Ben Sullivan-Peirce",
     "Patrick Smith",
     "Leo Wu",
-    "Wen Li",
-    "Allan Martorana"
+    "Wen Li"
    ]
   },
   {
-   "title": "Surveillance Camera Regulations Discussion",
-   "t": 3718,
-   "summary": "Commissioners discussed surveying licensees and consulting the city solicitor regarding potential rules requiring establishments to maintain 30 days of interior and exterior security surveillance.",
+   "title": "Future Rulemaking on Video Surveillance",
+   "t": 3756,
+   "summary": "Discussed a proposal to amend commission rules next year to require all licensees to maintain 30 days of video surveillance for the interior and exterior of their premises.",
    "speakers": [
     "Robert Delafano",
-    "Allan Martorana"
+    "Allan Martorana",
+    "Ben Sullivan-Peirce"
    ]
   }
  ],
  "dropped": 0,
  "usage": {
-  "input_tokens": 27472,
-  "output_tokens": 577,
-  "model_version": "gemini-3.8-flash"
+  "input_tokens": 27473,
+  "output_tokens": 695,
+  "model_version": "gemini-3-flash-preview"
  }
 }
