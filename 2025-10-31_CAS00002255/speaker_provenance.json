@@ -1,0 +1,34 @@
+{
+    "SPEAKER_00": {
+        "value": "Unidentified",
+        "source": "embedding_match",
+        "score": 0.868101408027133,
+        "from": "MCM00001218_SPEAKER_07",
+        "at": "2026-11-30T19:08:25Z",
+        "previous": "SPEAKER_00"
+    },
+    "SPEAKER_01": {
+        "value": "Robert Penta",
+        "source": "embedding_match",
+        "score": 0.9995823138890645,
+        "from": "sQqMa0Ysceo_SPEAKER_02",
+        "at": "2026-11-30T19:08:25Z",
+        "previous": "SPEAKER_01"
+    },
+    "SPEAKER_02": {
+        "value": "John Petrella",
+        "source": "embedding_match",
+        "score": 0.9993635439769135,
+        "from": "sQqMa0Ysceo_SPEAKER_01",
+        "at": "2026-11-30T19:08:25Z",
+        "previous": "SPEAKER_02"
+    },
+    "SPEAKER_03": {
+        "value": "Michael Marks",
+        "source": "embedding_match",
+        "score": 0.999782437781573,
+        "from": "sQqMa0Ysceo_SPEAKER_00",
+        "at": "2026-11-30T19:08:25Z",
+        "previous": "SPEAKER_03"
+    }
+}
