@@ -1,0 +1,28 @@
+{
+ "video_id": "CAS00002282",
+ "provider": "gemini",
+ "generated_at": "2026-11-30T07:06:39Z",
+ "model": "gemini-3.6-flash",
+ "model_requested": "gemini",
+ "transcript_sha": "de3b66ef0e2ac04a",
+ "subject": "City Council Newsletter Draft",
+ "overview": "The committee reviewed, edited, and approved the draft Medford City Council newsletter, incorporating updates on bi-weekly trash collection and a school solar panel proposal.",
+ "items": [
+  {
+   "title": "City Council Newsletter Draft",
+   "t": 36,
+   "summary": "The committee approved the draft Medford City Council newsletter with edits adding summaries of a trash collection resolution and a McGlynn School solar panel presentation, authorizing the chair to insert remaining acknowledgments.",
+   "speakers": [
+    "Matt Leming",
+    "Justin Tseng",
+    "Anna Callahan"
+   ]
+  }
+ ],
+ "dropped": 0,
+ "usage": {
+  "input_tokens": 3941,
+  "output_tokens": 129,
+  "model_version": "gemini-3.6-flash"
+ }
+}
