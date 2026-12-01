@@ -5,7 +5,7 @@
  "model": "gemini-3.6-flash",
  "model_requested": "gemini",
  "transcript_sha": "ea56ea25a9dae3c0",
- "subject": "",
+ "subject": "School Committee Candidate Forum",
  "overview": "The Medford Democratic City Committee hosted a forum featuring nine School Committee candidates ahead of the general election. Candidates presented opening and closing statements and responded to three rounds of randomly drawn questions covering district finances, special education, the high school building project, safety, and after-school programs.",
  "items": [
   {
@@ -107,5 +107,6 @@
   "input_tokens": 30813,
   "output_tokens": 711,
   "model_version": "gemini-3.6-flash"
- }
+ },
+ "subject_source": "summary"
 }
