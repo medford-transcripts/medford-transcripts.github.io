@@ -1,0 +1,26 @@
+{
+    "SPEAKER_00": {
+        "value": "John Petrella",
+        "source": "embedding_match",
+        "score": 0.9345527237944659,
+        "from": "CAS00002532_SPEAKER_02",
+        "at": "2026-12-01T08:45:09Z",
+        "previous": "SPEAKER_00"
+    },
+    "SPEAKER_01": {
+        "value": "Unidentified",
+        "source": "embedding_match",
+        "score": 0.8565161355452996,
+        "from": "MCM00001037_SPEAKER_07",
+        "at": "2026-12-01T08:45:09Z",
+        "previous": "SPEAKER_01"
+    },
+    "SPEAKER_02": {
+        "value": "Kolin Burgoyne",
+        "source": "embedding_match",
+        "score": 0.7553098635290904,
+        "from": "XXXXXX00072_SPEAKER_01",
+        "at": "2026-12-01T08:45:09Z",
+        "previous": "SPEAKER_02"
+    }
+}
