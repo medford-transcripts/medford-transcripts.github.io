@@ -1,17 +1,17 @@
 {
  "video_id": "hoYU2ABBf7Q",
  "provider": "gemini",
- "generated_at": "2026-12-01T20:06:31Z",
+ "generated_at": "2026-12-01T21:08:01Z",
  "model": "gemini-3-flash-preview",
  "model_requested": "gemini",
- "transcript_sha": "78e7df4778502287",
- "subject": "Medford High School Project Design And Timeline",
- "overview": "The City Council and School Committee held a joint session to review the Medford High School building project's educational goals, architectural designs, and public engagement schedule. Officials presented plans for an integrated academic and vocational campus while discussing state reimbursement strategies and cost-saving measures ahead of a 2027 debt exclusion vote.",
+ "transcript_sha": "db249459b12b3722",
+ "subject": "Medford High School Project Educational and Design Plans",
+ "overview": "The City Council and School Committee reviewed the educational vision and preliminary design renderings for the new Medford High School project, discussing infrastructure needs and the upcoming debt exclusion vote.",
  "items": [
   {
-   "title": "MHS Project Resident Input Process",
+   "title": "Resident Input and Project Schedule Resolution",
    "t": 74,
-   "summary": "Approved a resolution scheduling joint meetings on January 20 and February 2, 2027, to present project cost estimates and taxpayer impacts to the public.",
+   "summary": "Approved a resolution to hold joint meetings on January 20 and February 2, 2027, to facilitate resident input and review final project cost estimates.",
    "speakers": [
     "Zac Bears",
     "Jenny Graham",
@@ -21,12 +21,10 @@
   {
    "title": "MHS Project Educational Plan and Needs",
    "t": 659,
-   "summary": "Superintendent Dr. Suzanne Galluzzi presented an educational vision focusing on the integration of academic and vocational pathways, the on-site relocation of the Curtis Tufts program, and the creation of an early childhood center. Discussion centered on space requirements for career technical education and the cost of bringing the current building up to code versus building new.",
+   "summary": "Superintendent Dr. Suzanne Galusi presented the project’s educational plan, which centers on an integrated comprehensive model with expanded vocational programs and an Early Childhood Center; officials noted it would cost $475 million just to bring the existing building to code.",
    "speakers": [
-    "Zac Bears",
-    "Jenny Graham",
     "Suzanne Galusi",
-    "George Scarpelli",
+    "Jenny Graham",
     "Matt Leming",
     "Justin Tseng",
     "Erika Reinfeld",
@@ -35,14 +33,14 @@
    ]
   },
   {
-   "title": "MHS Project Design and Construction",
+   "title": "MHS Project Design and Construction Presentation",
    "t": 5122,
-   "summary": "Architects presented conceptual renderings of the proposed net-zero facility, including a photovoltaic solar canopy and improved site circulation. The project team detailed the schematic design timeline and the use of state incentive points to maximize MSBA reimbursement rates.",
+   "summary": "Architect Michael Reed presented site renderings and concepts for a net-zero building that integrates with the Middlesex Fells and utilizes phased construction to remain occupied during the project.",
    "speakers": [
-    "Jenny Graham",
     "Michael Reed",
     "George Scarpelli",
     "Zac Bears",
+    "Jenny Graham",
     "Erika Reinfeld",
     "Paul Ruseau",
     "Jessica Parks",
@@ -52,23 +50,22 @@
   {
    "title": "Resident Question and Answer Session",
    "t": 7185,
-   "summary": "Residents questioned the project's square footage compared to other districts, the impact of the June 2027 election date on turnout, and the potential for cost overruns. Officials clarified that the new facility's footprint is only eight percent larger than the current building and discussed ongoing efforts to secure private philanthropy and federal grants.",
+   "summary": "Residents questioned the project's square footage, compared costs to other Massachusetts districts, and discussed potential revenue offsets like the pension liability roll-off to mitigate tax impacts.",
    "speakers": [
-    "Zac Bears",
     "Nick Uhlig",
     "Judith Weinstock",
     "Jenny Graham",
+    "Linda Liporto",
     "George Scarpelli",
     "Erika Reinfeld",
     "Ben Lavallee",
     "Paul Ruseau",
     "Cheryl Rodriguez",
     "Paul Garrity",
-    "Linda Liporto",
     "Robert Carney",
     "Richard Orlando",
     "Suzanne Galusi",
-    "Miranda Briseno",
+    "Miranda Briceño",
     "Ada Gunning",
     "Harrison Green",
     "Liz Mullane"
@@ -77,8 +74,8 @@
  ],
  "dropped": 0,
  "usage": {
-  "input_tokens": 60737,
-  "output_tokens": 624,
+  "input_tokens": 60768,
+  "output_tokens": 641,
   "model_version": "gemini-3-flash-preview"
  }
 }
