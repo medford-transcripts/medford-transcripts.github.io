@@ -1,0 +1,82 @@
+{
+ "video_id": "CAS00002253",
+ "provider": "gemini",
+ "generated_at": "2026-12-01T07:06:13Z",
+ "model": "gemini-3.6-flash",
+ "model_requested": "gemini",
+ "transcript_sha": "72952fa6cdc2aabc",
+ "subject": "",
+ "overview": "The Medford Democratic City Committee hosted a forum for candidates running for Medford City Council in the 2025 general election. Ten candidates participated across two rounds of randomly drawn questions from residents and delivered final closing statements.",
+ "items": [
+  {
+   "title": "Opening Remarks and Candidate Introductions",
+   "t": 23,
+   "summary": "Co-chair Bruce Kulik opened the forum, outlined the rules and format, explained candidate absences, and introduced the participating candidates and student volunteers.",
+   "speakers": [
+    "Bruce Kulik",
+    "Phyllis Morrison"
+   ]
+  },
+  {
+   "title": "First Round of Candidate Questions",
+   "t": 194,
+   "summary": "Candidates answered resident-submitted questions on historic preservation, commercial square rezoning, developer linkage fees, parking requirements, housing affordability, police civilian oversight, historic districts, LGBTQ+ protections, infrastructure repair backlogs, and residential zoning proposals.",
+   "speakers": [
+    "Phyllis Morrison",
+    "Justin Tseng",
+    "Liz Mullane",
+    "Matt Leming",
+    "Nick Giurleo",
+    "Anna Callahan",
+    "Zac Bears",
+    "Melanie Tringali",
+    "Emily Lazzaro",
+    "Miranda Briseno",
+    "Patrick Clerkin"
+   ]
+  },
+  {
+   "title": "Second Round of Candidate Questions",
+   "t": 1614,
+   "summary": "Candidates responded to a second round of questions regarding the proposed charter changes, high school building oversight, small business support, free cash usage, climate resilience, municipal divestment policies, budget priorities, public engagement strategies, and overall visions for Medford.",
+   "speakers": [
+    "Bruce Kulik",
+    "Justin Tseng",
+    "Liz Mullane",
+    "Matt Leming",
+    "Nick Giurleo",
+    "Anna Callahan",
+    "Zac Bears",
+    "Melanie Tringali",
+    "Emily Lazzaro",
+    "Miranda Briseno",
+    "Patrick Clerkin"
+   ]
+  },
+  {
+   "title": "Candidate Closing Statements and Adjournment",
+   "t": 2918,
+   "summary": "Each candidate, along with Carol Caraviello speaking on behalf of candidate Rick Caraviello, delivered a two-minute closing statement before co-chair Phyllis Morrison concluded the event.",
+   "speakers": [
+    "Phyllis Morrison",
+    "Patrick Clerkin",
+    "Miranda Briseno",
+    "Emily Lazzaro",
+    "Carol Caraviello",
+    "Melanie Tringali",
+    "Zac Bears",
+    "Anna Callahan",
+    "Nick Giurleo",
+    "Matt Leming",
+    "Liz Mullane",
+    "Justin Tseng"
+   ]
+  }
+ ],
+ "dropped": 0,
+ "usage": {
+  "input_tokens": 22799,
+  "output_tokens": 543,
+  "model_version": "gemini-3.6-flash"
+ }
+}
