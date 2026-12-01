@@ -5,7 +5,7 @@
  "model": "gemini-3.6-flash",
  "model_requested": "gemini",
  "transcript_sha": "72952fa6cdc2aabc",
- "subject": "",
+ "subject": "City Council Candidate Forum",
  "overview": "The Medford Democratic City Committee hosted a forum for candidates running for Medford City Council in the 2025 general election. Ten candidates participated across two rounds of randomly drawn questions from residents and delivered final closing statements.",
  "items": [
   {
@@ -78,5 +78,6 @@
   "input_tokens": 22799,
   "output_tokens": 543,
   "model_version": "gemini-3.6-flash"
- }
+ },
+ "subject_source": "summary"
 }
