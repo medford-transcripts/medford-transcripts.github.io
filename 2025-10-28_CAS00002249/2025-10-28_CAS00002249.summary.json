@@ -1,0 +1,54 @@
+{
+ "video_id": "CAS00002249",
+ "provider": "gemini",
+ "generated_at": "2026-12-02T19:07:14Z",
+ "model": "gemini-3.6-flash",
+ "model_requested": "gemini",
+ "transcript_sha": "fd1e62fcf37cd6dc",
+ "subject": "",
+ "overview": "The Medford Historical Commission met for a special meeting to review demolition applications and determine historic significance for two residential properties. The commission determined that neither 58 Myrtle Street nor 231 Park Street was historically significant, and approved past meeting minutes.",
+ "items": [
+  {
+   "title": "58 Myrtle Street Historic Significance Determination",
+   "t": 16,
+   "summary": "The commission reviewed a demolition application for 58 Myrtle Street and voted down a motion to declare the property historically significant.",
+   "speakers": [
+    "Jennifer Keenan",
+    "Ryan Hayward",
+    "Peter Miller",
+    "Doug Carr",
+    "Kit Nichols"
+   ]
+  },
+  {
+   "title": "231 Park Street Demolition Application and Significance Determination",
+   "t": 1605,
+   "summary": "The commission accepted the demolition application for 231 Park Street and determined the property was not historically significant after a motion for significance failed.",
+   "speakers": [
+    "Jennifer Keenan",
+    "Ryan Hayward",
+    "Peter Miller",
+    "Doug Carr",
+    "Kit Nichols"
+   ]
+  },
+  {
+   "title": "Approval of Minutes",
+   "t": 2041,
+   "summary": "The commission voted to approve the meeting minutes from October 6.",
+   "speakers": [
+    "Jennifer Keenan",
+    "Peter Miller",
+    "Doug Carr",
+    "Ryan Hayward",
+    "Kit Nichols"
+   ]
+  }
+ ],
+ "dropped": 0,
+ "usage": {
+  "input_tokens": 11645,
+  "output_tokens": 292,
+  "model_version": "gemini-3.6-flash"
+ }
+}
