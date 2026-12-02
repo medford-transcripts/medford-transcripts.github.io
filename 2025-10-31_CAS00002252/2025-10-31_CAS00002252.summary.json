@@ -1,0 +1,59 @@
+{
+ "video_id": "CAS00002252",
+ "provider": "gemini",
+ "generated_at": "2026-12-02T01:05:37Z",
+ "model": "gemini-3.6-flash",
+ "model_requested": "gemini",
+ "transcript_sha": "998405bc6ac96a4a",
+ "subject": "",
+ "overview": "The Medford Zoning Board of Appeals met to consider several residential zoning relief applications. The board approved a parking variance for a garage conversion and continued two applications to December 11, 2025.",
+ "items": [
+  {
+   "title": "106 Alexander Avenue",
+   "t": 700,
+   "summary": "Continued the application to demolish a single-family home and construct a two-family home to December 11, 2025, at the applicant's request.",
+   "speakers": [
+    "Denis MacDougall",
+    "Mike Caldera",
+    "Mary Lee"
+   ]
+  },
+  {
+   "title": "17 Allendale Road",
+   "t": 1031,
+   "summary": "Approved a parking variance allowing the owner to convert a one-car garage into interior living space while maintaining one off-street parking space in the driveway.",
+   "speakers": [
+    "Denis MacDougall",
+    "Mike Caldera",
+    "Scott Vandewalle",
+    "Chris D'Aveta",
+    "Yvette Velez",
+    "Mary Lee",
+    "Andre Leroux"
+   ]
+  },
+  {
+   "title": "41 Yale Street",
+   "t": 2097,
+   "summary": "Continued a hearing for a variance and special permit to add a third floor to an existing non-conforming structure to December 11, 2025, allowing the applicant to revise plans and address dimensional concerns.",
+   "speakers": [
+    "Denis MacDougall",
+    "Mike Caldera",
+    "Scott Vandewalle",
+    "Eric Dyrdal",
+    "Matthias Magno",
+    "Mary Lee",
+    "Chris D'Aveta",
+    "Andre Leroux",
+    "Yvette Velez",
+    "Justin Leder"
+   ]
+  }
+ ],
+ "dropped": 0,
+ "usage": {
+  "input_tokens": 26159,
+  "output_tokens": 368,
+  "model_version": "gemini-3.6-flash"
+ }
+}
