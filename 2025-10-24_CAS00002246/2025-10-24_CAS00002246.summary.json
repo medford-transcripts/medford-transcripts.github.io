@@ -1,61 +1,70 @@
 {
  "video_id": "CAS00002246",
  "provider": "gemini",
- "generated_at": "2026-12-02T22:06:11Z",
+ "generated_at": "2026-12-02T23:07:57Z",
  "model": "gemini-3-flash-preview",
  "model_requested": "gemini",
- "transcript_sha": "3271cdd8c1c28f1c",
- "subject": "History of Paul Revere Restaurant",
- "overview": "Host Laura Duggan interviewed Joseph Schanda about the legacy and preservation of the Paul Revere Restaurant in West Medford. The discussion reviewed the establishment's 1930s-era interior, its themed menu, and its significance as a community landmark.",
+ "transcript_sha": "3e43df47b05b7b03",
+ "subject": "Paul Revere Restaurant History and 25th Anniversary",
+ "overview": "Host Laura Duggan interviewed owner Joseph Schanda about the history, architecture, and 25th anniversary of the Paul Revere Restaurant in West Medford. The discussion focused on the establishment's preservation of its 1938 interior and its Revolutionary War-themed menu.",
  "items": [
   {
-   "title": "Introduction to the Paul Revere Restaurant",
+   "title": "Introduction and Ownership History",
    "t": 28,
-   "summary": "Host Laura Duggan introduced the history of the Paul Revere Restaurant, a vintage 1930s cafe located at 447 High Street in West Medford.",
+   "summary": "Host Laura Duggan introduced guest Joseph Schanda to discuss the 25th anniversary of his family-owned restaurant located at 447 High Street.",
    "speakers": [
+    "Laura Duggan",
+    "Joseph Schanda"
+   ]
+  },
+  {
+   "title": "Culinary Background and Acquisition",
+   "t": 97,
+   "summary": "Schanda detailed his culinary training at Minuteman Technical High School and Le Cordon Bleu, as well as his transition from childhood helper to part-owner after his uncle's retirement.",
+   "speakers": [
+    "Joseph Schanda"
+   ]
+  },
+  {
+   "title": "Preservation of 1938 Interior",
+   "t": 205,
+   "summary": "The discussion highlighted the preservation of the restaurant's vintage Norman Rockwell-style features, including original tin ceilings, high-top booths, and checkered tile flooring.",
+   "speakers": [
+    "Laura Duggan",
+    "Joseph Schanda"
+   ]
+  },
+  {
+   "title": "Art and Historical Artifacts",
+   "t": 507,
+   "summary": "Schanda explained the origins of various items decorating the cafe, including donated Paul Revere portraits, World War II aviation photos, and a collection of police patches from across the country.",
+   "speakers": [
+    "Joseph Schanda",
     "Laura Duggan"
    ]
   },
   {
-   "title": "Family Ownership and Culinary Training",
-   "t": 92,
-   "summary": "Joseph Schanda detailed his family's 25-year history with the restaurant and his personal culinary education at Minuteman Technical High School and Le Cordon Bleu.",
+   "title": "Establishment Ownership Lineage",
+   "t": 1012,
+   "summary": "The owner recounted the restaurant's history through three sets of owners, beginning with two sisters in the 1930s followed by an owner named John before the Schanda family's tenure.",
    "speakers": [
-    "Laura Duggan",
-    "Joseph Schanda"
-   ]
-  },
-  {
-   "title": "Historic Preservation and Location",
-   "t": 205,
-   "summary": "The discussion focused on preserving the original 1938 tin ceilings, booths, and flooring, as well as the restaurant's location along Paul Revere's historic ride route.",
-   "speakers": [
-    "Laura Duggan",
-    "Joseph Schanda"
-   ]
-  },
-  {
-   "title": "Interior Artwork and Patch Collection",
-   "t": 510,
-   "summary": "Schanda described the restaurant's decor, including historical paintings of Paul Revere and a large collection of law enforcement patches donated by customers and family.",
-   "speakers": [
-    "Laura Duggan",
-    "Joseph Schanda"
+    "Joseph Schanda",
+    "Laura Duggan"
    ]
   },
   {
    "title": "Revolutionary War Themed Menu",
-   "t": 1176,
-   "summary": "Schanda reviewed the restaurant's menu items, which are named after historical figures such as William Dawes, John Hancock, and Samuel Prescott.",
+   "t": 1174,
+   "summary": "Schanda described the logic behind menu items named after historical figures like William Dawes and John Hancock, noting that the kitchen still uses original names for efficiency.",
    "speakers": [
-    "Laura Duggan",
-    "Joseph Schanda"
+    "Joseph Schanda",
+    "Laura Duggan"
    ]
   },
   {
-   "title": "Local History and Notable Patrons",
-   "t": 1773,
-   "summary": "The conversation concluded with stories of local politicians and long-time residents who have frequented the establishment for generations.",
+   "title": "Community Connections and Local Customers",
+   "t": 1765,
+   "summary": "The segment reviewed notable local politicians and long-time families who frequent the establishment, emphasizing its role as a Medford tradition.",
    "speakers": [
     "Laura Duggan",
     "Joseph Schanda"
@@ -64,8 +73,8 @@
  ],
  "dropped": 0,
  "usage": {
-  "input_tokens": 21493,
-  "output_tokens": 515,
+  "input_tokens": 21494,
+  "output_tokens": 669,
   "model_version": "gemini-3-flash-preview"
  }
 }
