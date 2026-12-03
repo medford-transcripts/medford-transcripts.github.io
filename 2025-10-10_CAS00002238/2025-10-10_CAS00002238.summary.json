@@ -5,7 +5,7 @@
  "model": "gemini-3.6-flash",
  "model_requested": "gemini",
  "transcript_sha": "1a959d27021547db",
- "subject": "",
+ "subject": "City Council Candidate Patrick Clerkin",
  "overview": "Host John Petrella interviewed Medford City Council candidate Patrick Clerkin regarding his campaign platform. Clerkin outlined his positions on zoning and housing, charter reform, commercial tax growth, capital project overrides, and city operations.",
  "items": [
   {
@@ -85,5 +85,6 @@
   "input_tokens": 11270,
   "output_tokens": 739,
   "model_version": "gemini-3.6-flash"
- }
+ },
+ "subject_source": "summary"
 }
