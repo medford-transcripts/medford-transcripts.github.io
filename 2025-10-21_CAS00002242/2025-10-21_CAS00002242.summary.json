@@ -1,72 +1,81 @@
 {
  "video_id": "CAS00002242",
  "provider": "gemini",
- "generated_at": "2026-12-03T04:05:58Z",
- "model": "gemini-3.8-flash",
+ "generated_at": "2026-12-03T05:05:58Z",
+ "model": "gemini-3-flash-preview",
  "model_requested": "gemini",
- "transcript_sha": "60679ddb7b970d4c",
- "subject": "Medford Rotary Club Overview",
- "overview": "Host John Petrella interviewed three-time Medford Rotary Club president Doug Shoop about the club's history, local initiatives, and community service programs. No formal votes or government actions were taken.",
+ "transcript_sha": "9aae1c96401be74c",
+ "subject": "Medford Rotary Club Community Initiatives",
+ "overview": "Host John Petrella interviewed former Rotary Club president Doug Shoup about the organization's history, local fundraisers, and charitable contributions in Medford. The discussion highlighted scholarship programs, food security initiatives, and the club's 'Service Above Self' mission.",
  "items": [
   {
-   "title": "Introduction and Background of Doug Shoop",
+   "title": "Guest Introduction",
    "t": 24,
-   "summary": "Host John Petrella introduced local architect and three-time Medford Rotary Club president Doug Shoop, who shared his personal background and path to joining the organization.",
+   "summary": "Doug Shoup described his career as a Medford-based architect and his background in community service with the local Chamber of Commerce.",
    "speakers": [
     "John Petrella",
-    "Doug Shoop"
+    "Doug Shoup"
    ]
   },
   {
-   "title": "Overview of Rotary International and Local Chapter",
-   "t": 215,
-   "summary": "Shoop outlined the founding history of Rotary, the organization's non-political nature, and its four-way test core values.",
+   "title": "Rotary International History and Mission",
+   "t": 225,
+   "summary": "Shoup outlined the history of the 110-year-old organization and its international efforts to eradicate polio through global vaccination programs.",
    "speakers": [
     "John Petrella",
-    "Doug Shoop"
+    "Doug Shoup"
    ]
   },
   {
-   "title": "Membership and Meeting Structure",
-   "t": 646,
-   "summary": "Shoop explained the club's bi-monthly meeting schedule at Bertucci's, member dues, and ongoing efforts to recruit new members.",
+   "title": "Medford Club Values and Operations",
+   "t": 370,
+   "summary": "The Medford chapter operates as a non-political volunteer organization guided by the motto 'Service Above Self' and an ethical 'four-way test.'",
    "speakers": [
     "John Petrella",
-    "Doug Shoop"
+    "Doug Shoup"
    ]
   },
   {
-   "title": "Fundraising Activities",
-   "t": 939,
-   "summary": "Shoop described annual Rotary fundraisers, including comedy nights at Giggles, meat raffles, and Super Bowl square pools.",
+   "title": "Meetings and Membership Recruitment",
+   "t": 652,
+   "summary": "The group holds lunch and dinner meetings twice a month at Bertucci's and seeks new members to assist with benevolent community requests.",
    "speakers": [
     "John Petrella",
-    "Doug Shoop"
+    "Doug Shoup"
    ]
   },
   {
-   "title": "Community Charitable Programs and Scholarships",
-   "t": 1295,
-   "summary": "Shoop detailed community service initiatives, including Wegmans holiday food gift cards, college scholarships, the Ed Jaskalian vocational scholarship, and annual dictionary donations to third graders.",
+   "title": "Fundraising Strategies",
+   "t": 942,
+   "summary": "Shoup detailed various fundraising initiatives used to support club projects, including comedy nights, meat raffles, and Super Bowl squares competitions.",
    "speakers": [
     "John Petrella",
-    "Doug Shoop"
+    "Doug Shoup"
    ]
   },
   {
-   "title": "Closing Remarks",
-   "t": 1822,
-   "summary": "Petrella thanked Shoop and concluded the episode with viewer contact and broadcast information.",
+   "title": "Community Grants and Food Security",
+   "t": 1241,
+   "summary": "The organization provides holiday grocery gift cards to approximately 250 families and previously donated $25,000 toward the construction of the new city library.",
    "speakers": [
     "John Petrella",
-    "Doug Shoop"
+    "Doug Shoup"
+   ]
+  },
+  {
+   "title": "Educational Outreach and Scholarships",
+   "t": 1438,
+   "summary": "The club awards annual scholarships to graduating seniors and vocational students while distributing physical dictionaries to all local third graders.",
+   "speakers": [
+    "John Petrella",
+    "Doug Shoup"
    ]
   }
  ],
  "dropped": 0,
  "usage": {
-  "input_tokens": 16955,
-  "output_tokens": 475,
-  "model_version": "gemini-3.8-flash"
+  "input_tokens": 16951,
+  "output_tokens": 609,
+  "model_version": "gemini-3-flash-preview"
  }
 }
