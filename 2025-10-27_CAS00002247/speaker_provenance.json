@@ -1,0 +1,42 @@
+{
+    "SPEAKER_00": {
+        "value": "Unidentified",
+        "source": "embedding_match",
+        "score": 0.935820781812545,
+        "from": "MCM00001807_SPEAKER_01",
+        "at": "2026-12-03T01:36:05Z",
+        "previous": "SPEAKER_00"
+    },
+    "SPEAKER_01": {
+        "value": "MCM00001615_SPEAKER_04",
+        "source": "embedding_match",
+        "score": 0.9241139545898044,
+        "from": "CAS00002288_SPEAKER_10",
+        "at": "2026-12-03T01:36:05Z",
+        "previous": "SPEAKER_01"
+    },
+    "SPEAKER_02": {
+        "value": "Jennifer Yanko",
+        "source": "embedding_match",
+        "score": 0.9504980218373144,
+        "from": "CAS00002288_SPEAKER_12",
+        "at": "2026-12-03T01:36:05Z",
+        "previous": "SPEAKER_02"
+    },
+    "SPEAKER_03": {
+        "value": "MCM00001801_SPEAKER_05",
+        "source": "embedding_match",
+        "score": 0.9312691925529997,
+        "from": "CAS00002325_SPEAKER_06",
+        "at": "2026-12-03T01:36:05Z",
+        "previous": "SPEAKER_03"
+    },
+    "SPEAKER_06": {
+        "value": "Brenda Pike",
+        "source": "embedding_match",
+        "score": 0.9609727917856314,
+        "from": "CAS00002288_SPEAKER_08",
+        "at": "2026-12-03T01:36:06Z",
+        "previous": "SPEAKER_06"
+    }
+}
