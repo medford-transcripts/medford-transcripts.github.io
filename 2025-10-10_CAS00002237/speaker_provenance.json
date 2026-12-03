@@ -1,0 +1,26 @@
+{
+    "SPEAKER_00": {
+        "value": "Milva McDonald",
+        "source": "embedding_match",
+        "score": 0.9999816620079174,
+        "from": "jGGRj9qmUY4_SPEAKER_01",
+        "at": "2026-12-03T20:55:39Z",
+        "previous": "SPEAKER_00"
+    },
+    "SPEAKER_01": {
+        "value": "John Petrella",
+        "source": "embedding_match",
+        "score": 0.9999424683742967,
+        "from": "jGGRj9qmUY4_SPEAKER_02",
+        "at": "2026-12-03T20:55:39Z",
+        "previous": "SPEAKER_01"
+    },
+    "SPEAKER_02": {
+        "value": "Ron Giovino",
+        "source": "embedding_match",
+        "score": 0.9999664090080028,
+        "from": "jGGRj9qmUY4_SPEAKER_00",
+        "at": "2026-12-03T20:55:39Z",
+        "previous": "SPEAKER_02"
+    }
+}
