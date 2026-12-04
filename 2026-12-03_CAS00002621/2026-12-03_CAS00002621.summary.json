@@ -5,7 +5,7 @@
  "model": "gemini-3.8-flash",
  "model_requested": "gemini",
  "transcript_sha": "84feae1e53857e18",
- "subject": "",
+ "subject": "Ward 2 Listening Session",
  "overview": "City Councilors George Scarpelli and Liz Mullane hosted a Ward 2 listening session to gather resident feedback on neighborhood priorities, infrastructure, and city services. Residents raised concerns regarding traffic safety, public transit gaps, solid waste management, and school capacity, while officials provided updates on state coordination and upcoming charter changes.",
  "items": [
   {
@@ -80,5 +80,6 @@
   "input_tokens": 26041,
   "output_tokens": 666,
   "model_version": "gemini-3.8-flash"
- }
+ },
+ "subject_source": "summary"
 }
