@@ -223,6 +223,11 @@ def ffmpeg_extract_audio(video_path: Path, out_mp3: Path):
     """
     Use ffmpeg to extract audio as MP3 into out_mp3, then delete video file and its dir.
     """
+    # WRITE TO A .part FILE AND RENAME ONLY WHEN VERIFIED. ffmpeg used to write
+    # straight to the final name, so a killed or failed run left a truncated
+    # mp3 that looked finished -- and create_subtitles.move_audio would then
+    # copy it to the external drive over the good archived copy.
+    part = out_mp3.with_name(out_mp3.name + ".part")
     cmd = [
         "ffmpeg",
         "-y",
@@ -230,20 +235,42 @@ def ffmpeg_extract_audio(video_path: Path, out_mp3: Path):
         "-vn",
         "-acodec", "libmp3lame",
         "-b:a", "192k",
-        str(out_mp3),
+        "-f", "mp3",
+        str(part),
     ]
     print("  ffmpeg:", " ".join(cmd))
-    subprocess.run(cmd, check=True)
+    try:
+        subprocess.run(cmd, check=True)
+        # the mp3 must be as long as the video it came from
+        want = media_seconds(video_path)
+        got = media_seconds(part)
+        if got is None or (want and want - got > max(5.0, 0.005 * want)):
+            raise RuntimeError("extracted audio is %s s of a %s s video -- not keeping it"
+                               % (got, want))
+        os.replace(part, out_mp3)
+    finally:
+        # cleanup, on failure too: a leftover video is gigabytes and a retry
+        # downloads it again anyway
+        for p in (part, video_path):
+            try:
+                p.unlink()
+            except FileNotFoundError:
+                pass
+        try:
+            video_path.parent.rmdir()
+        except OSError:
+            pass
 
-    # cleanup
+
+def media_seconds(path):
+    """Duration of an audio/video file from ffprobe, or None if unreadable."""
     try:
-        video_path.unlink()
-    except FileNotFoundError:
-        pass
-    try:
-        video_path.parent.rmdir()
-    except OSError:
-        pass
+        out = subprocess.run(["ffprobe", "-v", "error", "-show_entries",
+                              "format=duration", "-of", "csv=p=0", str(path)],
+                             capture_output=True, text=True, timeout=120).stdout
+        return float(out.strip())
+    except (ValueError, OSError, subprocess.SubprocessError):
+        return None
 
 def add_metadata():
     index = load_index()

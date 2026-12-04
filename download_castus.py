@@ -47,6 +47,7 @@ import io
 import json
 import os
 import re
+import shutil
 import subprocess
 import sys
 from pathlib import Path
@@ -63,7 +64,10 @@ BASE = "https://imd0mxanj2.execute-api.us-west-2.amazonaws.com"
 # map -- cloud.castus.tv ships .map files, so the real source is readable and
 # guessing at endpoints is unnecessary.
 ALL_API = "https://tf4pr3wftk.execute-api.us-west-2.amazonaws.com/default/api/all"
-PAGE_SIZE = 500
+# 500 started returning HTTP 502 around 2026-10-23 (the catalogue had grown to
+# ~2,600 and the Lambda presumably hits a payload/time limit); 200 works. A
+# 502 here silently stalls every Castus import, so keep this conservative.
+PAGE_SIZE = 200
 COMPANY = "medford"
 CHANNEL = "MCM Castus"
 INDEX_PATH = Path("castus_index.json")
@@ -297,6 +301,19 @@ def add_metadata(dry_run=False):
     return added
 
 
+def have_audio(yt_id, video_data):
+    """True if the mp3 exists on EITHER drive.
+
+    create_subtitles.move_audio moves transcribed audio from audio/ to the
+    external drive. This used to check audio/ alone, so every moved item looked
+    missing and was downloaded again on every pass -- ~210 items, 7 passes in
+    the 2026-12-01 log, about 10 hours of bandwidth and ffmpeg per pass, and
+    then moved again. utils.get_mp3filename checks both locations.
+    """
+    path = utils.get_mp3filename(yt_id, video_data)
+    return bool(path) and os.path.getsize(path) > 0
+
+
 def download(yt_id, video_data=None):
     """Fetch one registered item's audio into audio/<upload_date>_<id>.mp3."""
     video_data = video_data or utils.get_video_data()
@@ -306,7 +323,7 @@ def download(yt_id, video_data=None):
         return False
     base = entry["upload_date"] + "_" + yt_id
     mp3 = OUTDIR / (base + ".mp3")
-    if mp3.exists() and mp3.stat().st_size > 0:
+    if have_audio(yt_id, video_data):
         return True
     url = video_url(entry["castus_id"])
     if not url:
@@ -317,12 +334,17 @@ def download(yt_id, video_data=None):
     tmpdir.mkdir(exist_ok=True)
     mp4 = tmpdir / (base + ".mp4")
     print("  downloading %s (%s)" % (yt_id, url.rsplit("/", 1)[-1]))
-    with requests.get(url, stream=True, timeout=300) as r:
-        r.raise_for_status()
-        with open(mp4, "wb") as fp:
-            for chunk in r.iter_content(1 << 20):
-                fp.write(chunk)
-    download_mcm.ffmpeg_extract_audio(mp4, mp3)
+    try:
+        with requests.get(url, stream=True, timeout=300) as r:
+            r.raise_for_status()
+            with open(mp4, "wb") as fp:
+                for chunk in r.iter_content(1 << 20):
+                    fp.write(chunk)
+        download_mcm.ffmpeg_extract_audio(mp4, mp3)
+    finally:
+        # A failed fetch or conversion used to leave its temp dir behind:
+        # 1,013 of them, 6.6 GB, had piled up in audio/ by 2026-12-04.
+        shutil.rmtree(tmpdir, ignore_errors=True)
     return mp3.exists()
 
 
@@ -334,9 +356,12 @@ def main(limit=0):
     for yt_id, e in ours:
         if e.get("skip"):
             continue
-        base = e.get("upload_date", "") + "_" + yt_id
-        if not (OUTDIR / (base + ".mp3")).exists():
+        if not have_audio(yt_id, video_data):
             todo.append(yt_id)
+    # NEWEST FIRST. A meeting posted yesterday is what readers are waiting
+    # for; a backfill item from 2019 can wait a pass. Oldest-first put the
+    # 12/02/26 Ward 2 meeting behind 241 other downloads (~10 h).
+    todo.sort(key=lambda k: video_data[k].get("upload_date", ""), reverse=True)
     print("castus items registered: %d, awaiting audio: %d" % (len(ours), len(todo)))
     done = 0
     for yt_id in todo:

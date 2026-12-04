@@ -1808,7 +1808,16 @@ def do_one(yt_id,skip_translation=False, force=False, do_scrape=True, do_extras=
     if do_extras:
         make_committee_pages.make()
         make_index()
-        make_resolution_tracker(do_scrape=do_scrape)
+        # The resolution tracker scrapes CivicClerk over the network. On
+        # 2026-12-04 a dropped connection there (RemoteDisconnected) raised out
+        # of here, killed finish_async before it pushed, and left the 9/16/25
+        # School Committee row in index.html unpublished. A third-party site
+        # being flaky must not stop a transcript from reaching the front page.
+        try:
+            make_resolution_tracker(do_scrape=do_scrape)
+        except Exception as e:
+            print("resolution tracker FAILED (%s: %s) -- continuing"
+                  % (type(e).__name__, str(e)[:120]), flush=True)
         make_sitemap()
     time_elapsed = (datetime.datetime.utcnow()-t0).total_seconds()
     print("Done with " + yt_id + " in " + str(time_elapsed) + " seconds")

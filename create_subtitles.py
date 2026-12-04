@@ -1,6 +1,23 @@
 # pip install git+https://github.com/m-bain/whisperx.git
 # note: I've manally updated to PR 952 to return speaker embeddings
 # https://github.com/m-bain/whisperX/pull/952/files
+
+# STDOUT MUST BE UTF-8, AND MUST NEVER RAISE. The loops redirect stdout to a log
+# file, and a redirected stdout on Windows gets the locale codec, cp1252. When
+# whisperx.align cannot align a segment it PRINTS the segment text, and music
+# transcribes as "♪", which cp1252 cannot encode -- so the print raised, the
+# whole meeting failed, and it was retried on the next pass. Through 2026-11-18
+# that re-transcribed 6ELF0_YKQcs (a jazz set) 121 times and CAS00002476 (a
+# chorale concert) 72 times: ~160 CPU-hours, a week of the transcriber.
+# Done here, before any import that prints, rather than in the .bat wrappers,
+# because cmd re-reads a running batch file and editing one mid-run is unsafe.
+import sys
+for _stream in (sys.stdout, sys.stderr):
+    try:
+        _stream.reconfigure(encoding="utf-8", errors="replace")
+    except (AttributeError, ValueError):
+        pass
+
 import whisperx
 
 # pip install yt_dlp
@@ -40,6 +57,7 @@ import srt2html, supercut, generate_reference_voices, utils, track_speakers
 import make_committee_pages
 import identify_from_text
 import speaker_provenance
+import retranscribe
 import download_mcm
 import download_castus
 
@@ -97,13 +115,43 @@ def move_audio(verbose=True):
             size = os.path.getsize(mp3_local)
             if os.path.exists(mp3_external) and os.path.getsize(mp3_external) == size:
                 os.remove(mp3_local)
-            else:
-                os.makedirs(os.path.dirname(mp3_external), exist_ok=True)
-                shutil.copy2(mp3_local, mp3_external)
-                if os.path.getsize(mp3_external) != size:
-                    failed += 1
+                moved += 1
+                freed += size
+                continue
+            # ONLY A COMPLETE RECORDING MAY GO TO THE ARCHIVE. A size check
+            # after the copy proves the copy, not the source: a truncated mp3
+            # (a download killed mid-ffmpeg) copied faithfully is still
+            # truncated, and when D: already held the good copy this
+            # overwrote it.
+            want = video_data[yt_id].get("duration")
+            local_s = download_mcm.media_seconds(mp3_local)
+            if local_s is None or not audio_is_complete(local_s, want, yt_id):
+                if verbose:
+                    print("  move_audio: %s local mp3 is incomplete or unreadable "
+                          "(%s s); not copying it" % (base, local_s))
+                failed += 1
+                continue
+            if os.path.exists(mp3_external):
+                ext_s = download_mcm.media_seconds(mp3_external)
+                if (ext_s is not None and ext_s >= local_s - 1.0
+                        and audio_is_complete(ext_s, want, yt_id)):
+                    # Both complete (a re-encode differs by a few bytes):
+                    # the archived copy stays, the local one goes.
+                    os.remove(mp3_local)
+                    moved += 1
+                    freed += size
                     continue
-                os.remove(mp3_local)
+            # copy to a temp name on D: and rename, so a failed copy can
+            # never leave a short file under the real name
+            os.makedirs(os.path.dirname(mp3_external), exist_ok=True)
+            tmp = mp3_external + ".part"
+            shutil.copy2(mp3_local, tmp)
+            if os.path.getsize(tmp) != size:
+                os.remove(tmp)
+                failed += 1
+                continue
+            os.replace(tmp, mp3_external)
+            os.remove(mp3_local)
             moved += 1
             freed += size
         except Exception as e:
@@ -631,7 +679,7 @@ def get_diarize_model(device):
 '''
 uses whisperx to transcribe a video specified by YouTube ID (yt_id)
 '''
-def transcribe(yt_id, min_speakers=None, max_speakers=None, redo=False, download_only=False, transcribe_only=False):
+def transcribe(yt_id, min_speakers=None, max_speakers=None, redo=False, download_only=False, transcribe_only=False, retranscribing=False):
 
     t0 = datetime.datetime.utcnow()
     print("\n" + datetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S") + ": Transcribing " + yt_id)
@@ -650,7 +698,10 @@ def transcribe(yt_id, min_speakers=None, max_speakers=None, redo=False, download
     path.mkdir(parents=True, exist_ok=True)
 
     srtfile = os.path.join(subdir,base) +'.srt'
-    if os.path.exists(srtfile) and not redo:
+    # retranscribing: an entry from retranscribe_ids.txt, already checked by
+    # retranscribe.eligible(). Like redo, but the old files are backed up and
+    # speaker names are carried across by time, because diarization renumbers.
+    if os.path.exists(srtfile) and not (redo or retranscribing):
         print("Already done with " + yt_id + " (" + srtfile + "). Set redo=True to redo transcription")
         return False
 
@@ -660,7 +711,7 @@ def transcribe(yt_id, min_speakers=None, max_speakers=None, redo=False, download
     # roll-call extractor, and 67 of them have no model.pkl, so redoing them
     # means RE-TRANSCRIBING from audio and the corrections are simply gone.
     # See find_manual_edits.py / manual_corrections.json.
-    if redo and os.path.exists(srtfile) and is_manually_corrected(yt_id):
+    if (redo or retranscribing) and os.path.exists(srtfile) and is_manually_corrected(yt_id):
         print("REFUSING to redo " + yt_id + ": it contains manual corrections "
               "(manual_corrections.json). Back up " + srtfile + " and remove "
               "the id from that file if you really mean to overwrite it.")
@@ -707,6 +758,8 @@ def transcribe(yt_id, min_speakers=None, max_speakers=None, redo=False, download
 
     print(datetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S") + ": Download of " + yt_id + " complete in " + str((datetime.datetime.utcnow()-t0).total_seconds()) + " seconds")
     if download_only: return False
+
+    if retranscribing: retranscribe.begin(base)
 
     # whisperX options
     if torch.cuda.is_available():
@@ -787,6 +840,15 @@ def transcribe(yt_id, min_speakers=None, max_speakers=None, redo=False, download
 
     # save result for later (word level timestamps, speaker re-identification)
     with open(os.path.join(subdir,"embeddings.pkl"),'wb') as fp: pickle.dump(embeddings, fp)
+
+    # ON A RE-RUN, names and .srt go first and model.pkl LAST: having a
+    # model.pkl is what takes a meeting out of the retranscribe queue, so
+    # writing it earlier would let a crash strand the old transcript's speaker
+    # numbers against the new clusters with nothing left to retry.
+    if retranscribing:
+        retranscribe.install_names(base, diarize_result)
+        generate_output(diarize_result, base + '.mp3')
+
     with open(os.path.join(subdir,"model.pkl"),'wb') as fp: pickle.dump(diarize_result, fp)
 
     # the expensive work is now durably captured in model.pkl, so the resume
@@ -891,7 +953,13 @@ WATCHED_SOURCES = ["srt2html.py", "utils.py", "track_speakers.py",
                    "create_subtitles.py", "fix_common_errors.py",
                    "srt_lines.py", "make_committee_pages.py",
                    "speaker_provenance.py", "site_url.py",
-                   "identify_from_text.py"]
+                   "retranscribe.py",
+                   "identify_from_text.py",
+                   # scrape.py feeds the agenda/minutes links on published
+                   # pages. A stale copy whose download path broke (streamUrl
+                   # went null, 2026-10) kept every new agenda off the site for
+                   # six weeks while the fixed file sat on disk.
+                   "scrape.py"]
 
 
 def _source_mtimes():
@@ -985,8 +1053,12 @@ def finish_async(yt_id):
     if stale:
         print("SOURCE CHANGED (%s) -- publishing %s only, skipping the "
               "site-wide rebuild until restart." % (", ".join(stale), yt_id))
-    srt2html.do_one(yt_id=yt_id, do_extras=not stale)
-    request_git_push()
+    # finally: whatever do_one managed to write must still be pushed -- an
+    # exception anywhere in it used to skip the push entirely (2026-12-04).
+    try:
+        srt2html.do_one(yt_id=yt_id, do_extras=not stale)
+    finally:
+        request_git_push()
 
 def rebuild_from_model(yt_id):
     
@@ -1092,6 +1164,32 @@ def transcribe_with_preempt(download_only=False, id_file="ids_to_transcribe.txt"
             print(error)
             print(traceback.format_exc())
 
+    # THE BACK OF THE LINE. Reached only when nothing above could be
+    # transcribed. One per pass, then return, so a new meeting always goes first.
+    if not download_only:
+        queue = retranscribe.queued_ids()
+        refs = retranscribe.referenced_ids() if queue else {}
+        for yt_id in queue:
+            try:
+                why_not = retranscribe.eligible(yt_id, video_data,
+                                                is_manually_corrected, refs)
+                if why_not is not None:
+                    continue
+                if transcribe(yt_id, transcribe_only=transcribe_only, retranscribing=True):
+                    track_speakers.match_embeddings(yt_id)
+                    track_speakers.match_to_reference2(yt_id=yt_id)
+                    track_speakers.propagate()
+                    thread = threading.Thread(target=finish_async, args=(yt_id,))
+                    thread.start()
+                    return True
+            except KeyboardInterrupt:
+                print('Interrupted')
+                sys.exit()
+            except Exception as error:
+                print("Failed on " + yt_id)
+                print(error)
+                print(traceback.format_exc())
+
     return False
 
 '''
@@ -1147,6 +1245,14 @@ if __name__ == "__main__":
             srt2html.make_index()
             print("startup: site-wide rebuild done in %.0fs"
                   % (datetime.datetime.now() - t_rebuild).total_seconds(), flush=True)
+            # AND PUBLISH IT. Rebuilding without pushing only moved the gap:
+            # on 2026-12-01 the 11/30 joint meeting's page went live at 15:14,
+            # index.html was rebuilt with it at 15:16, and the live front page
+            # still lacked it hours later -- the file waited on disk for the
+            # NEXT finished meeting (a 3-4 hour transcription away), and
+            # publish_summaries does not stage index.html. This process just
+            # started, so sources_changed() is empty and nothing is held back.
+            push_to_git()
         except Exception as _e:
             print("startup: site-wide rebuild FAILED (%s: %s) -- continuing; the "
                   "queue matters more than the index" % (type(_e).__name__, str(_e)[:120]),

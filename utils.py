@@ -1368,15 +1368,25 @@ def update_priority(newest=False, oldest=False, popularity=False, exp_decay=Fals
             # prioritize longest videos first
             priority.append(duration)           
 
-    # sort video_data by priority (equivalent to np.argsort)
-    sort_ndx = reversed(sorted(range(len(priority)), key=priority.__getitem__))
+    # sort video_data by priority (equivalent to np.argsort), in two tiers:
+    # everything else first, then "backseat" entries -- a preferred-source copy
+    # whose unofficial twin is already transcribed waits behind every meeting
+    # that has no transcript at all.
+    #
+    # THE TIER HAS TO BE IN THE SORT KEY. It used to be a 0.01 multiplier
+    # applied to the stored priority AFTER this sort, so it changed the number
+    # and never the order, and the transcriber walks this dict in order. And a
+    # multiplier would not have been enough: priority is 1/age, so 0.01 of a
+    # recent meeting still outranks the oldest untranscribed ones.
     yt_ids = list(video_data.keys())
+    sort_ndx = reversed(sorted(
+        range(len(priority)),
+        key=lambda n: (not video_data[yt_ids[n]].get("backseat"), priority[n])))
     sorted_dict = {}
     for k in sort_ndx:
         sorted_dict[yt_ids[k]] = video_data[yt_ids[k]]
         sorted_dict[yt_ids[k]]["priority"] = priority[k]
-        # a preferred-source copy whose unofficial twin is already transcribed
-        # waits behind meetings that have no transcript at all
+        # keep the stored number consistent with the order
         if sorted_dict[yt_ids[k]].get("backseat"):
             sorted_dict[yt_ids[k]]["priority"] = priority[k] * 0.01
 
