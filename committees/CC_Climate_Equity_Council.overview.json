@@ -1,22 +1,22 @@
 {
  "committee": "CC Climate Equity Council",
  "provider": "gemini",
- "model": "gemini-3.6-flash",
+ "model": "gemini-3.8-flash",
  "model_requested": "gemini",
- "generated_at": "2026-11-14T04:11:47Z",
- "sources_sha": "a09475352d182f21",
- "n_meetings": 21,
+ "generated_at": "2026-12-04T12:08:03Z",
+ "sources_sha": "b8e9d75d42047cd3",
+ "n_meetings": 26,
  "period_style": "term",
  "span": [
   "2023-11-27",
   "2026-10-21"
  ],
- "overview": "The Medford Climate Equity Council is an advisory body formed to represent historically underrepresented communities and advise the city on its Climate Action and Adaptation Plan. The council met regularly from November 2023 through October 2026 to evaluate environmental policy, municipal resilience projects, and public outreach strategies. Over this period, the council tracked local initiatives including home clean energy programs, curbside composting, flood mitigation grants, tree canopy ordinances, and municipal building decarbonization. At its most recent recorded meeting, the council reviewed a regional de-paving grant project, discussed rodent control and waste outreach, and considered new strategies to expand resident participation in energy coaching.",
+ "overview": "The Medford Climate Equity Council is an advisory body created to represent historically underrepresented communities in guiding and implementing the city's Climate Action and Adaptation Plan. Meeting since November 2023, the council reviews municipal climate programs, infrastructure grants, clean energy transition plans, and local environmental policy. Its ongoing work includes advising on residential energy coaching, waste management reforms, flood mitigation, and urban forestry. As of late 2026, the council continues to coordinate community outreach around residential de-paving initiatives, composting expansion, and program revitalization for clean energy adoption.",
  "threads": [
   {
-   "name": "Electrify Medford clean energy outreach",
+   "name": "Electrify Medford and residential clean energy",
    "status": "ongoing",
-   "summary": "The council reviewed plans for the Electrify Medford campaign at its inaugural meeting to help lower-income residents and renters adopt clean energy technologies. The city secured grant funding to hire energy coaches and offer free heat pump consultations, subsequently launching the program and translating outreach materials into multiple languages. Members routinely tracked enrollee numbers as participation grew from early signups to nearly 200 residents. At later meetings, the council explored updated strategies to boost participation, including youth language coaches and direct incentives.",
+   "summary": "Introduced at the inaugural meeting as an outreach initiative using energy coaches to assist lower-income residents and renters, Electrify Medford expanded with MassCEC Empower grant funding and volunteer coach training. Staff regularly reported rising enrollment figures alongside technical trainings on heat pumps, weatherization, and electric vehicle adoption. The council guided translation of intake forms and roadmaps into languages such as Portuguese and Arabic, while hosting coaching tables at community events. Later meetings tracked participation plateaus, prompting discussions on recruiting youth language coaches and offering micro-grants or tangible efficiency incentives to revitalize the campaign.",
    "citations": [
     {
      "video_id": "MCM00000939",
@@ -46,6 +46,15 @@
      "label": "M07#4"
     },
     {
+     "video_id": "MCM00001441",
+     "t": 1981,
+     "date": "2024-08-23",
+     "base": "2024-09-16_MCM00001441",
+     "meeting_title": "Medford Climate Equity Council 08-23-24",
+     "title": "Electrify Medford Program Status",
+     "label": "M08#8"
+    },
+    {
      "video_id": "MCM00001801",
      "t": 3006,
      "date": "2025-08-27",
@@ -55,20 +64,29 @@
      "label": "M13#6"
     },
     {
+     "video_id": "CAS00002403",
+     "t": 2272,
+     "date": "2026-04-29",
+     "base": "2026-05-01_CAS00002403",
+     "meeting_title": "Climate Equity Council 04/29/26",
+     "title": "City Environmental and Energy Updates",
+     "label": "M21#6"
+    },
+    {
      "video_id": "CAS00002576",
      "t": 2241,
      "date": "2026-10-21",
      "base": "2026-10-23_CAS00002576",
      "meeting_title": "Climate Equity Council 10/21/26",
      "title": "Electrify Medford Coaching and Incentive Strategies",
-     "label": "M21#5"
+     "label": "M26#5"
     }
    ]
   },
   {
-   "name": "Curbside composting and waste management",
+   "name": "Solid waste policy and curbside composting",
    "status": "ongoing",
-   "summary": "Medford introduced a free curbside composting program in mid-2024 for small residential buildings. The council tracked household enrollment milestones as signups reached over 5,000 residents by late 2024. In 2026, municipal staff briefed the council on plans to transition to every-other-week trash collection by 2027 to incentivize further composting adoption. The body subsequently discussed targeted educational outreach for renters, non-English speakers, and high school volunteers producing waste reduction videos.",
+   "summary": "The city announced a free curbside composting program in early 2024 for buildings with four units or fewer, quickly surpassing initial signup goals and reaching over 5,000 households by late summer. By late 2025, officials outlined plans to transition to bi-weekly trash collection and weekly composting by July 2027 to encourage composting and reduce overall waste volume. The council examined outreach strategies tailored to renters, seniors, and large families to address potential concerns around odors and disposal limits. In 2026, members evaluated further waste reduction efforts, including pay-as-you-throw grant concepts, black plastic takeout container bans, and student-produced video campaigns on rodent mitigation and composting enrollment.",
    "citations": [
     {
      "video_id": "MCM00000941",
@@ -98,13 +116,49 @@
      "label": "M08#4"
     },
     {
+     "video_id": "CAS00002288",
+     "t": 4379,
+     "date": "2025-12-18",
+     "base": "2025-12-18_CAS00002288",
+     "meeting_title": "Climate Equity Council 12/18/25",
+     "title": "Waste Management and Composting Reforms",
+     "label": "M17#5"
+    },
+    {
      "video_id": "CAS00002325",
      "t": 56,
      "date": "2026-02-11",
      "base": "2026-02-12_CAS00002325",
      "meeting_title": "Climate Equity Council 2/11/26",
      "title": "Waste Management and Composting Policy Update",
-     "label": "M14#2"
+     "label": "M19#2"
+    },
+    {
+     "video_id": "CAS00002325",
+     "t": 1140,
+     "date": "2026-02-11",
+     "base": "2026-02-12_CAS00002325",
+     "meeting_title": "Climate Equity Council 2/11/26",
+     "title": "Waste Reduction Strategies and Demographic Outreach",
+     "label": "M19#3"
+    },
+    {
+     "video_id": "CAS00002438",
+     "t": 2058,
+     "date": "2026-05-20",
+     "base": "2026-05-22_CAS00002438",
+     "meeting_title": "Climate Equity Council 05/20/26",
+     "title": "Electrify Medford and Energy & Environment Committee Updates",
+     "label": "M22#5"
+    },
+    {
+     "video_id": "CAS00002531",
+     "t": 1797,
+     "date": "2026-09-16",
+     "base": "2026-09-18_CAS00002531",
+     "meeting_title": "Climate Equity Council 09/16/26",
+     "title": "City Composting Program Update",
+     "label": "M25#4"
     },
     {
      "video_id": "CAS00002576",
@@ -113,14 +167,14 @@
      "base": "2026-10-23_CAS00002576",
      "meeting_title": "Climate Equity Council 10/21/26",
      "title": "Rodent Control, Waste Reduction, and Student Outreach",
-     "label": "M21#4"
+     "label": "M26#4"
     }
    ]
   },
   {
-   "name": "Stormwater infrastructure and flood mitigation",
+   "name": "Stormwater management, flood mitigation, and de-paving",
    "status": "ongoing",
-   "summary": "Early meetings examined long-term flood projections and localized stormwater vulnerability across the city. The council approved formal letters of support for Municipal Vulnerability Preparedness and BRIC grants targeting drainage infrastructure in South Medford and Tufts Park. Members later reviewed tri-city proposals for residential de-paving and permeable surfaces, receiving updates in August 2026 that regional de-paving funds were awarded while Tufts Park improvements were denied. By late 2026, the council received updates on MVP grant-funded green infrastructure and de-paving work in West Medford.",
+   "summary": "Following early reviews of 2070 flood projections and vulnerability assessments, the council endorsed grant applications for localized stormwater infrastructure in South Medford. Members approved letters of support for Municipal Vulnerability Preparedness and BRIC grants targeting drainage improvements on Bowen and Golden Avenues and at Tufts Park. In 2026, the body supported grant applications for open space planning, resilient park facilities at Tufts Park, and a tri-city permeable surfacing and residential asphalt removal effort. While funding for the Tufts Park drainage improvements was subsequently denied, a regional MVP grant was awarded for de-paving and green infrastructure design in West Medford.",
    "citations": [
     {
      "video_id": "MCM00000940",
@@ -130,6 +184,15 @@
      "meeting_title": "Medford Climate Equity Council 12-18-23",
      "title": "Flood Risk and Mitigation",
      "label": "M02#6"
+    },
+    {
+     "video_id": "MCM00000941",
+     "t": 2488,
+     "date": "2024-02-26",
+     "base": "2024-07-18_MCM00000941",
+     "meeting_title": "Medford Climate Equity Council 02-26-24",
+     "title": "South Medford Stormwater Improvements",
+     "label": "M03#5"
     },
     {
      "video_id": "MCM00000942",
@@ -156,7 +219,25 @@
      "base": "2026-03-30_CAS00002358",
      "meeting_title": "Climate Equity Council 03/18/26",
      "title": "Fairfield Street Flood Mitigation and De-paving",
-     "label": "M15#3"
+     "label": "M20#3"
+    },
+    {
+     "video_id": "CAS00002358",
+     "t": 2324,
+     "date": "2026-03-18",
+     "base": "2026-03-30_CAS00002358",
+     "meeting_title": "Climate Equity Council 03/18/26",
+     "title": "Tufts Park Resilient Facilities Project",
+     "label": "M20#4"
+    },
+    {
+     "video_id": "CAS00002358",
+     "t": 3339,
+     "date": "2026-03-18",
+     "base": "2026-03-30_CAS00002358",
+     "meeting_title": "Climate Equity Council 03/18/26",
+     "title": "Letters of Support",
+     "label": "M20#5"
     },
     {
      "video_id": "CAS00002504",
@@ -165,7 +246,7 @@
      "base": "2026-08-20_CAS00002504",
      "meeting_title": "Climate Equity Council 08/19/26",
      "title": "Grants and Projects Update",
-     "label": "M19#2"
+     "label": "M24#2"
     },
     {
      "video_id": "CAS00002576",
@@ -174,66 +255,14 @@
      "base": "2026-10-23_CAS00002576",
      "meeting_title": "Climate Equity Council 10/21/26",
      "title": "West Medford De-Paving MVP Grant Update",
-     "label": "M21#2"
+     "label": "M26#2"
     }
    ]
   },
   {
-   "name": "EV charging and fleet electrification",
+   "name": "Urban forestry and tree canopy preservation",
    "status": "ongoing",
-   "summary": "Staff briefed the council on expanding public charging stations and seeking technical assistance grants for school bus electrification. The body evaluated proposed EV charging revolving fund ordinances and potential rate increases alongside low-income discount options. The city pursued state grants for on-street EV charging across municipal parks, leading to charger installations and a ribbon-cutting event in mid-2026.",
-   "citations": [
-    {
-     "video_id": "MCM00000939",
-     "t": 1980,
-     "date": "2023-11-27",
-     "base": "2024-07-18_MCM00000939",
-     "meeting_title": "Medford Climate Equity Council 11-27-23",
-     "title": "Ongoing City Climate Initiatives",
-     "label": "M01#3"
-    },
-    {
-     "video_id": "MCM00000940",
-     "t": 1618,
-     "date": "2023-12-18",
-     "base": "2024-07-18_MCM00000940",
-     "meeting_title": "Medford Climate Equity Council 12-18-23",
-     "title": "EV Infrastructure and Bus Electrification",
-     "label": "M02#4"
-    },
-    {
-     "video_id": "MCM00001441",
-     "t": 1146,
-     "date": "2024-08-23",
-     "base": "2024-09-16_MCM00001441",
-     "meeting_title": "Medford Climate Equity Council 08-23-24",
-     "title": "EV Charging Revolving Fund and Rates",
-     "label": "M08#6"
-    },
-    {
-     "video_id": "MCM00001801",
-     "t": 3486,
-     "date": "2025-08-27",
-     "base": "2025-08-29_MCM00001801",
-     "meeting_title": "Medford Climate Equity Council 08-27-25",
-     "title": "High School HVAC and EV Charging Grant",
-     "label": "M13#7"
-    },
-    {
-     "video_id": "CAS00002475",
-     "t": 3161,
-     "date": "2026-06-24",
-     "base": "2026-07-01_CAS00002475",
-     "meeting_title": "Climate Equity Council 06/24/26",
-     "title": "City Sustainability and Energy Updates",
-     "label": "M18#5"
-    }
-   ]
-  },
-  {
-   "name": "Tree protection ordinances and canopy expansion",
-   "status": "ongoing",
-   "summary": "The council reviewed proposed public and private tree protection ordinances and designated urban tree canopy expansion as a key priority. Members discussed City Council reviews of tree legislation, historic landmark tree identification, and youth involvement in tree watering during droughts. In 2026, staff outlined grant-funded youth employment programs focused on tree care partnerships with Trees Medford and neighborhood tree distributions.",
+   "summary": "The council monitored municipal tree protection ordinances from its earliest sessions, establishing urban tree canopy expansion as a primary annual priority in mid-2024. In late 2025, consultants presented findings from the draft Urban Forest Plan and state of the forest assessment, highlighting tree canopy losses from 2015 to 2021 and recommending increased street tree plantings with an emphasis on environmental justice areas. Members frequently discussed contractor accountability, drought-related watering demands, and student volunteer stewardship with Trees Medford. In 2026, the group reviewed youth employment opportunities for tree maintenance and planned distribution of free trees to target neighborhoods.",
    "citations": [
     {
      "video_id": "MCM00000940",
@@ -272,29 +301,153 @@
      "label": "M11#9"
     },
     {
+     "video_id": "MCM00001615",
+     "t": 2470,
+     "date": "2024-11-18",
+     "base": "2024-12-04_MCM00001615",
+     "meeting_title": "Medford Climate Equity Council 11-18-24",
+     "title": "Tree Care and Community Service",
+     "label": "M11#10"
+    },
+    {
+     "video_id": "CAS00002267",
+     "t": 0,
+     "date": "2025-11-19",
+     "base": "2025-11-24_CAS00002267",
+     "meeting_title": "Climate Equity Council 11/19/25",
+     "title": "Urban Forest Plan Presentation",
+     "label": "M16#1"
+    },
+    {
+     "video_id": "CAS00002325",
+     "t": 5316,
+     "date": "2026-02-11",
+     "base": "2026-02-12_CAS00002325",
+     "meeting_title": "Climate Equity Council 2/11/26",
+     "title": "Sustainability and Open Space Updates",
+     "label": "M19#6"
+    },
+    {
      "video_id": "CAS00002403",
      "t": 1862,
      "date": "2026-04-29",
      "base": "2026-05-01_CAS00002403",
      "meeting_title": "Climate Equity Council 04/29/26",
      "title": "Youth Gardening and Tree Care Initiatives",
-     "label": "M16#5"
+     "label": "M21#5"
     }
    ]
   },
   {
-   "name": "Municipal building decarbonization and school HVAC upgrades",
+   "name": "Electricity aggregation and utility consumer protection",
    "status": "ongoing",
-   "summary": "The council monitored municipal energy efficiency projects, starting with weatherization goals and a state technical assistance award for a 30-year building decarbonization roadmap. Staff reported on design contracts for HVAC repairs at the McGlynn and Andrews schools, though high school cooling work faced delays in 2025. Updates in 2026 highlighted real-time air quality sensor installations in schools and LEED certification goals for the high school project.",
+   "summary": "The council regularly monitored Medford's municipal electricity aggregation contract, noting rate reductions and increased renewable content alongside utility bill savings exceeding $12 million. In response to deceptive door-to-door and mail marketing targeting residents, the council hosted the Attorney General's Office to present on predatory third-party electric suppliers. The group coordinated community utility bill checkup clinics to help residents identify predatory rates, apply for fuel assistance, and understand National Grid smart meter rollouts. Continued updates included tracking aggregation renewals, addressing mailing errors, and scheduling workshops on electric supplier scams for local seniors.",
+   "citations": [
+    {
+     "video_id": "MCM00000940",
+     "t": 808,
+     "date": "2023-12-18",
+     "base": "2024-07-18_MCM00000940",
+     "meeting_title": "Medford Climate Equity Council 12-18-23",
+     "title": "City Action Updates",
+     "label": "M02#3"
+    },
+    {
+     "video_id": "MCM00000943",
+     "t": 1878,
+     "date": "2024-04-22",
+     "base": "2024-07-18_MCM00000943",
+     "meeting_title": "Medford Climate Equity Council 04-22-24",
+     "title": "Electrify Medford and Electricity Aggregation",
+     "label": "M05#5"
+    },
+    {
+     "video_id": "MCM00001615",
+     "t": 1198,
+     "date": "2024-11-18",
+     "base": "2024-12-04_MCM00001615",
+     "meeting_title": "Medford Climate Equity Council 11-18-24",
+     "title": "Electrify Medford and Energy Aggregation",
+     "label": "M11#5"
+    },
+    {
+     "video_id": "CAS00002288",
+     "t": 73,
+     "date": "2025-12-18",
+     "base": "2025-12-18_CAS00002288",
+     "meeting_title": "Climate Equity Council 12/18/25",
+     "title": "AGO Presentation on Predatory Electric Suppliers",
+     "label": "M17#2"
+    },
+    {
+     "video_id": "CAS00002288",
+     "t": 3173,
+     "date": "2025-12-18",
+     "base": "2025-12-18_CAS00002288",
+     "meeting_title": "Climate Equity Council 12/18/25",
+     "title": "Medford Community Energy and Coaching Updates",
+     "label": "M17#3"
+    },
+    {
+     "video_id": "CAS00002306",
+     "t": 3535,
+     "date": "2026-01-21",
+     "base": "2026-01-23_CAS00002306",
+     "meeting_title": "Climate Equity Council 01/21/26",
+     "title": "Electricity Aggregation and Smart Meters",
+     "label": "M18#7"
+    },
+    {
+     "video_id": "CAS00002358",
+     "t": 3868,
+     "date": "2026-03-18",
+     "base": "2026-03-30_CAS00002358",
+     "meeting_title": "Climate Equity Council 03/18/26",
+     "title": "Community Events and Outreach",
+     "label": "M20#6"
+    },
+    {
+     "video_id": "CAS00002403",
+     "t": 210,
+     "date": "2026-04-29",
+     "base": "2026-05-01_CAS00002403",
+     "meeting_title": "Climate Equity Council 04/29/26",
+     "title": "Community Events Review",
+     "label": "M21#4"
+    },
+    {
+     "video_id": "CAS00002475",
+     "t": 3161,
+     "date": "2026-06-24",
+     "base": "2026-07-01_CAS00002475",
+     "meeting_title": "Climate Equity Council 06/24/26",
+     "title": "City Sustainability and Energy Updates",
+     "label": "M23#5"
+    }
+   ]
+  },
+  {
+   "name": "Municipal and school facility decarbonization",
+   "status": "ongoing",
+   "summary": "City staff provided regular updates on the municipal decarbonization roadmap and emissions reduction goals, including rooftop solar installations and a federal earmark request for a community resilience hub. The council followed major HVAC repairs and fossil fuel equipment replacement restrictions across the McGlynn and Andrews schools, including design contracts and solar installations. Members also reviewed sustainability goals for the new Medford High School, tracking targets for 100% electrification, rooftop solar arrays, and LEED certification. By 2026, additional elementary schools were accepted into state programs for heating upgrades and roof replacements, alongside ongoing high school energy planning.",
    "citations": [
     {
      "video_id": "MCM00000939",
-     "t": 1980,
+     "t": 877,
      "date": "2023-11-27",
      "base": "2024-07-18_MCM00000939",
      "meeting_title": "Medford Climate Equity Council 11-27-23",
-     "title": "Ongoing City Climate Initiatives",
-     "label": "M01#3"
+     "title": "Climate Action and Adaptation Plan Overview",
+     "label": "M01#2"
+    },
+    {
+     "video_id": "MCM00000943",
+     "t": 2375,
+     "date": "2024-04-22",
+     "base": "2024-07-18_MCM00000943",
+     "meeting_title": "Medford Climate Equity Council 04-22-24",
+     "title": "Municipal Infrastructure and Energy Efficiency",
+     "label": "M05#7"
     },
     {
      "video_id": "MCM00000944",
@@ -315,6 +468,85 @@
      "label": "M08#5"
     },
     {
+     "video_id": "CAS00002288",
+     "t": 3931,
+     "date": "2025-12-18",
+     "base": "2025-12-18_CAS00002288",
+     "meeting_title": "Climate Equity Council 12/18/25",
+     "title": "New High School Sustainability Goals",
+     "label": "M17#4"
+    },
+    {
+     "video_id": "CAS00002288",
+     "t": 4858,
+     "date": "2025-12-18",
+     "base": "2025-12-18_CAS00002288",
+     "meeting_title": "Climate Equity Council 12/18/25",
+     "title": "School Solar and Infrastructure Projects",
+     "label": "M17#6"
+    },
+    {
+     "video_id": "CAS00002306",
+     "t": 4042,
+     "date": "2026-01-21",
+     "base": "2026-01-23_CAS00002306",
+     "meeting_title": "Climate Equity Council 01/21/26",
+     "title": "Solar Grants, High School Planning, and Facilities Staffing",
+     "label": "M18#8"
+    },
+    {
+     "video_id": "CAS00002403",
+     "t": 2272,
+     "date": "2026-04-29",
+     "base": "2026-05-01_CAS00002403",
+     "meeting_title": "Climate Equity Council 04/29/26",
+     "title": "City Environmental and Energy Updates",
+     "label": "M21#6"
+    }
+   ]
+  },
+  {
+   "name": "Electric vehicle infrastructure and public transit",
+   "status": "ongoing",
+   "summary": "Early meetings addressed expanding municipal EV charging stations, potential electric school bus grants, and regional transit improvements such as Blue Bikes expansions and reduced MBTA fares. The council discussed proposals for an EV charging revolving fund and reviewed rate adjustments alongside potential low-income discounts. In 2025, staff pursued state grants to install on-street EV charging across city parks and street corridors, adjusting charger siting on Boston Avenue in response to neighborhood input. The council later received updates from the Transportation Director regarding pedestrian safety, bike lane connections, and ongoing MBTA bus service advocacy.",
+   "citations": [
+    {
+     "video_id": "MCM00000939",
+     "t": 1980,
+     "date": "2023-11-27",
+     "base": "2024-07-18_MCM00000939",
+     "meeting_title": "Medford Climate Equity Council 11-27-23",
+     "title": "Ongoing City Climate Initiatives",
+     "label": "M01#3"
+    },
+    {
+     "video_id": "MCM00000940",
+     "t": 1618,
+     "date": "2023-12-18",
+     "base": "2024-07-18_MCM00000940",
+     "meeting_title": "Medford Climate Equity Council 12-18-23",
+     "title": "EV Infrastructure and Bus Electrification",
+     "label": "M02#4"
+    },
+    {
+     "video_id": "MCM00000941",
+     "t": 3192,
+     "date": "2024-02-26",
+     "base": "2024-07-18_MCM00000941",
+     "meeting_title": "Medford Climate Equity Council 02-26-24",
+     "title": "Transportation: Blue Bikes and Wellington Underpass",
+     "label": "M03#6"
+    },
+    {
+     "video_id": "MCM00001441",
+     "t": 1146,
+     "date": "2024-08-23",
+     "base": "2024-09-16_MCM00001441",
+     "meeting_title": "Medford Climate Equity Council 08-23-24",
+     "title": "EV Charging Revolving Fund and Rates",
+     "label": "M08#6"
+    },
+    {
      "video_id": "MCM00001801",
      "t": 3486,
      "date": "2025-08-27",
@@ -324,13 +556,31 @@
      "label": "M13#7"
     },
     {
-     "video_id": "CAS00002403",
-     "t": 2272,
-     "date": "2026-04-29",
-     "base": "2026-05-01_CAS00002403",
-     "meeting_title": "Climate Equity Council 04/29/26",
-     "title": "City Environmental and Energy Updates",
-     "label": "M16#6"
+     "video_id": "CAS00002225",
+     "t": 2147,
+     "date": "2025-09-17",
+     "base": "2025-09-26_CAS00002225",
+     "meeting_title": "Climate Equity Council 09/17/25",
+     "title": "Electrify Medford and EV Charging Station Updates",
+     "label": "M14#4"
+    },
+    {
+     "video_id": "CAS00002438",
+     "t": 3122,
+     "date": "2026-05-20",
+     "base": "2026-05-22_CAS00002438",
+     "meeting_title": "Climate Equity Council 05/20/26",
+     "title": "Transportation and Pedestrian Infrastructure Update",
+     "label": "M22#6"
+    },
+    {
+     "video_id": "CAS00002475",
+     "t": 3161,
+     "date": "2026-06-24",
+     "base": "2026-07-01_CAS00002475",
+     "meeting_title": "Climate Equity Council 06/24/26",
+     "title": "City Sustainability and Energy Updates",
+     "label": "M23#5"
     }
    ]
   }
@@ -338,8 +588,17 @@
  "periods": [
   {
    "period": "2022-2023 term",
-   "narrative": "The council held its inaugural sessions, selected co-chairs, and reviewed Medford's Climate Action and Adaptation Plan along with baseline municipal energy and flood risk reports.",
+   "narrative": "The council established its organizational structure, elected co-chairs, and reviewed foundational city initiatives including the Climate Action and Adaptation Plan, flood vulnerability, and home energy incentives.",
    "citations": [
+    {
+     "video_id": "MCM00000939",
+     "t": null,
+     "date": "2023-11-27",
+     "base": "2024-07-18_MCM00000939",
+     "meeting_title": "Medford Climate Equity Council 11-27-23",
+     "title": "Medford Climate Equity Council 11-27-23",
+     "label": "M01"
+    },
     {
      "video_id": "MCM00000939",
      "t": 4,
@@ -351,54 +610,36 @@
     },
     {
      "video_id": "MCM00000940",
+     "t": null,
+     "date": "2023-12-18",
+     "base": "2024-07-18_MCM00000940",
+     "meeting_title": "Medford Climate Equity Council 12-18-23",
+     "title": "Medford Climate Equity Council 12-18-23",
+     "label": "M02"
+    },
+    {
+     "video_id": "MCM00000940",
      "t": 388,
      "date": "2023-12-18",
      "base": "2024-07-18_MCM00000940",
      "meeting_title": "Medford Climate Equity Council 12-18-23",
      "title": "Selection of Co-Chairs",
      "label": "M02#2"
-    },
-    {
-     "video_id": "MCM00000940",
-     "t": 3575,
-     "date": "2023-12-18",
-     "base": "2024-07-18_MCM00000940",
-     "meeting_title": "Medford Climate Equity Council 12-18-23",
-     "title": "Flood Risk and Mitigation",
-     "label": "M02#6"
     }
    ]
   },
   {
    "period": "2024-2025 term",
-   "narrative": "The council supported municipal grant applications, monitored the launch of Electrify Medford and curbside composting, and reviewed school HVAC and EV infrastructure projects.",
+   "narrative": "The body supported stormwater infrastructure grants, monitored the launch and rapid enrollment of curbside composting, conducted electrification training, and received findings from the draft Urban Forest Plan.",
    "citations": [
     {
      "video_id": "MCM00000941",
-     "t": 1959,
+     "t": 2488,
      "date": "2024-02-26",
      "base": "2024-07-18_MCM00000941",
      "meeting_title": "Medford Climate Equity Council 02-26-24",
-     "title": "Electrify Medford Campaign Update",
-     "label": "M03#3"
-    },
-    {
-     "video_id": "MCM00000942",
-     "t": 3324,
-     "date": "2024-03-18",
-     "base": "2024-07-18_MCM00000942",
-     "meeting_title": "Medford Climate Equity Council 03-18-24",
-     "title": "South Medford Stormwater Mitigation Support",
-     "label": "M04#7"
-    },
-    {
-     "video_id": "MCM00000943",
-     "t": 2122,
-     "date": "2024-04-22",
-     "base": "2024-07-18_MCM00000943",
-     "meeting_title": "Medford Climate Equity Council 04-22-24",
-     "title": "Curbside Composting Program",
-     "label": "M05#6"
+     "title": "South Medford Stormwater Improvements",
+     "label": "M03#5"
     },
     {
      "video_id": "MCM00000973",
@@ -408,12 +649,39 @@
      "meeting_title": "Medford Climate Equity Council 07-19-24",
      "title": "Curbside Composting, Fleet Electrification, and School HVAC",
      "label": "M07#5"
+    },
+    {
+     "video_id": "MCM00001513",
+     "t": 3315,
+     "date": "2024-09-20",
+     "base": "2024-09-23_MCM00001513",
+     "meeting_title": "Medford Climate Equity Council 09-20-24",
+     "title": "Home Electrification Training",
+     "label": "M09#8"
+    },
+    {
+     "video_id": "CAS00002267",
+     "t": 0,
+     "date": "2025-11-19",
+     "base": "2025-11-24_CAS00002267",
+     "meeting_title": "Climate Equity Council 11/19/25",
+     "title": "Urban Forest Plan Presentation",
+     "label": "M16#1"
+    },
+    {
+     "video_id": "CAS00002288",
+     "t": 73,
+     "date": "2025-12-18",
+     "base": "2025-12-18_CAS00002288",
+     "meeting_title": "Climate Equity Council 12/18/25",
+     "title": "AGO Presentation on Predatory Electric Suppliers",
+     "label": "M17#2"
     }
    ]
   },
   {
    "period": "2026-2027 term",
-   "narrative": "The body focused on citywide transitions to every-other-week trash collection, reviewed regional de-paving grants, and discussed revitalizing clean energy outreach strategies.",
+   "narrative": "Work centered on educating residents about the planned 2027 trash collection transition, backing regional de-paving and open space grants, addressing climate staff departures, and refining outreach strategies for clean energy programs.",
    "citations": [
     {
      "video_id": "CAS00002325",
@@ -422,16 +690,25 @@
      "base": "2026-02-12_CAS00002325",
      "meeting_title": "Climate Equity Council 2/11/26",
      "title": "Waste Management and Composting Policy Update",
-     "label": "M14#2"
+     "label": "M19#2"
     },
     {
      "video_id": "CAS00002358",
-     "t": 1082,
+     "t": 3339,
      "date": "2026-03-18",
      "base": "2026-03-30_CAS00002358",
      "meeting_title": "Climate Equity Council 03/18/26",
-     "title": "Fairfield Street Flood Mitigation and De-paving",
-     "label": "M15#3"
+     "title": "Letters of Support",
+     "label": "M20#5"
+    },
+    {
+     "video_id": "CAS00002475",
+     "t": 311,
+     "date": "2026-06-24",
+     "base": "2026-07-01_CAS00002475",
+     "meeting_title": "Climate Equity Council 06/24/26",
+     "title": "Staff Transitions and Intern Introductions",
+     "label": "M23#2"
     },
     {
      "video_id": "CAS00002504",
@@ -440,7 +717,7 @@
      "base": "2026-08-20_CAS00002504",
      "meeting_title": "Climate Equity Council 08/19/26",
      "title": "Grants and Projects Update",
-     "label": "M19#2"
+     "label": "M24#2"
     },
     {
      "video_id": "CAS00002576",
@@ -449,26 +726,26 @@
      "base": "2026-10-23_CAS00002576",
      "meeting_title": "Climate Equity Council 10/21/26",
      "title": "Electrify Medford Coaching and Incentive Strategies",
-     "label": "M21#5"
+     "label": "M26#5"
     }
    ]
   }
  ],
  "dropped": 0,
  "coverage": {
-  "citations": 42,
-  "meetings_cited": 16,
-  "of_meetings": 21,
-  "max_share": 0.119,
-  "even_share": 0.0476,
-  "concentration_ratio": 2.5,
-  "most_cited": "MCM00000940",
+  "citations": 72,
+  "meetings_cited": 23,
+  "of_meetings": 26,
+  "max_share": 0.083,
+  "even_share": 0.0385,
+  "concentration_ratio": 2.16,
+  "most_cited": "CAS00002288",
   "periods_covered": 3,
   "of_periods": 3
  },
  "usage": {
-  "input_tokens": 9074,
-  "output_tokens": 1433,
-  "model_version": "gemini-3.6-flash"
+  "input_tokens": 10783,
+  "output_tokens": 1995,
+  "model_version": "gemini-3.8-flash"
  }
 }
