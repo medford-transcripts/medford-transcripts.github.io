@@ -1,0 +1,56 @@
+{
+ "video_id": "CAS00002218",
+ "provider": "gemini",
+ "generated_at": "2026-12-04T08:06:39Z",
+ "model": "gemini-3.6-flash",
+ "model_requested": "gemini",
+ "transcript_sha": "226a60aec2dc561c",
+ "subject": "",
+ "overview": "The Medford Conservation Commission reviewed two Abbreviated Notices of Intent for residential additions on Arlington Street and discussed administrative updates. The commission approved the application for 173 Arlington Street with a native planting condition and continued the hearing for 171 Arlington Street to October 1.",
+ "items": [
+  {
+   "title": "Notice of Intent: 171 Arlington Street",
+   "t": 31,
+   "summary": "The commission continued the public hearing for an Abbreviated Notice of Intent to construct a rear addition and deck at 171 Arlington Street to October 1, requesting revised plans showing accurate tree locations and separated construction and long-term maintenance plans.",
+   "speakers": [
+    "Denis MacDougall",
+    "Heidi Davis",
+    "Alexander Wong Berman",
+    "Craig Drennan",
+    "Jeremy Martin",
+    "Heather"
+   ]
+  },
+  {
+   "title": "Notice of Intent: 173 Arlington Street",
+   "t": 1560,
+   "summary": "The commission approved an Order of Conditions for an Abbreviated Notice of Intent to construct a rear addition and deck at 173 Arlington Street, incorporating a condition requiring any new installed vegetation to be native species.",
+   "speakers": [
+    "Heidi Davis",
+    "Denis MacDougall",
+    "Don Foote",
+    "Craig Drennan",
+    "Heather",
+    "Jeremy Martin"
+   ]
+  },
+  {
+   "title": "General Commission Business and Updates",
+   "t": 2076,
+   "summary": "Commissioners discussed the timeline for outstanding meeting minutes, reviewed completed landscaping compliance for a South Street project, and received an update on upcoming DCR pedestrian safety work on Mystic Valley Parkway.",
+   "speakers": [
+    "Heidi Davis",
+    "Denis MacDougall",
+    "Heather",
+    "Craig Drennan",
+    "Jeremy Martin"
+   ]
+  }
+ ],
+ "dropped": 0,
+ "usage": {
+  "input_tokens": 16235,
+  "output_tokens": 462,
+  "model_version": "gemini-3.6-flash"
+ }
+}
