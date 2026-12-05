@@ -1,17 +1,17 @@
 {
  "video_id": "_M96FpkCpJc",
  "provider": "gemini",
- "generated_at": "2026-12-05T01:06:07Z",
- "model": "gemini-3.8-flash",
+ "generated_at": "2026-12-05T02:06:25Z",
+ "model": "gemini-3.6-flash",
  "model_requested": "gemini",
- "transcript_sha": "1b492d175e2a80fa",
- "subject": "Capital Investment Plan Review",
- "overview": "The Facilities and Capital Planning Subcommittee reviewed the Medford Public Schools updated capital investment plan and facilities condition assessment. The committee instructed the administration to prepare a trimmed-down, prioritized list of upcoming capital requests for a follow-up meeting prior to presenting to the full School Committee.",
+ "transcript_sha": "1a53a56c9d15421c",
+ "subject": "School Capital Investment Plan Review",
+ "overview": "The Facilities and Capital Planning Subcommittee reviewed the updated capital investment plan and facilities condition assessment for Medford Public Schools. Administration will prepare a trimmed, prioritized list of FY28 project requests for a second subcommittee meeting prior to full School Committee review.",
  "items": [
   {
    "title": "Review of Updated Capital Investment Plan",
-   "t": 340,
-   "summary": "Director of Operations Kenneth Lord presented status updates on accelerated repair projects, facility studies, and building repairs across the district, projecting an upcoming FY28 capital request of roughly $1.6 million. The subcommittee agreed to hold a second meeting to review a streamlined, prioritized list of projects before presenting it to the full School Committee.",
+   "t": 336,
+   "summary": "Director of Operations Kenneth Lord presented updates on ongoing and planned capital projects across the district, including accelerated repairs, building systems maintenance, and high school facility risks. The subcommittee agreed that administration will refine and prioritize the project list for FY28 and beyond for further review at a follow-up meeting.",
    "speakers": [
     "Mike Mastrobuoni",
     "Kenneth Lord",
@@ -22,8 +22,8 @@
  ],
  "dropped": 0,
  "usage": {
-  "input_tokens": 21183,
-  "output_tokens": 190,
-  "model_version": "gemini-3.8-flash"
+  "input_tokens": 21188,
+  "output_tokens": 179,
+  "model_version": "gemini-3.6-flash"
  }
 }
