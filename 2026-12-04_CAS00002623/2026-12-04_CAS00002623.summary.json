@@ -1,107 +1,87 @@
 {
  "video_id": "CAS00002623",
  "provider": "gemini",
- "generated_at": "2026-12-05T13:05:46Z",
- "model": "gemini-3.6-flash",
+ "generated_at": "2026-12-05T14:08:21Z",
+ "model": "gemini-3-flash-preview",
  "model_requested": "gemini",
- "transcript_sha": "77b339d0f6db7968",
- "subject": "",
- "overview": "The Medford Zoning Board of Appeals met to review multiple variance, special permit, and site plan modification requests. The board approved applications for projects on Main Street, Grant Avenue, Mystic Avenue, Ellis Avenue, and Boston Avenue, while denying a remanded plan modification for Canal Street.",
+ "transcript_sha": "e2edcf868ddaf68d",
+ "subject": "80 Canal Street Remand and Development Approvals",
+ "overview": "The Board denied architectural modifications for a court-remanded project at 80 Canal Street while approving several new developments, including a storage facility on Mystic Avenue and a 45-unit residential building on Boston Avenue. Most approvals were granted with conditions regarding parking permit ineligibility and site-specific design standards.",
  "items": [
   {
-   "title": "226 Main Street Variance Request",
+   "title": "226 Main Street",
    "t": 165,
-   "summary": "The board approved variances for lot area, lot width, usable open space, and frontage to construct a three-story, three-unit townhouse dwelling, conditioned on restoring front-elevation windows and storing trash inside garages.",
+   "summary": "Approved variances for lot area, width, open space, and frontage to construct a three-story, three-unit townhouse. The approval is conditioned on centering the front facade windows and requiring all trash storage to be maintained within garages.",
    "speakers": [
-    "Denis MacDougall",
-    "Andre Leroux",
     "Kathleen Desmond",
-    "Mary Lee",
-    "Yvette Velez",
+    "Mateo Mores",
+    "Fabio Gomes",
+    "Christopher Ciancini",
     "Danielle Evans",
     "Doug Carr"
    ]
   },
   {
-   "title": "80 Canal Street Remand Review",
+   "title": "80 Canal Street Remand",
    "t": 2787,
-   "summary": "The board voted to deny proposed architectural modifications to convert third-floor space into covered roof decks on a fire-damaged four-unit building, remanding the decision back to Land Court.",
+   "summary": "Denied proposed architectural modifications for the reconstruction of fire-damaged units at 80 Canal Street following a Land Court remand. The Board cited the lack of stamped plans and found that the proposed roof decks appeared to be enclosed living space that failed to qualify as a legal half-story.",
    "speakers": [
-    "Denis MacDougall",
-    "Andre Leroux",
     "Robin Stein",
     "Jeff Eugenio",
-    "Mary Lee",
     "Neil Glick",
-    "Danielle Evans",
-    "Alexander Watkins",
+    "Sasha Watkins",
     "Rochelle McGill",
-    "Doug Carr",
-    "Yvette Velez"
+    "Doug Carr"
    ]
   },
   {
-   "title": "141 Grant Avenue Conversion",
+   "title": "141 Grant Avenue",
    "t": 8309,
-   "summary": "The board approved a special permit to extend a non-conforming side yard setback and a variance for off-street parking to convert a two-family dwelling into a four-family structure, conditioning the parking variance on making residents ineligible for municipal street parking permits.",
+   "summary": "Approved a parking variance and special permit to convert a two-family home into a four-family dwelling with a rear addition. Residents of the new units will be ineligible for city on-street residential parking permits.",
    "speakers": [
-    "Denis MacDougall",
-    "Andre Leroux",
     "Marina McIntosh",
     "Danielle Evans",
-    "Doug Carr",
-    "Mary Lee",
-    "Yvette Velez"
+    "Doug Carr"
    ]
   },
   {
-   "title": "67–81 Mystic Avenue Storage Facility",
+   "title": "67-81 Mystic Avenue",
    "t": 9342,
-   "summary": "The board approved a special permit to change non-conforming uses to a five-story self-storage warehouse and granted a variance from rear step-down requirements, conditioned on reserving 80 percent of the ground-floor frontage for conforming commercial uses.",
+   "summary": "Approved a special permit to swap non-conforming uses and a height variance for a five-story climate-controlled storage warehouse with ground-floor commercial space. The Board conditioned approval on reserving 80 percent of the street frontage for conforming commercial uses rather than storage.",
    "speakers": [
-    "Denis MacDougall",
-    "Andre Leroux",
     "Bill Troy",
     "Griffin Abel",
-    "Mary Lee",
-    "Danielle Evans",
-    "Matthew Bombaci",
     "Andres Friedman",
-    "Yvette Velez"
+    "Chris Tremonti",
+    "Matthew Bombaci",
+    "Danielle Evans"
    ]
   },
   {
-   "title": "6 Ellis Avenue Screened Porch",
+   "title": "6 Ellis Avenue",
    "t": 12411,
-   "summary": "The board approved variances and a special permit to convert an existing open deck into a screened porch within the side and rear yard setbacks.",
+   "summary": "Approved variances and a special permit to convert an existing open deck into a screened porch within the side and rear yard setbacks.",
    "speakers": [
-    "Denis MacDougall",
-    "Andre Leroux",
-    "Crisula Varadakis",
-    "Mary Lee",
-    "Yvette Velez"
+    "Crisula Varadakis"
    ]
   },
   {
-   "title": "590 Boston Avenue Site Plan Modification",
+   "title": "590 Boston Avenue",
    "t": 12907,
-   "summary": "The board approved modifications to a previously granted decision for a 45-unit residential project, permitting a reduced right side yard setback, 46 percent lot coverage, and an amended site plan with four planning conditions.",
+   "summary": "Approved site plan modifications for a previously authorized 45-unit residential building to shift its footprint away from overhead National Grid utility lines. Conditions for approval include native plantings, public art, and resident ineligibility for on-street parking permits.",
    "speakers": [
-    "Denis MacDougall",
-    "Andre Leroux",
     "Adam Barnosky",
     "Sarah Dunbar",
+    "Joe Analetto",
     "Doug Carr",
-    "Danielle Evans",
-    "Mary Lee",
-    "Yvette Velez"
+    "Danielle Evans"
    ]
   }
  ],
  "dropped": 0,
  "usage": {
-  "input_tokens": 82097,
-  "output_tokens": 928,
-  "model_version": "gemini-3.6-flash"
+  "input_tokens": 82098,
+  "output_tokens": 820,
+  "model_version": "gemini-3-flash-preview"
  }
 }
