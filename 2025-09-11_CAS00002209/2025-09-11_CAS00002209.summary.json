@@ -1,0 +1,99 @@
+{
+ "video_id": "CAS00002209",
+ "provider": "gemini",
+ "generated_at": "2026-12-06T06:05:49Z",
+ "model": "gemini-3-flash-preview",
+ "model_requested": "gemini",
+ "transcript_sha": "b3286a95a08305fa",
+ "subject": "",
+ "overview": "The Traffic Commission approved residential parking variances and safety improvements while denying a complex variance request for Winthrop Street. The meeting concluded with a public discussion regarding a proposal to install electric vehicle (EV) charging stations at five city parks.",
+ "items": [
+  {
+   "title": "Approval of Minutes",
+   "t": 112,
+   "summary": "Approved the minutes from the July meeting.",
+   "speakers": [
+    "Bob Dickinson",
+    "Lieutenant Canava"
+   ]
+  },
+  {
+   "title": "71 Central Avenue Handicap Placard",
+   "t": 168,
+   "summary": "Tabled the request for a handicap placard as the applicant was not present to represent the item.",
+   "speakers": [
+    "Lieutenant Canava",
+    "Alva Erickson",
+    "Alicia Hunt"
+   ]
+  },
+  {
+   "title": "143 Winthrop Street Parking Variances",
+   "t": 355,
+   "summary": "Denied permit parking variances for 143 Winthrop Street due to safety concerns regarding pedestrians crossing Winthrop Street to access Martin Street. The commission instead approved recommendations to improve the Winthrop Place private way, relocate a nearby handicap spot to George Street, and study the feasibility of a new crosswalk.",
+   "speakers": [
+    "Lieutenant Canava",
+    "Joseph Morose",
+    "Natalina",
+    "Alicia Hunt",
+    "Todd Blake",
+    "Jim Silva",
+    "Sarah McDermod",
+    "Tim McGivern",
+    "Bob Dickinson"
+   ]
+  },
+  {
+   "title": "612 Main Street Parking Variance",
+   "t": 3603,
+   "summary": "Approved a permit parking variance for one vehicle on Henry Street to alleviate parking shortages caused by vehicle spillover from Somerville.",
+   "speakers": [
+    "Daniel",
+    "Alicia Hunt",
+    "Todd Blake",
+    "Jim Silva",
+    "Sarah McDermod",
+    "Tim McGivern"
+   ]
+  },
+  {
+   "title": "12 Porter Road Permit Parking Issues",
+   "t": 4299,
+   "summary": "Tabled the item because the petitioner was not present.",
+   "speakers": [
+    "Lieutenant Canava",
+    "Alva Erickson"
+   ]
+  },
+  {
+   "title": "Playstead Road at Irving Street Daylighting",
+   "t": 4492,
+   "summary": "Approved a 30-foot parking buffer in front of the crosswalk to improve visibility for pedestrians exiting the commuter rail station.",
+   "speakers": [
+    "Bob Dickinson",
+    "Todd Blake",
+    "Lieutenant Canava"
+   ]
+  },
+  {
+   "title": "On-Street EV Charging Stations at Parks",
+   "t": 4704,
+   "summary": "Discussed a state-funded grant to install Level 2 charging stations at Capen, Cummings, Berry, Magoon, and Morrison Parks. Residents expressed opposition due to concerns over traffic safety on dead-end streets and the loss of resident parking in congested neighborhoods.",
+   "speakers": [
+    "Brenda Pike",
+    "Bob Dickinson",
+    "Alicia Hunt",
+    "Tim McGivern",
+    "Todd Blake",
+    "Christine",
+    "Angela Murphy"
+   ]
+  }
+ ],
+ "dropped": 0,
+ "usage": {
+  "input_tokens": 37649,
+  "output_tokens": 801,
+  "model_version": "gemini-3-flash-preview"
+ }
+}
