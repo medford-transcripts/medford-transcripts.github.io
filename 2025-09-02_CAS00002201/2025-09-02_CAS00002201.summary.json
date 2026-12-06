@@ -5,7 +5,7 @@
  "model": "gemini-3.8-flash",
  "model_requested": "gemini",
  "transcript_sha": "0495d55454812ee0",
- "subject": "",
+ "subject": "City Council Candidates Forum",
  "overview": "The Medford Democratic City Committee hosted a candidates forum where sixteen City Council candidates or their surrogates delivered three-minute introductory campaign speeches ahead of the municipal election.",
  "items": [
   {
@@ -151,5 +151,6 @@
   "input_tokens": 19061,
   "output_tokens": 1255,
   "model_version": "gemini-3.8-flash"
- }
+ },
+ "subject_source": "summary"
 }
