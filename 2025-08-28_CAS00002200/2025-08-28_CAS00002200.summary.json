@@ -5,7 +5,7 @@
  "model": "gemini-3.6-flash",
  "model_requested": "gemini",
  "transcript_sha": "16f7cc13270c98af",
- "subject": "",
+ "subject": "Interview with City Council Candidate Nate Merritt",
  "overview": "Host John Petrella interviewed Medford City Council candidate Nate Merritt on Medford Happenings. Merritt discussed his professional background, platform priorities, proposals for City Council meeting procedures, zoning, municipal finances, and commercial growth.",
  "items": [
   {
@@ -86,5 +86,6 @@
   "input_tokens": 13450,
   "output_tokens": 583,
   "model_version": "gemini-3.6-flash"
- }
+ },
+ "subject_source": "summary"
 }
