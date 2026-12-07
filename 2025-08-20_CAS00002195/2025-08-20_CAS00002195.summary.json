@@ -1,70 +1,53 @@
 {
  "video_id": "CAS00002195",
  "provider": "gemini",
- "generated_at": "2026-12-06T23:09:16Z",
+ "generated_at": "2026-12-07T00:08:05Z",
  "model": "gemini-3.8-flash",
  "model_requested": "gemini",
- "transcript_sha": "1a9f7728edf0c036",
+ "transcript_sha": "26dad0510469f0a7",
  "subject": "What Works in Community News",
- "overview": "Host Laura Duggan interviewed Northeastern University journalism professor Dan Kennedy about his book, *What Works in Community News*, co-authored with Ellen Clegg. They discussed the national crisis in local journalism, startup models across the country, and the history and current landscape of local news reporting in Medford.",
+ "overview": "Host Laura Duggan interviewed Northeastern University journalism professor Dan Kennedy about his book co-authored with Ellen Clegg, What Works in Community News. They discussed the crisis in local journalism, alternative business models for community news, and the local media landscape in Medford.",
  "items": [
   {
-   "title": "Introduction of Dan Kennedy and Book Overview",
+   "title": "What Works in Community News Overview",
    "t": 24,
-   "summary": "Host Laura Duggan introduced Northeastern University journalism professor Dan Kennedy to discuss his book, *What Works in Community News*, exploring solutions to news deserts and the decline of local media.",
-   "speakers": [
-    "Laura Duggan"
-   ]
-  },
-  {
-   "title": "Motivation and Selection of Case Studies",
-   "t": 114,
-   "summary": "Kennedy explained that he and co-author Ellen Clegg selected nine diverse independent news startups across the country to examine varied approaches to sustaining community news.",
+   "summary": "Dan Kennedy explained why he and Ellen Clegg wrote the book to highlight independent community news startups across the country that are countering the spread of news deserts.",
    "speakers": [
     "Laura Duggan",
     "Dan Kennedy"
    ]
   },
   {
-   "title": "Post-War Shifts and the Impact of COVID-19",
-   "t": 341,
-   "summary": "Kennedy reviewed historical postwar suburbanization trends affecting print distribution and described how the COVID-19 pandemic stimulated subscriber growth for several local outlets despite disrupting in-person reporting.",
+   "title": "Economic Shifts and the Rise of News Deserts",
+   "t": 332,
+   "summary": "Kennedy outlined how post-war suburbanization, the loss of classified and commercial advertising to tech platforms, and hedge fund ownership weakened traditional local newspapers.",
    "speakers": [
     "Laura Duggan",
     "Dan Kennedy"
    ]
   },
   {
-   "title": "Advertising Loss, Corporate Consolidation, and News Deserts",
-   "t": 661,
-   "summary": "The discussion examined how the migration of advertising to digital platforms and buyouts by national corporate chains weakened local papers, creating widespread news deserts.",
+   "title": "Impact of COVID-19 on Local Outlets",
+   "t": 484,
+   "summary": "Kennedy shared reporting experiences during the pandemic, noting that while live event revenues suffered, critical health coverage drove surges in paid subscriptions for several community outlets.",
    "speakers": [
     "Laura Duggan",
     "Dan Kennedy"
    ]
   },
   {
-   "title": "Operational Models and Nonprofit Support",
+   "title": "Models for Sustainable Community Journalism",
    "t": 1085,
-   "summary": "Kennedy evaluated various models ranging from billionaire-backed daily papers to volunteer nonprofit digital startups like the Bedford Citizen, noting the role of local philanthropy and organizations like the Tiny News Collective.",
+   "summary": "Kennedy reviewed diverse models profiled in the book, ranging from civic-minded billionaire ownership at the Minnesota Star Tribune to volunteer-driven non-profit digital operations like the Bedford Citizen.",
    "speakers": [
     "Laura Duggan",
     "Dan Kennedy"
    ]
   },
   {
-   "title": "Medford News Landscape and Gotta Know Medford",
+   "title": "Medford Press History and Gotta Know Medford",
    "t": 1734,
-   "summary": "Kennedy and Duggan traced the disappearance of the Medford Daily Mercury and the Medford Transcript under corporate consolidation, and Kennedy highlighted the recent launch of the local digital outlet Gotta Know Medford.",
-   "speakers": [
-    "Laura Duggan",
-    "Dan Kennedy"
-   ]
-  },
-  {
-   "title": "What Works Project and Closing",
-   "t": 2283,
-   "summary": "Kennedy shared details about the ongoing What Works multimedia project and podcast at Northeastern University before Duggan presented him with a program mug to close the broadcast.",
+   "summary": "The discussion traced the decline of the Medford Daily Mercury and Medford Transcript under corporate consolidation, followed by the emergence of the digital startup Gotta Know Medford and the vital role of local public media.",
    "speakers": [
     "Laura Duggan",
     "Dan Kennedy"
@@ -73,8 +56,8 @@
  ],
  "dropped": 0,
  "usage": {
-  "input_tokens": 20876,
-  "output_tokens": 608,
+  "input_tokens": 20875,
+  "output_tokens": 450,
   "model_version": "gemini-3.8-flash"
  }
 }
