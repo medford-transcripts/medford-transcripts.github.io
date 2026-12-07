@@ -1,0 +1,26 @@
+{
+    "SPEAKER_00": {
+        "value": "John Petrella",
+        "source": "embedding_match",
+        "score": 0.9996280074163257,
+        "from": "Z6zl2TiJ9bc_SPEAKER_01",
+        "at": "2026-12-07T03:50:23Z",
+        "previous": "SPEAKER_00"
+    },
+    "SPEAKER_01": {
+        "value": "Unidentified",
+        "source": "embedding_match",
+        "score": 0.944730637538998,
+        "from": "Z6zl2TiJ9bc_SPEAKER_02",
+        "at": "2026-12-07T03:50:23Z",
+        "previous": "SPEAKER_01"
+    },
+    "SPEAKER_02": {
+        "value": "Nicole Branley",
+        "source": "embedding_match",
+        "score": 0.9996922358864856,
+        "from": "Z6zl2TiJ9bc_SPEAKER_00",
+        "at": "2026-12-07T03:50:23Z",
+        "previous": "SPEAKER_02"
+    }
+}
