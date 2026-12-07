@@ -5,7 +5,7 @@
  "model": "gemini-3.6-flash",
  "model_requested": "gemini",
  "transcript_sha": "b9aeb010c8117f33",
- "subject": "",
+ "subject": "Interview with City Council Candidate Melanie Tringali",
  "overview": "Host John Petrella interviewed Medford City Council candidate Melanie Tringali on Medford Happenings regarding her background, municipal priorities, and election oversight concerns.",
  "items": [
   {
@@ -95,5 +95,6 @@
   "input_tokens": 13917,
   "output_tokens": 822,
   "model_version": "gemini-3.6-flash"
- }
+ },
+ "subject_source": "summary"
 }

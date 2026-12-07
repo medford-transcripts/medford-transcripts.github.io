@@ -1,17 +1,17 @@
 {
  "video_id": "CAS00002167",
  "provider": "gemini",
- "generated_at": "2026-12-07T17:07:27Z",
+ "generated_at": "2026-12-07T18:22:11Z",
  "model": "gemini-3.6-flash",
  "model_requested": "gemini",
- "transcript_sha": "d24e7166369b0ad4",
- "subject": "",
- "overview": "The Medford Community Development Board met to consider an Open Meeting Law complaint filed by Alfred P. Pompeo Jr. The board voted to enter executive session to discuss the complaint and did not reconvene in open session.",
+ "transcript_sha": "5927a4f14dea7f4b",
+ "subject": "Open Meeting Law Complaint",
+ "overview": "The Medford Community Development Board convened in open session and voted to enter executive session to review an Open Meeting Law complaint. The board did not reconvene in open session.",
  "items": [
   {
    "title": "Open Meeting Law Complaint",
    "t": 189,
-   "summary": "The board voted to enter executive session pursuant to state law to review an Open Meeting Law complaint dated June 17, 2025, from Alfred P. Pompeo Jr., without reconvening in open session.",
+   "summary": "The board voted to enter executive session to discuss an Open Meeting Law complaint dated June 17, 2025, from Alfred P. Pompeo Jr., with no plans to reconvene in open session.",
    "speakers": [
     "Emily Hedeman",
     "Danielle Evans",
@@ -21,8 +21,8 @@
  ],
  "dropped": 0,
  "usage": {
-  "input_tokens": 2681,
-  "output_tokens": 136,
+  "input_tokens": 2679,
+  "output_tokens": 140,
   "model_version": "gemini-3.6-flash"
  }
 }
