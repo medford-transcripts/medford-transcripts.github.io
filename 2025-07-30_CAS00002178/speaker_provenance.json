@@ -1,0 +1,42 @@
+{
+    "SPEAKER_00": {
+        "value": "Rocha",
+        "source": "embedding_match",
+        "score": 0.987477703907931,
+        "from": "MCM00001789_SPEAKER_01",
+        "at": "2026-12-07T06:05:36Z",
+        "previous": "SPEAKER_00"
+    },
+    "SPEAKER_01": {
+        "value": "Heinegg",
+        "source": "embedding_match",
+        "score": 0.9953482516673816,
+        "from": "MCM00001789_SPEAKER_00",
+        "at": "2026-12-07T06:05:36Z",
+        "previous": "SPEAKER_01"
+    },
+    "SPEAKER_02": {
+        "value": "Breanna Lungo-Koehn",
+        "source": "embedding_match",
+        "score": 0.9898432821279497,
+        "from": "MCM00001789_SPEAKER_02",
+        "at": "2026-12-07T06:05:36Z",
+        "previous": "SPEAKER_02"
+    },
+    "SPEAKER_03": {
+        "value": "Sundaram",
+        "source": "embedding_match",
+        "score": 0.9894051254296359,
+        "from": "MCM00001789_SPEAKER_04",
+        "at": "2026-12-07T06:05:36Z",
+        "previous": "SPEAKER_03"
+    },
+    "SPEAKER_04": {
+        "value": "Terry Carter",
+        "source": "embedding_match",
+        "score": 0.9959911985422497,
+        "from": "MCM00001789_SPEAKER_03",
+        "at": "2026-12-07T06:05:36Z",
+        "previous": "SPEAKER_04"
+    }
+}
