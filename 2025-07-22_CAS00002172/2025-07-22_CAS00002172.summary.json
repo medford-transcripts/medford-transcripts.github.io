@@ -5,7 +5,7 @@
  "model": "gemini-3.6-flash",
  "model_requested": "gemini",
  "transcript_sha": "b63a22a280a1186d",
- "subject": "",
+ "subject": "High School Commencement Ceremony",
  "overview": "Medford High School and Medford Vocational Technical High School held their 2025 Commencement Ceremony. School administrators, municipal leaders, and student speakers addressed the graduating class prior to the awarding of diplomas.",
  "items": [
   {
@@ -92,5 +92,6 @@
   "input_tokens": 15988,
   "output_tokens": 637,
   "model_version": "gemini-3.6-flash"
- }
+ },
+ "subject_source": "summary"
 }
