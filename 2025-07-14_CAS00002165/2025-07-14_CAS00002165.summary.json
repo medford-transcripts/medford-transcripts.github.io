@@ -5,7 +5,7 @@
  "model": "gemini-3.6-flash",
  "model_requested": "gemini",
  "transcript_sha": "7e64cfbd993269e5",
- "subject": "",
+ "subject": "City Council Candidate Paul Donato Jr",
  "overview": "Host John Petrella interviewed Medford City Council candidate Paul Donato Jr. about his campaign platform and vision for the city. Donato discussed his priorities regarding Mystic Avenue commercial development, infrastructure replacement, zoning, and local business growth.",
  "items": [
   {
@@ -86,5 +86,6 @@
   "input_tokens": 10626,
   "output_tokens": 755,
   "model_version": "gemini-3.6-flash"
- }
+ },
+ "subject_source": "summary"
 }
