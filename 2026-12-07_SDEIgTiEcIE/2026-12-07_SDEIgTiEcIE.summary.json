@@ -1,29 +1,31 @@
 {
  "video_id": "SDEIgTiEcIE",
  "provider": "gemini",
- "generated_at": "2026-12-08T00:06:00Z",
- "model": "gemini-4-hydrogen",
+ "generated_at": "2026-12-08T01:05:55Z",
+ "model": "gemini-3.6-flash",
  "model_requested": "gemini",
- "transcript_sha": "1b4ef97dad9c18de",
- "subject": "SMMA Contract Amendment for Gymnasium Test Pits",
- "overview": "The committee met to consider funding subsurface investigations beneath the existing gymnasium ahead of schematic design cost estimating. It approved SMMA contract amendment number four for up to $30,000, offset by $20,350 in geothermal savings for a net contract increase of $9,650.",
+ "transcript_sha": "394ea672312723db",
+ "subject": "SMMA Contract Amendment No. 4",
+ "overview": "The MPS High School Building Committee convened to review foundation investigation requirements ahead of project cost estimating. The committee approved a contract amendment authorizing interior test pits beneath the gymnasium.",
  "items": [
   {
-   "title": "SMMA Contract Amendment No. 4 for Gymnasium Test Pits",
+   "title": "SMMA Contract Amendment No. 4",
    "t": 157,
-   "summary": "Approved SMMA contract amendment number four for a not-to-exceed amount of $30,000, reflecting a net increase of $9,650 after $20,350 in realized geothermal savings, to dig two test pits in storage rooms below the gymnasium. The project team stated the work is needed before next week's estimating package to verify missing foundation information and bedrock depth in the renovation area.",
+   "summary": "Approved contract amendment number four with SMMA for a not-to-exceed cost of $30,000—resulting in a net contract increase of $9,650 after applying $20,350 in geothermal scope savings—to excavate two interior test pits beneath the gymnasium.",
    "speakers": [
     "Jenny Graham",
+    "Adele Sands",
     "Matt Rice",
     "Luke Preisner",
-    "Brian Hilliard"
+    "Brian Hilliard",
+    "Ken Lord"
    ]
   }
  ],
  "dropped": 0,
  "usage": {
-  "input_tokens": 5838,
-  "output_tokens": 225,
-  "model_version": "gemini-4-hydrogen"
+  "input_tokens": 5754,
+  "output_tokens": 180,
+  "model_version": "gemini-3.6-flash"
  }
 }
