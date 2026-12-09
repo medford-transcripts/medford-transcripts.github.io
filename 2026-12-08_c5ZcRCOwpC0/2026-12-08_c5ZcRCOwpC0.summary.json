@@ -1,88 +1,108 @@
 {
  "video_id": "c5ZcRCOwpC0",
  "provider": "gemini",
- "generated_at": "2026-12-09T18:06:00Z",
- "model": "gemini-4-hydrogen",
+ "generated_at": "2026-12-09T19:06:55Z",
+ "model": "gemini-3.8-flash",
  "model_requested": "gemini",
- "transcript_sha": "5a4f6737b13e4713",
+ "transcript_sha": "7830234a04f7609c",
  "subject": "Mystic Valley Aging Services",
- "overview": "Host John Petrella interviewed Mystic Valley Aging Services CEO Lisa Grigoni and Director of Clinical Services Lisa Jimenez about the nonprofit's programs for older adults, adults with disabilities, and caregivers. As an informational broadcast, no formal actions or votes took place.",
+ "overview": "Host John Petrella interviewed Mystic Valley Aging Services CEO Lisa Gurgone and Director of Clinical Services Lisa Jimenez about the agency's mission, home care and caregiver support programs, and assistance navigating aging services across 11 communities.",
  "items": [
   {
-   "title": "Welcome and Guest Introductions",
+   "title": "Introduction and Staff Backgrounds",
    "t": 13,
-   "summary": "John Petrella welcomed Mystic Valley Aging Services CEO Lisa Grigoni and Director of Clinical Services Lisa Jimenez, who introduced their backgrounds in aging services, social work, and nursing.",
+   "summary": "Host John Petrella introduced Mystic Valley Aging Services CEO Lisa Gurgone and Director of Clinical Services Lisa Jimenez to discuss their professional backgrounds in elder and disability care.",
    "speakers": [
     "John Petrella",
-    "Lisa Grigoni",
+    "Lisa Gurgone",
     "Lisa Jimenez"
    ]
   },
   {
-   "title": "Agency Mission, Rebranding, and Core Services",
+   "title": "Mission and Core Services",
    "t": 175,
-   "summary": "Grigoni and Jimenez explained the organization's 50th-anniversary rebranding to include adults under 60 with disabilities, its no-wrong-door referral model, and core programs such as Meals on Wheels, home care, and free SHINE Medicare counseling.",
+   "summary": "Gurgone and Jimenez discussed the agency's 50th anniversary, its name change to reflect serving younger adults with disabilities, and core services including Meals on Wheels, home care, case management, and SHINE Medicare counseling.",
    "speakers": [
     "John Petrella",
-    "Lisa Grigoni",
+    "Lisa Gurgone",
     "Lisa Jimenez"
    ]
   },
   {
-   "title": "Staffing, Service Area, and Caregiver Support",
+   "title": "Staffing and Service Area",
    "t": 406,
-   "summary": "The guests outlined their licensed nursing, social work, mental health, and dietitian staff serving 11 cities and towns from Malden, as well as behavioral health office hours at Councils on Aging and caregiver programs including animal therapy.",
+   "summary": "Jimenez and Gurgone reviewed the agency's multidisciplinary clinical staff and its service across 11 municipalities, including Medford.",
    "speakers": [
     "John Petrella",
-    "Lisa Grigoni",
+    "Lisa Gurgone",
     "Lisa Jimenez"
    ]
   },
   {
-   "title": "Eligibility and Coverage Requirements",
-   "t": 785,
-   "summary": "Jimenez and Grigoni detailed age, clinical need, and MassHealth criteria for home care services, noting that Medicare does not cover long-term in-home care and describing options counseling and the Frail Elder Waiver.",
+   "title": "Caregiver Support and Community Programming",
+   "t": 634,
+   "summary": "Jimenez detailed support offerings for caregivers, including behavioral health caseworkers placed at Councils on Aging, dementia activities, and animal therapy partnerships.",
    "speakers": [
     "John Petrella",
-    "Lisa Grigoni",
-    "Lisa Jimenez"
+    "Lisa Jimenez",
+    "Lisa Gurgone"
    ]
   },
   {
-   "title": "Provider Oversight and Care Transitions",
+   "title": "Eligibility and Program Financing",
+   "t": 788,
+   "summary": "Jimenez explained that adults over 60 do not need specific medical coverage to access home care services, outlining income-tiered copayments, Frail Elder Waivers, and options counseling.",
+   "speakers": [
+    "John Petrella",
+    "Lisa Jimenez",
+    "Lisa Gurgone"
+   ]
+  },
+  {
+   "title": "Provider Oversight and State Licensing",
    "t": 1146,
-   "summary": "Grigoni and Jimenez discussed state licensing safeguards and background checks for contracted home care agencies alongside wellness education, the File of Life tool, and hospital and nursing facility transition programs.",
+   "summary": "Gurgone and Jimenez described quality checks and background screening for contracted home care aides, noting recent state legislation establishing licensing for private home care agencies.",
    "speakers": [
     "John Petrella",
-    "Lisa Grigoni",
+    "Lisa Gurgone",
     "Lisa Jimenez"
    ]
   },
   {
-   "title": "Community Challenges, Assistance Funds, and Volunteers",
-   "t": 1724,
-   "summary": "The guests identified scarce affordable housing and rising living costs as major obstacles, described how their Independence Fund and case managers assist with basic needs, and appealed for community volunteers.",
+   "title": "Healthcare Navigation and Hospital Partnerships",
+   "t": 1415,
+   "summary": "Jimenez highlighted tools such as the File of Life, wellness classes, and grant-funded hospital transition partnerships with MelroseWakefield Hospital to assist patients returning home.",
    "speakers": [
-    "John Petrella",
-    "Lisa Grigoni",
-    "Lisa Jimenez"
+    "Lisa Jimenez",
+    "Lisa Gurgone",
+    "John Petrella"
+   ]
+  },
+  {
+   "title": "Living Challenges, Independence Fund, and Volunteering",
+   "t": 1724,
+   "summary": "Jimenez and Gurgone discussed high housing and utility costs impacting older adults, the agency's charitable Independence Fund for uncovered expenses, and opportunities for community volunteers.",
+   "speakers": [
+    "Lisa Gurgone",
+    "Lisa Jimenez",
+    "John Petrella"
    ]
   },
   {
    "title": "Contact Information and Closing",
-   "t": 2010,
-   "summary": "Grigoni and Jimenez shared the agency's phone number, website, email address, and Malden office hours before Petrella closed the program.",
+   "t": 2038,
+   "summary": "Gurgone and Jimenez shared the agency's phone number, office location in Malden, and website referral details before Petrella concluded the episode.",
    "speakers": [
-    "John Petrella",
-    "Lisa Grigoni",
-    "Lisa Jimenez"
+    "Lisa Gurgone",
+    "Lisa Jimenez",
+    "John Petrella"
    ]
   }
  ],
  "dropped": 0,
  "usage": {
-  "input_tokens": 18651,
-  "output_tokens": 812,
-  "model_version": "gemini-4-hydrogen"
+  "input_tokens": 18553,
+  "output_tokens": 797,
+  "model_version": "gemini-3.8-flash"
  }
 }
