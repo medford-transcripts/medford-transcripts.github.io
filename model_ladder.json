@@ -1,0 +1,66 @@
+{
+ "gemini": {
+  "bakeoff": {
+   "gemini-3.8-flash": {
+    "date": "2026-12-07",
+    "hits": [
+     "Fallon (CTE pilot)",
+     "student name"
+    ],
+    "score": 2
+   },
+   "gemini-4-hydrogen": {
+    "date": "2026-12-07",
+    "hits": [
+     "waitlist 212->68",
+     "Fallon (CTE pilot)"
+    ],
+    "score": 2
+   }
+  },
+  "last_maintenance": "2026-12-08T11:05:38",
+  "missing": {
+   "gemini-3-pro": [
+    "2026-12-07",
+    "2026-12-08"
+   ]
+  },
+  "models": {
+   "gemini-2.5-flash": {
+    "date": "2026-12-07",
+    "detail": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5",
+    "status": "retired"
+   },
+   "gemini-2.5-pro": {
+    "date": "2026-12-07",
+    "detail": "This model models/gemini-2.5-pro is no longer available to new users. Please update your code to use models/gemini-3.8-f",
+    "status": "retired"
+   },
+   "gemini-3.5-flash": {
+    "date": "2026-12-07",
+    "served_by": "gemini-3.6-flash",
+    "status": "alias"
+   },
+   "gemini-3.7-flash": {
+    "date": "2026-12-07",
+    "status": "appended"
+   },
+   "gemini-4-argon": {
+    "date": "2026-12-07",
+    "detail": "This model models/gemini-4-argon is no longer available to new users. Please update your code to use models/gemini-4-car",
+    "status": "retired"
+   },
+   "gemini-4-carbon": {
+    "date": "2026-12-07",
+    "detail": "You exceeded your current quota, please check your plan and billing details. For",
+    "status": "paid"
+   },
+   "gemini-4-neon": {
+    "date": "2026-12-07",
+    "detail": "You exceeded your current quota, please check your plan and billing details. For",
+    "status": "paid"
+   }
+  },
+  "unfinished": false
+ }
+}

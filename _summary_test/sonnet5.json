@@ -1,0 +1,98 @@
+{
+ "video_id": "1wG48dRbAM0",
+ "generated_at": "2026-09-24T17:25:43Z",
+ "model": "claude-sonnet-5",
+ "transcript_sha": "8e34d72e786afbf0",
+ "overview": "The Medford School Committee held a regular meeting after executive session, receiving updates on the CTE Honors Pilot, the opening of the 2026-27 school year, and the Superintendent's annual goals, plus routine consent items and condolences.",
+ "items": [
+  {
+   "title": "Executive Session (Bargaining Grievance, Litigation Strategy)",
+   "t": 85,
+   "summary": "The committee voted to enter executive session to discuss an MTA grievance and litigation strategy in Sheik/PPA v. City of Medford; the motion passed.",
+   "speakers": [
+    "Breanna Lungo-Koehn",
+    "Paul Ruseau"
+   ]
+  },
+  {
+   "title": "Consent Agenda: Bills, Donation, Minutes",
+   "t": 4567,
+   "summary": "The committee approved bills/payrolls, a $10,000 Watts Water Technologies donation, and the August 24, 2026 minutes as amended to include the full text of Member Graham's resolution.",
+   "speakers": [
+    "Breanna Lungo-Koehn",
+    "Erika Reinfeld"
+   ]
+  },
+  {
+   "title": "Mustang Moment: Student Author Recognition",
+   "t": 4658,
+   "summary": "A fourth-grade McGlynn student, Andrea, presented her self-published book, and copies were purchased for placement in all school libraries.",
+   "speakers": [
+    "Suzanne Galusi",
+    "Breanna Lungo-Koehn"
+   ]
+  },
+  {
+   "title": "CTE Honors Pilot Presentation",
+   "t": 5041,
+   "summary": "Dr. Talbot and Mr. Fallon presented a new optional, performance-based Honors pilot for four CTE majors (engineering, health assisting, film/TV production, and programming/web development), earned via co-op or a capstone project starting in 11th and 12th grade; members raised questions on eligibility, tenth-grade expansion, teacher preparedness, and comparability to other districts.",
+   "speakers": [
+    "Chad Fallon",
+    "Aaron Olapade",
+    "Jenny Graham",
+    "Mike Mastrobuoni",
+    "Erika Reinfeld"
+   ]
+  },
+  {
+   "title": "Opening of Schools Update",
+   "t": 5921,
+   "summary": "Superintendent Galusi reported on new staffing, enrollment figures by school, a sharp reduction in after-school waitlists, the district's 'belonging through' collective charge, administrative retreat activities, and facilities/technology work including new network filtering that briefly blocked some YouTube content.",
+   "speakers": [
+    "Suzanne Galusi",
+    "Paul Ruseau",
+    "Erika Reinfeld",
+    "Jenny Graham",
+    "Jessica Parks",
+    "Aaron Olapade",
+    "Kenneth Lord"
+   ]
+  },
+  {
+   "title": "Superintendent's Goals for SY 2026-27",
+   "t": 8688,
+   "summary": "Galusi presented student-learning goals (K-1 literacy benchmarks, middle school high-quality instructional materials, and equitable advanced-coursework access) and professional-practice goals (strategic plan development, the belonging collective charge, communications coherence, and operations/facilities/technology); the committee approved the goals as presented.",
+   "speakers": [
+    "Suzanne Galusi",
+    "Erika Reinfeld",
+    "Jessica Parks",
+    "Breanna Lungo-Koehn"
+   ]
+  },
+  {
+   "title": "Condolences",
+   "t": 11501,
+   "summary": "The committee offered condolences to the families of Lorraine Miles, Gerald H. Wadness, and, added by Member Mastrobuoni, Derek McGuire.",
+   "speakers": [
+    "Breanna Lungo-Koehn",
+    "Mike Mastrobuoni"
+   ]
+  }
+ ],
+ "dropped": 0,
+ "usage": {
+  "input_tokens": 47747,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1940,
+  "output_tokens_details": {
+   "thinking_tokens": 731
+  },
+  "service_tier": "standard",
+  "inference_geo": "global"
+ }
+}

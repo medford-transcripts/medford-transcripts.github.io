@@ -62,6 +62,7 @@ from zoneinfo import ZoneInfo
 
 import requests
 
+import model_ladder
 import srt_lines
 import utils
 
@@ -208,8 +209,18 @@ MODEL_LADDER = {
     # Still worth remembering what the rubric showed: no Gemini flash model
     # has ever recovered the enrolment figures that Opus 5.5 gets. If those
     # numbers are the priority, the lever is the provider, not 3.6 vs 3.8.
-    "gemini": ["gemini-3.8-flash", "gemini-3.6-flash", "gemini-3-flash",
-               "gemini-3.1-pro", "gemini-3-pro"],
+    #
+    # gemini-4-hydrogen ADDED FIRST 2026-12-07, same prior as 3.8 over 3.6.
+    # Probed on this key: it answers as itself (modelVersion
+    # "gemini-4-hydrogen", so a separate engine and a separate quota bucket,
+    # not an alias), but returned 503 "high demand" four times before
+    # answering -- the 503 path moves on down the ladder, so heavy load costs
+    # retries, not summaries. The rest of the Gemini 4 family is NOT free
+    # here: neon and carbon answer 429 with no free-tier quota value, argon
+    # is already 404 "no longer available to new users". gemini-pro-latest
+    # bills against the gemini-3.1-pro bucket.
+    "gemini": ["gemini-4-hydrogen", "gemini-3.8-flash", "gemini-3.6-flash",
+               "gemini-3-flash", "gemini-3.1-pro", "gemini-3-pro"],
     "openai": ["gpt-5", "gpt-5-mini", "gpt-5-nano"],
     "anthropic": ["claude-opus-5-5", "claude-opus-5", "claude-sonnet-5",
                   "claude-haiku-4-5"],
@@ -289,7 +300,12 @@ def candidates(spec, key=None):
         out.append(_WINNER[provider])
     if spec not in MODEL_LADDER:
         out.append(spec)                       # an explicit request goes first
-    for pref in MODEL_LADDER.get(provider, []):
+    # THE EFFECTIVE LADDER, NOT THE LITERAL ONE: MODEL_LADDER above is the
+    # hand-written prior, and model_ladder.json holds what the pipeline has
+    # learned since -- new models added, retired ones dropped, vetoes applied.
+    # See model_ladder.py.
+    state = model_ladder.load()
+    for pref in model_ladder.effective(MODEL_LADDER.get(provider, []), state, provider):
         if live:
             # prefix match, so "gemini-3.1-pro" finds "...-preview". Shortest
             # match first: the plain id beats a -tts or -image variant.
@@ -301,9 +317,13 @@ def candidates(spec, key=None):
             out.append(pref)
     seen, ordered = set(), []
     for m in out:
-        if m not in seen:
-            seen.add(m)
-            ordered.append(m)
+        # a retired or aliased id stays out even when it is _WINNER or was
+        # resolved from a still-listed prefix -- but an explicit request is
+        # honoured, so a bakeoff can still name any model it likes
+        if m in seen or (m != spec and model_ladder.gone(state, provider, m)):
+            continue
+        seen.add(m)
+        ordered.append(m)
     return ordered
 
 
@@ -845,8 +865,12 @@ def ask_one(model, system, user, key, max_tokens=MAX_OUTPUT):
     return ask_anthropic(model, system, user, key, max_tokens)
 
 
-def ask(spec, system, user, key, max_tokens=MAX_OUTPUT):
+def ask(spec, system, user, key, max_tokens=MAX_OUTPUT, strict=False):
     """Ask the best model that will actually answer. Returns (text, usage, model).
+
+    strict=True with an exact model id asks THAT model only, and fails rather
+    than falling back. For bakeoffs: on 2026-12-07 a fallback filed a
+    gemini-3.6-flash summary under gemini-4-hydrogen's name.
 
     Walks the ladder from candidates(). A model that is retired, out of quota
     or persistently at capacity is skipped -- AUDIBLY, because dropping from a
@@ -857,7 +881,10 @@ def ask(spec, system, user, key, max_tokens=MAX_OUTPUT):
     "all models failed": the real 404 or 429 text is what tells you why.
     """
     tried, last, capped, transient = [], None, [], []
-    for model in candidates(spec, key):
+    ladder = candidates(spec, key)
+    if strict and spec not in MODEL_LADDER:
+        ladder = [spec]
+    for model in ladder:
         # A model that already failed terminally this run is not retried. On
         # --all over 2,232 meetings the first candidate can be one whose daily
         # quota is gone; without this, every meeting pays its full retry
@@ -882,6 +909,13 @@ def ask(spec, system, user, key, max_tokens=MAX_OUTPUT):
             served = usage.get("model_version") or model
             if served != model:
                 print("  NOTE: %s is served by %s" % (model, served))
+                # if the engine it redirected to is ALSO on the ladder, the
+                # two names share one quota bucket: drop the alias for good
+                try:
+                    model_ladder.record_alias(provider_for(model), model, served,
+                                              MODEL_LADDER.get(provider_for(model), []))
+                except Exception as e:
+                    print("  (could not record alias: %s)" % str(e)[:80])
             return text, usage, served
         except DailyQuotaExhausted as e:
             print("  %s: daily allowance gone; trying the next model" % model)
@@ -903,6 +937,14 @@ def ask(spec, system, user, key, max_tokens=MAX_OUTPUT):
             # (quota that outlived its own backoff) will not change today.
             if status in (404, 429):
                 _DEAD.add(model)
+            if status == 404 or (not status and "not_found" in msg.lower()):
+                # RETIRED IS PERMANENT, so remember it past this process. Before
+                # this, a retired model was skipped for one run and retried the
+                # next, forever, until someone edited the ladder by hand.
+                try:
+                    model_ladder.record_retired(provider_for(model), model, msg)
+                except Exception as e:
+                    print("  (could not record retirement: %s)" % str(e)[:80])
             if status == 503:
                 # capacity, not allowance: this model may well answer for
                 # the next meeting, so it must not end the run
@@ -1088,7 +1130,7 @@ def verify(summary, duration):
 
 
 def summarize(yt_id, model=DEFAULT_PROVIDER, dry_run=False, force=False,
-              video_data=None, out_path=None):
+              video_data=None, out_path=None, strict=False):
     video_data = video_data or utils.get_video_data()
     base, srt = transcript_dir(yt_id, video_data)
     if not srt:
@@ -1134,7 +1176,8 @@ def summarize(yt_id, model=DEFAULT_PROVIDER, dry_run=False, force=False,
         return None
 
     provider = model if model in MODEL_LADDER else provider_for(model)
-    reply, usage, used = ask(model, SYSTEM, header + text, api_key(provider))
+    reply, usage, used = ask(model, SYSTEM, header + text, api_key(provider),
+                             strict=strict)
     summary = parse_json(reply)
     kept, dropped = verify(summary, duration)
     for it, why in dropped:
@@ -1294,6 +1337,9 @@ def main():
                     help="seconds between calls in --all. Default paces the "
                          "Gemini FREE tier (5 RPM on 2.5 Pro, 10 on Flash); "
                          "0 for paid tiers.")
+    ap.add_argument("--strict", action="store_true",
+                    help="with an exact --model: ask only that model, never "
+                         "fall back (for bakeoffs)")
     ap.add_argument("--out", help="write here instead of <base>.summary.json "
                                   "(for comparing two models side by side)")
     ap.add_argument("--priority-file", default=PRIORITY_FILE,
@@ -1336,7 +1382,8 @@ def main():
             live = list_models(provider, key)
             chosen = candidates(provider, key)
             print("\n%s -- %d models served" % (provider.upper(), len(live)))
-            for pref in MODEL_LADDER[provider]:
+            for pref in model_ladder.effective(MODEL_LADDER[provider],
+                                               model_ladder.load(), provider):
                 hit = next((m for m in chosen if m.startswith(pref)), None)
                 print("   %-22s -> %s" % (pref, hit or "(not served)"))
             print("   would use: %s" % (chosen[0] if chosen else "NOTHING"))
@@ -1360,8 +1407,14 @@ def main():
     video_data = utils.get_video_data()
     if args.yt_id:
         summarize(args.yt_id, args.model, args.dry_run, args.force, video_data,
-                  args.out)
+                  args.out, strict=args.strict)
         return 0
+    # KEEP THE LADDER CURRENT before spending the allowance on it: about once
+    # a day, probe newly listed models, retire vanished ones, and bakeoff a new
+    # top model. Self-limiting and never fatal -- see model_ladder.maintain.
+    if args.all and not args.dry_run:
+        model_ladder.maintain(sys.modules[__name__], provider_of(args.model),
+                              video_data=video_data)
     if not (args.all or args.plan):
         ap.error("give -i <yt_id>, --all, or --plan N")
     todo = [k for k, v in video_data.items()

@@ -78,7 +78,17 @@ def main():
             d = json.load(io.open(p, encoding="utf-8"))
         except ValueError:
             continue
-        rows.append((os.path.basename(p)[:-5], d))
+        name = os.path.basename(p)[:-5]
+        # LABEL BY WHAT ANSWERED, NOT BY THE FILENAME. summarize_meeting
+        # falls back down the ladder when the requested model is busy, so a
+        # file named for one model can hold another's output: on 2026-12-07
+        # "gemini-4-hydrogen.json" held a gemini-3.6-flash summary and the
+        # table credited hydrogen with 3.6's scores.
+        served = d.get("model_version") or d.get("model")
+        if served and not name.startswith(served) and served.startswith(("gemini", "gpt", "claude")):
+            out("NOTE: %s.json was answered by %s -- labelled by that" % (name, served))
+            name = served + "*"
+        rows.append((name, d))
     if not rows:
         raise SystemExit("no summaries in %s" % args.dir)
 

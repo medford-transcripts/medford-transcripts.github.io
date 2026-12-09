@@ -538,3 +538,11 @@ meetings with `srt2html.py -i <id> -f` should rebuild them, but that path has
 been killed for memory twice on this machine while the transcription loop is
 running, so it wants a quiet window. List them with the backfill's own check:
 a page under `20*_*/` with no `rel="license"` is one of these 40.
+
+
+## Model ladder -- automatic changes (model_ladder.py)
+
+Each line is a change the summary pipeline made to its own model ladder. State: model_ladder.json; undo by editing that file.
+
+- 2026-12-07 gemini-4-hydrogen keeps the top: bakeoff score 2 vs gemini-3.8-flash's 2
+- 2026-12-07 gemini-3.7-flash added above the Pro entries (extra free quota)
