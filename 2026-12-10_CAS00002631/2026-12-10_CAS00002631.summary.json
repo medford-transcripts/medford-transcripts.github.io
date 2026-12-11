@@ -5,7 +5,7 @@
  "model": "gemini-3.6-flash",
  "model_requested": "gemini",
  "transcript_sha": "3dd87ab794d303ab",
- "subject": "",
+ "subject": "CPA Grant Applications",
  "overview": "The Community Preservation Committee met to hear a presentation on the Tufts Park flood mitigation project and to vote on Community Preservation Act grant applications. The committee approved funding for several housing, historic preservation, and open space projects while deferring applications for City Hall repairs and park tree plantings to January.",
  "items": [
   {
@@ -161,5 +161,6 @@
   "input_tokens": 32973,
   "output_tokens": 1371,
   "model_version": "gemini-3.6-flash"
- }
+ },
+ "subject_source": "summary"
 }
