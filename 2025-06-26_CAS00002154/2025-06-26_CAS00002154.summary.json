@@ -1,47 +1,43 @@
 {
  "video_id": "CAS00002154",
  "provider": "gemini",
- "generated_at": "2026-12-11T16:05:32Z",
- "model": "gemini-3.8-flash",
+ "generated_at": "2026-12-11T17:11:34Z",
+ "model": "gemini-4-hydrogen",
  "model_requested": "gemini",
- "transcript_sha": "b2c38857b8e7981f",
- "subject": "Parking Strategies and Transportation Demand Management",
- "overview": "City planning staff and zoning consultants hosted a public forum to introduce parking concepts, zoning tools, and transportation demand management strategies being considered for Medford's comprehensive zoning update. No formal proposals were made, and officials gathered public input on parking minimums, transit proximity reductions, and curb management.",
+ "transcript_sha": "68f616faae2c31ce",
+ "subject": "Parking and Transportation Demand Management Strategies",
+ "overview": "City officials and zoning consultants held an informational public forum to define parking and transportation demand management terms and gather community input ahead of drafting zoning proposals. No formal recommendations were presented or voted on, and feedback will be reported to the Planning and Permitting Committee on June 11.",
  "items": [
   {
-   "title": "Welcome and Purpose of Meeting",
+   "title": "Opening Remarks and Zoning Process Timeline",
    "t": 0,
-   "summary": "City Council Vice President Kit Collins and Director of Planning, Development, and Sustainability Alicia Hunt framed the forum as an initial listening and terminology-setting session on parking strategies prior to drafting zoning proposals.",
+   "summary": "Kit Collins, Alicia Hunt, and Emily Innes explained that the session was convened without a pre-set proposal to establish shared terminology and gather resident input before briefing the Planning and Permitting Committee on June 11 and holding upcoming Community Development Board hearings.",
    "speakers": [
     "Kit Collins",
     "Alicia Hunt",
-    "Adam Knight",
     "Emily Innes"
    ]
   },
   {
-   "title": "Presentation on Parking Concepts and Zoning Strategies",
-   "t": 588,
-   "summary": "Consultants Emily Innes and Paula Ramos Martinez outlined Medford's current off-street parking minimums, compared them to neighboring municipalities, and reviewed potential short-, medium-, and long-term tools including parking maximums, shared parking, transit reductions, and transportation demand management.",
+   "title": "Presentation on Off-Street Parking and TDM Strategies",
+   "t": 826,
+   "summary": "Paula Ramos Martinez reviewed Medford's current off-street parking minimums, compared them with neighboring municipalities, and outlined short-, mid-, and long-term zoning tools including updated minimums, maximum ratios, compact spaces, targeted reductions, shared or off-site parking, transportation demand management, and eliminating minimums.",
    "speakers": [
-    "Emily Innes",
     "Paula Ramos Martinez",
-    "Alicia Hunt",
-    "Kevin Harrington",
-    "Kit Collins"
+    "Emily Innes"
    ]
   },
   {
-   "title": "Public Discussion and Community Feedback",
+   "title": "Public Comment and Discussion on Parking Strategies",
    "t": 2546,
-   "summary": "Residents and business owners debated the merits of eliminating or reducing parking minimums versus maintaining off-street parking to protect existing neighborhoods, also raising concerns about transit equity, stormwater runoff, accessibility, and curb management.",
+   "summary": "Residents and business owners divided over reducing or eliminating parking minimums versus keeping or increasing them, raising housing density, stormwater runoff, climate goals, and induced demand alongside car-dependent commutes, senior and disability access, small business parking, and on-street spillover. Staff clarified that zoning rules apply only to new construction or major redevelopments and noted that comments will inform future Planning and Permitting Committee discussions.",
    "speakers": [
-    "Emily Innes",
     "Alicia Hunt",
+    "Emily Innes",
+    "Paula Ramos Martinez",
     "Kit Collins",
     "John Anderson",
     "Danielle Evans",
-    "Paula Ramos Martinez",
     "Cheryl Rodriguez",
     "Courtney Botelho",
     "Zachary Chertok",
@@ -49,13 +45,14 @@
     "Harrison Green",
     "Page Buldini",
     "Erika DeRoche",
-    "Miranda Briseno",
+    "Miranda Briseño",
     "Haggerty",
     "Steven Pompeo",
     "William Navarre",
     "Megan Marrs",
     "Sneha Khaund",
     "Ken Gareau",
+    "Bill Douglas",
     "Andrew MacRobert",
     "Donna Modica",
     "Kaitlin Robinson",
@@ -68,8 +65,8 @@
  ],
  "dropped": 0,
  "usage": {
-  "input_tokens": 38780,
-  "output_tokens": 490,
-  "model_version": "gemini-3.8-flash"
+  "input_tokens": 38922,
+  "output_tokens": 645,
+  "model_version": "gemini-4-hydrogen"
  }
 }
