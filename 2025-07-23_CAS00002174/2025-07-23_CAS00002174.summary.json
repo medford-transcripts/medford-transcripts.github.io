@@ -1,17 +1,17 @@
 {
  "video_id": "CAS00002174",
  "provider": "gemini",
- "generated_at": "2026-12-11T20:08:44Z",
+ "generated_at": "2026-12-11T21:06:14Z",
  "model": "gemini-4-hydrogen",
  "model_requested": "gemini",
- "transcript_sha": "040d89047495b523",
+ "transcript_sha": "bcc4590a598d8a00",
  "subject": "",
- "overview": "The Medford Historical Commission reviewed five demolition applications, declining to impose a delay on 35 Cotting Street while advancing 60 Manning Street to a public hearing. Commissioners also received updates on Cross Street Cemetery restoration, historic surveys, and the Brooks Estate.",
+ "overview": "The Medford Historical Commission reviewed several demolition applications and received updates on historic surveys and preservation projects. The Commission allowed 35 Cotting Street to proceed toward permitting, found 60 Manning Street significant, accepted 26 Alfred Street, rejected 16 Otis Street for lack of jurisdiction, and tabled 47 Holton Street.",
  "items": [
   {
    "title": "47 Holton Street Demolition Hearing",
    "t": 427,
-   "summary": "Tabled the demolition hearing until next month because the owners did not publish the commission's supplied legal language in their newspaper ad or post an accurate sign.",
+   "summary": "Tabled until next month because the owners failed to use the Commission's required legal language in their newspaper ad and posted sign.",
    "speakers": [
     "Ryan Hayward"
    ]
@@ -19,13 +19,14 @@
   {
    "title": "35 Cotting Street Public Hearing",
    "t": 476,
-   "summary": "Declined to find 35 Cotting Street preferably preserved, ending the commission's review and allowing permitting to proceed without a demolition delay. Neighbors questioned the conceptual addition plans and raised safety and noise concerns from the developer's prior work, which commissioners suggested forwarding to the building department.",
+   "summary": "A motion to find 35 Cotting Street preferably preserved failed on a tie, ending the Commission's review and allowing the partial demolition project to proceed. Neighbors voiced concerns about unclear conceptual plans and past construction disruptions on Winter Street by the same developer, which commissioners suggested forwarding to the building department.",
    "speakers": [
     "Ryan Hayward",
     "Doug Carr",
-    "Kit Nichols",
     "Ed",
-    "Paige Boldini",
+    "Kit Nichols",
+    "Gina",
+    "Page Buldini",
     "Sean Holland",
     "Joe Salameh"
    ]
@@ -33,57 +34,57 @@
   {
    "title": "60 Manning Street Demolition Application",
    "t": 1597,
-   "summary": "Accepted the total demolition application and determined the 1855–1875 property significant, advancing it to a public hearing next month.",
+   "summary": "Accepted the total demolition application and determined the building significant, scheduling a public hearing for next month.",
    "speakers": [
     "Ryan Hayward",
     "Doug Carr",
-    "Kit Nichols",
-    "Ed"
+    "Ed",
+    "Kit Nichols"
    ]
   },
   {
    "title": "26 Alfred Street Demolition Application",
    "t": 1965,
-   "summary": "Accepted the demolition application for the fire-damaged building and directed staff to order an MHC Form B.",
+   "summary": "Accepted a demolition application for the fire-gutted building and authorized ordering an MHC Form B.",
    "speakers": [
     "Ryan Hayward",
+    "Ed",
     "Doug Carr",
-    "Kit Nichols",
-    "Ed"
+    "Kit Nichols"
    ]
   },
   {
-   "title": "16 Otis Street Porch Demolition",
+   "title": "16 Otis Street Demolition Application",
    "t": 2030,
-   "summary": "Rejected the demolition application for a non-original rear porch as outside the commission's jurisdiction, noting any larger scope of work would require review.",
+   "summary": "Rejected the demolition application for a non-original rear porch as outside the Commission's jurisdiction, noting that an expanded scope would require review.",
    "speakers": [
     "Ryan Hayward",
+    "Ed",
     "Doug Carr",
-    "Kit Nichols",
-    "Ed"
+    "Kit Nichols"
    ]
   },
   {
    "title": "Upcoming Demolitions and Vacant Seats",
    "t": 2161,
-   "summary": "Reported no pressing demolition permits in CitizenServe, confirmed the 47 Holton Street postponement in response to a resident's question, and noted no applications have been received for vacant commission seats.",
+   "summary": "Reported no pressing upcoming demolition permits, answered a resident's question on the 47 Holton Street tabling, and noted no new applications for vacant commission seats.",
    "speakers": [
     "Ryan Hayward"
    ]
   },
   {
-   "title": "Old Business and Project Updates",
-   "t": 2322,
-   "summary": "Reported progress on Cross Street Cemetery restorations—including uncovering Major John James's headstone and preparing a roughly $100,000 CPC funding request for the wall—along with filing the South Street Historic District map, near-completion of the Sagamore Vale survey, and a federal funding hold on the Hastings Heights survey.",
+   "title": "Old Business Updates",
+   "t": 2317,
+   "summary": "Reported progress on the Cross Street Cemetery veteran grave restorations and a planned $100,000 CPC wall request, the filing of the South Street Historic District map, and near-completion of the Sagamore Vale survey. Noted that the Hastings Heights survey is on hold over federal funding uncertainty and that staff are seeking basement building record access for consultants.",
    "speakers": [
     "Ryan Hayward",
     "Doug Carr"
    ]
   },
   {
-   "title": "970 Fellsway Cell Tower Comment Request",
+   "title": "970 Fellsway Cell Tower Review",
    "t": 2861,
-   "summary": "Agreed to pass on commenting on minor cell tower equipment alterations at the remaining Anderson Press building chimney, with Doug Carr recusing himself.",
+   "summary": "Passed on commenting on minor cell tower equipment alterations on the remaining chimney at 970 Fellsway, with Doug Carr recusing himself.",
    "speakers": [
     "Ryan Hayward",
     "Doug Carr",
@@ -93,18 +94,18 @@
   {
    "title": "Approval of Meeting Minutes",
    "t": 2990,
-   "summary": "Tabled approval of the prior meeting's minutes until next month because two commissioners present had not attended that meeting.",
+   "summary": "Tabled approval of the prior meeting's minutes until next month because too few commissioners present had attended that meeting.",
    "speakers": [
     "Ryan Hayward",
-    "Doug Carr",
+    "Ed",
     "Kit Nichols",
-    "Ed"
+    "Doug Carr"
    ]
   },
   {
    "title": "Brooks Estate Update",
-   "t": 3088,
-   "summary": "Discussed the $3 million funding gap for the Brooks Estate access road and the need to coordinate with the cemetery commission on adjacent cemetery expansion plans.",
+   "t": 3094,
+   "summary": "Discussed the roughly $3 million funding shortfall for the Brooks Estate access road, potential coordination with the cemetery's seven-acre expansion, and the July 12 annual picnic.",
    "speakers": [
     "Ryan Hayward",
     "Doug Carr"
@@ -113,8 +114,8 @@
  ],
  "dropped": 0,
  "usage": {
-  "input_tokens": 17931,
-  "output_tokens": 964,
+  "input_tokens": 17937,
+  "output_tokens": 975,
   "model_version": "gemini-4-hydrogen"
  }
 }
