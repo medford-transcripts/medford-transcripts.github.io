@@ -1,32 +1,23 @@
 {
  "committee": "CC Historical Commission",
  "provider": "gemini",
- "model": "gemini-3.8-flash",
+ "model": "gemini-4-hydrogen",
  "model_requested": "gemini",
- "generated_at": "2026-11-21T22:07:39Z",
- "sources_sha": "aabc83336b195ded",
- "n_meetings": 82,
+ "generated_at": "2026-12-12T04:06:49Z",
+ "sources_sha": "3fdf9570fda2241c",
+ "n_meetings": 87,
  "period_style": "term",
  "span": [
   "2022-04-11",
-  "2026-11-09"
+  "2026-12-10"
  ],
- "overview": "The Medford Historical Commission and Medford Historic District Commission oversee historic preservation in Medford by administering the city's demolition delay ordinance, reviewing certificates of appropriateness within local historic districts, conducting archaeological and cemetery restoration initiatives, and advising on municipal zoning and planning. The archive documents 82 meetings spanning from April 2022 through November 2026. Across this period, the commissions evaluated numerous residential and commercial demolition applications, established and managed local historic districts such as South Street, and advanced major restoration efforts at Thomas Brooks Park and the Cross Street Cemetery. Most recently, the commissions addressed demolition applications including designating 141 Grant Avenue preferably preserved, provided guidance on adapting the Isaac Hall House, and continued planning for neighborhood surveys and municipal zoning preservation incentives.",
+ "overview": "The archive groups meetings of both the Medford Historical Commission and the Medford Historic District Commission across 87 sessions from April 2022 through December 2026. The Historical Commission administers Medford's demolition delay bylaw, sponsors neighborhood historic resource surveys, advises on zoning, site plans, and Section 106 and Community Preservation Act reviews, and oversees city archaeological and cemetery preservation projects. The Historic District Commission reviews exterior alterations in local historic districts through certificates of appropriateness, develops district design guidelines, and pursues the designation of new local historic districts. At the most recent meetings in late 2026, the Historical Commission enacted an 18-month demolition delay on 141 Grant Avenue, advanced demolition reviews for 33 Winchester Street and 387–389 Main Street, and continued work on Cross Street Cemetery restoration, neighborhood surveys, and zoning incentives. Concurrently, the Historic District Commission voted to advance a single-home historic district for 44 Bradley Avenue to a preliminary public meeting, prepared plans for South Street Historic District signage, and began updating its design guidelines.",
  "threads": [
   {
-   "name": "Demolition delay reviews and design mitigation",
+   "name": "Demolition delay reviews and ordinance procedures",
    "status": "ongoing",
-   "summary": "The Historical Commission regularly evaluates properties meeting the age threshold to determine historical significance and whether structures are preferably preserved, imposing 18-month demolition delays to explore preservation alternatives. Over the years, when owners presented revised architectural drawings that preserved massing and character-defining features, the commission voted to lift demolition delays early, as with 76 Sharon Street, 130 Boston Avenue, and 56 Wareham Street. In other cases where buildings suffered substantial alterations or structural fire damage, such as 43 Austin Street and 26 Alfred Street, significance was denied, clearing permits to proceed. The commission continued this statutory review process through late 2026, establishing delays for 36 Mystic Street and 141 Grant Avenue while lifting delays following satisfactory redesigns.",
+   "summary": "Across the archive, the Medford Historical Commission regularly accepted demolition applications, determined whether properties were historically significant, and held public hearings to impose or release 18-month demolition delays when structures were found preferably preserved, such as 69 Jerome Street, 130 Boston Avenue, 31 South Street, 56 Wareham Street, 47 Holton Street, and 36 Mystic Street. Frequently, owners revised architectural plans with subcommittees to mitigate demolitions and secure early release from delays, while fire-damaged or altered buildings such as 80 Canal Street, 3-5 Pleasant Street, and 26 Alfred Street were cleared to proceed. Persistent procedural and enforcement issues—including ownership transfers at 16 Foster Court, unpermitted demolitions, sign-posting failures, and building permit routing—led the commission to consult legal counsel and Building Commissioners Bill Forte and Scott Vandewalle on ordinance enforcement and automated permitting. To streamline its workload, the commission discussed granting automatic significance to pre-1900 structures, updated directives, and empowered a subcommittee to fast-track minor outbuildings. In late 2026, the commission released 15 Maple Park Avenue, 71 Mystic Avenue, and 73 Surry Street, imposed a delay on 141 Grant Avenue, explored relocating 41 Mystic Avenue, and advanced 33 Winchester Street and 387–389 Main Street to public hearings.",
    "citations": [
-    {
-     "video_id": "MCM00001093",
-     "t": 58,
-     "date": "2022-04-11",
-     "base": "2024-08-05_MCM00001093",
-     "meeting_title": "Medford Historical Commission 04-11-22",
-     "title": "Significance Hearing: 69 Jerome Street",
-     "label": "M01#1"
-    },
     {
      "video_id": "MCM00001099",
      "t": 23,
@@ -37,13 +28,40 @@
      "label": "M03#1"
     },
     {
+     "video_id": "MCM00001096",
+     "t": 39,
+     "date": "2022-06-13",
+     "base": "2024-08-05_MCM00001096",
+     "meeting_title": "Medford Historical Commission 06-13-22",
+     "title": "130 Boston Avenue Preferably Preserved Hearing",
+     "label": "M05#1"
+    },
+    {
+     "video_id": "MCM00001101",
+     "t": 4972,
+     "date": "2022-07-11",
+     "base": "2024-08-06_MCM00001101",
+     "meeting_title": "Medford Historical Commission 07-11-22",
+     "title": "69 Jerome Street Demolition Delay Lift",
+     "label": "M06#8"
+    },
+    {
      "video_id": "MCM00001103",
-     "t": 394,
+     "t": 966,
      "date": "2022-08-08",
      "base": "2024-08-06_MCM00001103",
      "meeting_title": "Medford Historical Commission 08-08-22",
-     "title": "76 Sharon Street Delay Lifted",
-     "label": "M07#4"
+     "title": "16 Foster Court Legal Procedure",
+     "label": "M07#5"
+    },
+    {
+     "video_id": "MCM00001102",
+     "t": 38,
+     "date": "2022-09-12",
+     "base": "2024-08-06_MCM00001102",
+     "meeting_title": "Medford Historical Commission 09-12-22",
+     "title": "Preferably Preserved Hearing: 80 Canal Street",
+     "label": "M09#1"
     },
     {
      "video_id": "MCM00001102",
@@ -55,13 +73,94 @@
      "label": "M09#2"
     },
     {
-     "video_id": "MCM00001123",
-     "t": 42,
-     "date": "2024-01-08",
-     "base": "2024-08-06_MCM00001123",
-     "meeting_title": "Medford Historical Commission 01-08-24",
-     "title": "43 Austin Street Significance Determination",
-     "label": "M42#1"
+     "video_id": "MCM00001094",
+     "t": 1243,
+     "date": "2022-10-03",
+     "base": "2024-08-05_MCM00001094",
+     "meeting_title": "Medford Historical Commission 10-03-22",
+     "title": "Ordinance Revision Discussion",
+     "label": "M10#3"
+    },
+    {
+     "video_id": "MCM00001112",
+     "t": 10,
+     "date": "2023-01-09",
+     "base": "2024-08-06_MCM00001112",
+     "meeting_title": "Medford Historical Commission 01-09-23",
+     "title": "31 South Street Demolition Hearing",
+     "label": "M16#1"
+    },
+    {
+     "video_id": "MCM00001105",
+     "t": 4465,
+     "date": "2023-05-08",
+     "base": "2024-08-06_MCM00001105",
+     "meeting_title": "Medford Historical Commission 05-08-23",
+     "title": "Discussion on Ordinance Enforcement with Building Commissioner",
+     "label": "M26#6"
+    },
+    {
+     "video_id": "MCM00001116",
+     "t": 2398,
+     "date": "2023-06-12",
+     "base": "2024-08-06_MCM00001116",
+     "meeting_title": "Medford Historical Commission 06-12-23",
+     "title": "Historical Commission Bylaw Enforceability",
+     "label": "M31#5"
+    },
+    {
+     "video_id": "MCM00001109",
+     "t": 518,
+     "date": "2023-07-10",
+     "base": "2024-08-06_MCM00001109",
+     "meeting_title": "Medford Historical Commission 07-10-23",
+     "title": "31 South Street Demo Delay Release",
+     "label": "M32#2"
+    },
+    {
+     "video_id": "MCM00001109",
+     "t": 1915,
+     "date": "2023-07-10",
+     "base": "2024-08-06_MCM00001109",
+     "meeting_title": "Medford Historical Commission 07-10-23",
+     "title": "Proposed Bylaw and Process Changes",
+     "label": "M32#5"
+    },
+    {
+     "video_id": "MCM00001117",
+     "t": 60,
+     "date": "2023-12-18",
+     "base": "2024-08-06_MCM00001117",
+     "meeting_title": "Medford Historical Commission 12-18-23",
+     "title": "56 Wareham Street preferably preserved hearing",
+     "label": "M41#1"
+    },
+    {
+     "video_id": "MCM00001124",
+     "t": 1250,
+     "date": "2024-04-08",
+     "base": "2024-08-06_MCM00001124",
+     "meeting_title": "Medford Historical Commission 04-08-24",
+     "title": "Discussion with Building Commissioner Scott Vandewalle",
+     "label": "M45#5"
+    },
+    {
+     "video_id": "MCM00001118",
+     "t": 2155,
+     "date": "2024-05-13",
+     "base": "2024-08-06_MCM00001118",
+     "meeting_title": "Medford Historical Commission 05-13-24",
+     "title": "3-5 Pleasant Street Demolition Review",
+     "label": "M46#6"
+    },
+    {
+     "video_id": "MCM00001388",
+     "t": 4390,
+     "date": "2024-09-09",
+     "base": "2024-09-10_MCM00001388",
+     "meeting_title": "Medford Historical Commission 09-09-24",
+     "title": "Building Department Coordination and Permitting Process",
+     "label": "M51#9"
     },
     {
      "video_id": "MCM00001642",
@@ -74,12 +173,48 @@
     },
     {
      "video_id": "MCM00001781",
+     "t": 179,
+     "date": "2025-07-14",
+     "base": "2025-07-29_MCM00001781",
+     "meeting_title": "Medford Historical Commission 07-14-25",
+     "title": "47 Holton Street Public Hearing",
+     "label": "M60#1"
+    },
+    {
+     "video_id": "MCM00001781",
      "t": 2039,
      "date": "2025-07-14",
      "base": "2025-07-29_MCM00001781",
      "meeting_title": "Medford Historical Commission 07-14-25",
      "title": "26 Alfred Street Determination of Significance",
-     "label": "M59#3"
+     "label": "M60#3"
+    },
+    {
+     "video_id": "MCM00001781",
+     "t": 3370,
+     "date": "2025-07-14",
+     "base": "2025-07-29_MCM00001781",
+     "meeting_title": "Medford Historical Commission 07-14-25",
+     "title": "Preservation Ordinance Policy Changes",
+     "label": "M60#6"
+    },
+    {
+     "video_id": "MCM00001781",
+     "t": 3657,
+     "date": "2025-07-14",
+     "base": "2025-07-29_MCM00001781",
+     "meeting_title": "Medford Historical Commission 07-14-25",
+     "title": "Automatic Significance Proposal",
+     "label": "M60#7"
+    },
+    {
+     "video_id": "MCM00001795",
+     "t": 3601,
+     "date": "2025-08-11",
+     "base": "2025-08-12_MCM00001795",
+     "meeting_title": "Medford Historical Commission 08-11-25",
+     "title": "47 Holton Street demolition delay release",
+     "label": "M61#9"
     },
     {
      "video_id": "CAS00002323",
@@ -88,7 +223,16 @@
      "base": "2026-02-11_CAS00002323",
      "meeting_title": "Historical Commission 2/10/26",
      "title": "36 Mystic Street Demolition Delay Hearing",
-     "label": "M66#1"
+     "label": "M69#1"
+    },
+    {
+     "video_id": "CAS00002323",
+     "t": 2262,
+     "date": "2026-02-10",
+     "base": "2026-02-11_CAS00002323",
+     "meeting_title": "Historical Commission 2/10/26",
+     "title": "41 Mystic Avenue Property Update",
+     "label": "M69#5"
     },
     {
      "video_id": "CAS00002340",
@@ -97,7 +241,34 @@
      "base": "2026-03-10_CAS00002340",
      "meeting_title": "Historical Commission 03/09/26",
      "title": "Properties Under Demolition Delay",
-     "label": "M68#6"
+     "label": "M71#6"
+    },
+    {
+     "video_id": "CAS00002551",
+     "t": 193,
+     "date": "2026-10-05",
+     "base": "2026-10-06_CAS00002551",
+     "meeting_title": "Historical Commission Public Hearing 10/05/26",
+     "title": "15 Maple Park Avenue Preferably Preserved Hearing",
+     "label": "M82#1"
+    },
+    {
+     "video_id": "CAS00002551",
+     "t": 1615,
+     "date": "2026-10-05",
+     "base": "2026-10-06_CAS00002551",
+     "meeting_title": "Historical Commission Public Hearing 10/05/26",
+     "title": "71 Mystic Avenue Preferably Preserved Hearing",
+     "label": "M82#2"
+    },
+    {
+     "video_id": "CAS00002568",
+     "t": 103,
+     "date": "2026-10-19",
+     "base": "2026-10-21_CAS00002568",
+     "meeting_title": "Historical Commission 10/19/26",
+     "title": "Preferably Preserved Hearing: 73 Surry Street",
+     "label": "M84#1"
     },
     {
      "video_id": "CAS00002597",
@@ -106,15 +277,42 @@
      "base": "2026-11-12_CAS00002597",
      "meeting_title": "Historical Commission 11/09/26",
      "title": "141 Grant Avenue Public Hearing",
-     "label": "M82#1"
+     "label": "M85#1"
+    },
+    {
+     "video_id": "CAS00002597",
+     "t": 503,
+     "date": "2026-11-09",
+     "base": "2026-11-12_CAS00002597",
+     "meeting_title": "Historical Commission 11/09/26",
+     "title": "33 Winchester Street Demolition Review",
+     "label": "M85#2"
+    },
+    {
+     "video_id": "CAS00002597",
+     "t": 1160,
+     "date": "2026-11-09",
+     "base": "2026-11-12_CAS00002597",
+     "meeting_title": "Historical Commission 11/09/26",
+     "title": "387–389 Main Street Demolition Review",
+     "label": "M85#3"
     }
    ]
   },
   {
-   "name": "South Street Local Historic District",
-   "status": "settled",
-   "summary": "In 2022, the Historic District Commission initiated discussions and hired consultant Chris Skelly to prepare strategies and a Chapter 40C study report for a proposed local historic district along South Street highlighting the area's shipbuilding heritage. The commission refined boundaries, developed educational brochures, conducted outreach at Medford PorchFest, and held public hearings. In early 2024, the Historical Commission voted to support the district's creation as it advanced to the Planning Board and City Council. By late 2024, the district reached completion pending final filing of the district map with the Registry of Deeds, followed by site visits in 2025 to plan permanent neighborhood signage.",
+   "name": "Local historic district designations and guidelines",
+   "status": "ongoing",
+   "summary": "In 2022, the Historic District Commission postponed a proposed Forest Street Historic District after survey results showed resident opposition, deferred a proposed single-house district at 78 Cotting Street that the Historical Commission opposed against the owner's wishes, and hired consultant Chris Skelly to guide district expansion and administrative strategy. Following Skelly's recommendations, the commission adopted the Medford Historic District Design Guidelines in March 2023 and focused on creating the South Street Historic District, conducting outreach, submitting a preliminary study report, securing Historical Commission support, and filing the final district map with the Registrar of Deeds. Efforts also explored single-property designations, culminating in votes to advance 44 Bradley Road/Avenue—with final action initially deferred during exterior renovations—and scheduling a preliminary public meeting for February 11. At the close of 2026, the commission was coordinating South Street Historic District signage fabrication and bylaw posting while beginning a review to update its design guidelines.",
    "citations": [
+    {
+     "video_id": "MCM00001286",
+     "t": 586,
+     "date": "2022-04-14",
+     "base": "2024-08-22_MCM00001286",
+     "meeting_title": "Medford Historic District Commission 04-14-22",
+     "title": "Forest Street Historic District Proposal",
+     "label": "M02#2"
+    },
     {
      "video_id": "MCM00001305",
      "t": 4222,
@@ -123,6 +321,24 @@
      "meeting_title": "Medford Historic District Commission 05-12-22",
      "title": "Consultant Engagement for Local Historic District Strategy",
      "label": "M04#6"
+    },
+    {
+     "video_id": "MCM00001096",
+     "t": 3561,
+     "date": "2022-06-13",
+     "base": "2024-08-05_MCM00001096",
+     "meeting_title": "Medford Historical Commission 06-13-22",
+     "title": "78 Codding Street Demolition Delay and Local Historic District",
+     "label": "M05#6"
+    },
+    {
+     "video_id": "MCM00001290",
+     "t": 1664,
+     "date": "2022-08-11",
+     "base": "2024-08-22_MCM00001290",
+     "meeting_title": "Medford Historic District Commission 08-11-22",
+     "title": "Strategies for Establishing Local Historic Districts",
+     "label": "M08#3"
     },
     {
      "video_id": "MCM00001289",
@@ -143,22 +359,22 @@
      "label": "M17#4"
     },
     {
-     "video_id": "MCM00001296",
-     "t": 623,
-     "date": "2023-03-09",
-     "base": "2024-08-22_MCM00001296",
-     "meeting_title": "Medford Historic District Commission 03-09-23",
-     "title": "South Street District Boundaries",
-     "label": "M21#2"
+     "video_id": "MCM00001297",
+     "t": 2852,
+     "date": "2023-03-23",
+     "base": "2024-08-22_MCM00001297",
+     "meeting_title": "Medford Historic District Commission 03-23-23",
+     "title": "Approval of Design Guidelines",
+     "label": "M23#6"
     },
     {
-     "video_id": "MCM00001294",
-     "t": 401,
-     "date": "2023-05-11",
-     "base": "2024-08-22_MCM00001294",
-     "meeting_title": "Medford Historic District Commission 05-11-23",
-     "title": "PorchFest Outreach Planning",
-     "label": "M27#3"
+     "video_id": "MCM00001291",
+     "t": 151,
+     "date": "2023-07-13",
+     "base": "2024-08-22_MCM00001291",
+     "meeting_title": "Medford Historic District Commission 07-13-23",
+     "title": "Approval of Preliminary Report",
+     "label": "M33#1"
     },
     {
      "video_id": "MCM00001303",
@@ -188,13 +404,22 @@
      "label": "M56#2"
     },
     {
-     "video_id": "MCM00001798",
-     "t": 152,
-     "date": "2025-08-14",
-     "base": "2025-08-18_MCM00001798",
-     "meeting_title": "Medford Historic District Commission 08/14/25",
-     "title": "South Street Site Visit and Signage",
-     "label": "M61#2"
+     "video_id": "CAS00002174",
+     "t": 2317,
+     "date": "2025-06-09",
+     "base": "2025-07-23_CAS00002174",
+     "meeting_title": "Historical Commission 06/09/25",
+     "title": "Old Business Updates",
+     "label": "M59#7"
+    },
+    {
+     "video_id": "MCM00001810",
+     "t": 58,
+     "date": "2025-09-11",
+     "base": "2025-09-17_MCM00001810",
+     "meeting_title": "Medford Historic District Commission 09-11-25.mp 4",
+     "title": "44 Bradley Road Single Property Historic District",
+     "label": "M64#1"
     },
     {
      "video_id": "MCM00001828",
@@ -203,332 +428,59 @@
      "base": "2025-11-26_MCM00001828",
      "meeting_title": "Historical District Commission 10-09-25",
      "title": "South Street District Signage",
-     "label": "M64#1"
+     "label": "M65#1"
+    },
+    {
+     "video_id": "CAS00002612",
+     "t": 2283,
+     "date": "2026-11-19",
+     "base": "2026-11-23_CAS00002612",
+     "meeting_title": "Historic District Commission 11/19/26",
+     "title": "Single Home Historic District: 44 Bradley Ave",
+     "label": "M86#2"
+    },
+    {
+     "video_id": "CAS00002612",
+     "t": 3536,
+     "date": "2026-11-19",
+     "base": "2026-11-23_CAS00002612",
+     "meeting_title": "Historic District Commission 11/19/26",
+     "title": "Meeting Minutes and Guidelines Discussion",
+     "label": "M86#4"
+    },
+    {
+     "video_id": "CAS00002635",
+     "t": 32,
+     "date": "2026-12-10",
+     "base": "2026-12-11_CAS00002635",
+     "meeting_title": "Historic District Commission 12/10/26",
+     "title": "Proposed 44 Bradley Historic District",
+     "label": "M87#1"
+    },
+    {
+     "video_id": "CAS00002635",
+     "t": 1028,
+     "date": "2026-12-10",
+     "base": "2026-12-11_CAS00002635",
+     "meeting_title": "Historic District Commission 12/10/26",
+     "title": "South Street Historic District Signage",
+     "label": "M87#2"
+    },
+    {
+     "video_id": "CAS00002635",
+     "t": 2587,
+     "date": "2026-12-10",
+     "base": "2026-12-11_CAS00002635",
+     "meeting_title": "Historic District Commission 12/10/26",
+     "title": "Board Recruitment and Administrative Updates",
+     "label": "M87#4"
     }
    ]
   },
   {
-   "name": "Thomas Brooks Park and Pomp's Wall preservation",
+   "name": "Historic district property reviews and technical guidance",
    "status": "ongoing",
-   "summary": "The Historical Commission oversaw multi-phase restoration and archaeological work at Thomas Brooks Park beginning with volunteer digs in 2022 and community discussions to rename the fieldstone wall as Pomp's Wall in honor of its enslaved builder. Phase One work completed masonry repairs on Pomp's Wall and the Grove Street fieldstone wall using Community Preservation Act funds. Landscape architect Peter Hedlund presented conceptual designs for later phases, including ADA-accessible pathways, interpretive signage, and foundation surface markers. The commission secured Phase Two funding for tree trimming, signage, and archaeological capping with SWCA, holding public meetings to gather abutters' input and continuing artifact cleaning and site maintenance through 2026.",
-   "citations": [
-    {
-     "video_id": "MCM00001093",
-     "t": 3743,
-     "date": "2022-04-11",
-     "base": "2024-08-05_MCM00001093",
-     "meeting_title": "Medford Historical Commission 04-11-22",
-     "title": "Thomas Brooks Park Archeological Dig",
-     "label": "M01#7"
-    },
-    {
-     "video_id": "MCM00001112",
-     "t": 3086,
-     "date": "2023-01-09",
-     "base": "2024-08-06_MCM00001112",
-     "meeting_title": "Medford Historical Commission 01-09-23",
-     "title": "Fieldstone Wall and Pomp's Wall Project",
-     "label": "M16#6"
-    },
-    {
-     "video_id": "MCM00001105",
-     "t": 8015,
-     "date": "2023-05-08",
-     "base": "2024-08-06_MCM00001105",
-     "meeting_title": "Medford Historical Commission 05-08-23",
-     "title": "Project Updates and Approval of Minutes",
-     "label": "M26#8"
-    },
-    {
-     "video_id": "MCM00001109",
-     "t": 2681,
-     "date": "2023-07-10",
-     "base": "2024-08-06_MCM00001109",
-     "meeting_title": "Medford Historical Commission 07-10-23",
-     "title": "CPA Projects and Cemetery Restoration Updates",
-     "label": "M32#7"
-    },
-    {
-     "video_id": "MCM00001123",
-     "t": 970,
-     "date": "2024-01-08",
-     "base": "2024-08-06_MCM00001123",
-     "meeting_title": "Medford Historical Commission 01-08-24",
-     "title": "Thomas Brooks Park Preservation Design",
-     "label": "M42#3"
-    },
-    {
-     "video_id": "MCM00001122",
-     "t": 40,
-     "date": "2024-03-11",
-     "base": "2024-08-06_MCM00001122",
-     "meeting_title": "Medford Historical Commission 03-11-24",
-     "title": "Thomas Brooks Park Master Plan Concepts",
-     "label": "M44#1"
-    },
-    {
-     "video_id": "MCM00001586",
-     "t": 3776,
-     "date": "2024-10-07",
-     "base": "2024-10-09_MCM00001586",
-     "meeting_title": "Medford Historical Commission 10-07-24",
-     "title": "Thomas Brooks Park Phase 2 Update",
-     "label": "M52#7"
-    },
-    {
-     "video_id": "MCM00001628",
-     "t": 0,
-     "date": "2024-10-22",
-     "base": "2024-12-05_MCM00001628",
-     "meeting_title": "Medford Historical Commission - Thomas Brooks Park Update 10-22-24",
-     "title": "Master Plan and Phase One Overview",
-     "label": "M53#1"
-    },
-    {
-     "video_id": "MCM00001705",
-     "t": 4714,
-     "date": "2025-01-13",
-     "base": "2025-01-17_MCM00001705",
-     "meeting_title": "Medford Historical Commission 01-13-25",
-     "title": "CPA Archaeology and Neighborhood Surveys",
-     "label": "M57#8"
-    },
-    {
-     "video_id": "CAS00002300",
-     "t": 2218,
-     "date": "2026-01-12",
-     "base": "2026-01-13_CAS00002300",
-     "meeting_title": "Historical Commission 1/12/26",
-     "title": "Brooks Estate and Thomas Brooks Park Projects",
-     "label": "M65#9"
-    },
-    {
-     "video_id": "CAS00002452",
-     "t": 2529,
-     "date": "2026-06-09",
-     "base": "2026-06-10_CAS00002452",
-     "meeting_title": "Historical Commission 06/09/26",
-     "title": "Preservation Projects and Section 106 Updates",
-     "label": "M73#6"
-    }
-   ]
-  },
-  {
-   "name": "Cross Street Cemetery restoration and archaeology",
-   "status": "ongoing",
-   "summary": "The commission undertook long-term preservation efforts for the Cross Street Cemetery, starting with initial funding for headstone foundation fieldwork and historical records research. Exploratory trenching conducted by PAL at the former cemetery parcel uncovered artifacts and human remains, prompting state coordination and plans for exhumation beneath the City Hall upper parking lot. In addition to assessing relocated headstones at Oak Grove Cemetery and funding pilot veteran headstone restorations, the commission sought Community Preservation Act grants to clean walls and recreate entrance gates. Through 2026, the commission issued RFPs for headstone conservation and prepared ground-penetrating radar investigations.",
-   "citations": [
-    {
-     "video_id": "MCM00001122",
-     "t": 4182,
-     "date": "2024-03-11",
-     "base": "2024-08-06_MCM00001122",
-     "meeting_title": "Medford Historical Commission 03-11-24",
-     "title": "Cross Street Cemetery Funding",
-     "label": "M44#3"
-    },
-    {
-     "video_id": "MCM00001586",
-     "t": 3523,
-     "date": "2024-10-07",
-     "base": "2024-10-09_MCM00001586",
-     "meeting_title": "Medford Historical Commission 10-07-24",
-     "title": "Cross Street Cemetery Archaeological Project",
-     "label": "M52#6"
-    },
-    {
-     "video_id": "MCM00001705",
-     "t": 2573,
-     "date": "2025-01-13",
-     "base": "2025-01-17_MCM00001705",
-     "meeting_title": "Medford Historical Commission 01-13-25",
-     "title": "Oak Grove Cemetery Headstone Assessment",
-     "label": "M57#5"
-    },
-    {
-     "video_id": "MCM00001705",
-     "t": 3079,
-     "date": "2025-01-13",
-     "base": "2025-01-17_MCM00001705",
-     "meeting_title": "Medford Historical Commission 01-13-25",
-     "title": "Cross Street Cemetery Site Archaeological Findings",
-     "label": "M57#6"
-    },
-    {
-     "video_id": "MCM00001731",
-     "t": 3633,
-     "date": "2025-02-10",
-     "base": "2025-02-11_MCM00001731",
-     "meeting_title": "Medford Historical Commission 02-10-25",
-     "title": "Cross Street Cemetery Monument Restoration",
-     "label": "M58#7"
-    },
-    {
-     "video_id": "MCM00001795",
-     "t": 3553,
-     "date": "2025-08-11",
-     "base": "2025-08-12_MCM00001795",
-     "meeting_title": "Medford Historical Commission 08-11-25",
-     "title": "Cross Street Cemetery restoration application",
-     "label": "M60#8"
-    },
-    {
-     "video_id": "CAS00002300",
-     "t": 2471,
-     "date": "2026-01-12",
-     "base": "2026-01-13_CAS00002300",
-     "meeting_title": "Historical Commission 1/12/26",
-     "title": "Cross Street Cemetery Exhumation and Restoration",
-     "label": "M65#10"
-    },
-    {
-     "video_id": "CAS00002323",
-     "t": 2630,
-     "date": "2026-02-10",
-     "base": "2026-02-11_CAS00002323",
-     "meeting_title": "Historical Commission 2/10/26",
-     "title": "Project and Business Updates",
-     "label": "M66#6"
-    },
-    {
-     "video_id": "CAS00002452",
-     "t": 2529,
-     "date": "2026-06-09",
-     "base": "2026-06-10_CAS00002452",
-     "meeting_title": "Historical Commission 06/09/26",
-     "title": "Preservation Projects and Section 106 Updates",
-     "label": "M73#6"
-    },
-    {
-     "video_id": "CAS00002523",
-     "t": 3316,
-     "date": "2026-09-14",
-     "base": "2026-09-15_CAS00002523",
-     "meeting_title": "Historical Commission 09/14/26",
-     "title": "Cross Street Cemetery Restoration",
-     "label": "M78#12"
-    },
-    {
-     "video_id": "CAS00002568",
-     "t": 3932,
-     "date": "2026-10-19",
-     "base": "2026-10-21_CAS00002568",
-     "meeting_title": "Historical Commission 10/19/26",
-     "title": "Zoning Incentives and Cemetery Project Updates",
-     "label": "M81#7"
-    }
-   ]
-  },
-  {
-   "name": "Historical surveys and inventory documentation",
-   "status": "ongoing",
-   "summary": "The commission regularly allocates funds to hire consultants for Massachusetts Historical Commission Form B property inventories when evaluating demolition applications and neighborhood history. The body coordinated multi-year, grant-funded neighborhood surveys across Medford, completing inventories in the Brickyards, Fulton Heights, and Boynton subdivisions. Commission members also developed plans for a searchable digital wiki database of existing inventory records and pursued survey grants for Sagamore Vale, Hastings Heights, and the Brooks Estate area. In late 2026, the commission selected the Lawrence Estates area north of Medford Square as the target priority for the next state survey and planning grant cycle.",
-   "citations": [
-    {
-     "video_id": "MCM00001093",
-     "t": 1473,
-     "date": "2022-04-11",
-     "base": "2024-08-05_MCM00001093",
-     "meeting_title": "Medford Historical Commission 04-11-22",
-     "title": "Historical Survey Funding",
-     "label": "M01#4"
-    },
-    {
-     "video_id": "MCM00001103",
-     "t": 86,
-     "date": "2022-08-08",
-     "base": "2024-08-06_MCM00001103",
-     "meeting_title": "Medford Historical Commission 08-08-22",
-     "title": "11 Orchard Street Demolition Application",
-     "label": "M07#2"
-    },
-    {
-     "video_id": "MCM00001092",
-     "t": 2024,
-     "date": "2022-11-14",
-     "base": "2024-08-05_MCM00001092",
-     "meeting_title": "Medford Historical Commission 11-14-22",
-     "title": "Survey Allocations for 15 Marion Street and Royall Estate Mapping",
-     "label": "M14#3"
-    },
-    {
-     "video_id": "MCM00001108",
-     "t": 3187,
-     "date": "2023-03-13",
-     "base": "2024-08-06_MCM00001108",
-     "meeting_title": "Medford Historical Commission 03-13-23",
-     "title": "New Demolition Applications and Form B Funding",
-     "label": "M22#7"
-    },
-    {
-     "video_id": "MCM00001116",
-     "t": 3591,
-     "date": "2023-06-12",
-     "base": "2024-08-06_MCM00001116",
-     "meeting_title": "Medford Historical Commission 06-12-23",
-     "title": "Neighborhood Historical Surveys",
-     "label": "M31#9"
-    },
-    {
-     "video_id": "MCM00001109",
-     "t": 2494,
-     "date": "2023-07-10",
-     "base": "2024-08-06_MCM00001109",
-     "meeting_title": "Medford Historical Commission 07-10-23",
-     "title": "Winter Hill/Boynton Subdivision Survey Project",
-     "label": "M32#6"
-    },
-    {
-     "video_id": "MCM00001120",
-     "t": 2534,
-     "date": "2024-07-08",
-     "base": "2024-08-06_MCM00001120",
-     "meeting_title": "Medford Historical Commission 07-08-24",
-     "title": "Fulton Heights Survey and Future Survey Planning",
-     "label": "M48#8"
-    },
-    {
-     "video_id": "MCM00001705",
-     "t": 4714,
-     "date": "2025-01-13",
-     "base": "2025-01-17_MCM00001705",
-     "meeting_title": "Medford Historical Commission 01-13-25",
-     "title": "CPA Archaeology and Neighborhood Surveys",
-     "label": "M57#8"
-    },
-    {
-     "video_id": "MCM00001795",
-     "t": 2550,
-     "date": "2025-08-11",
-     "base": "2025-08-12_MCM00001795",
-     "meeting_title": "Medford Historical Commission 08-11-25",
-     "title": "Inventory database wiki project",
-     "label": "M60#5"
-    },
-    {
-     "video_id": "CAS00002300",
-     "t": 3005,
-     "date": "2026-01-12",
-     "base": "2026-01-13_CAS00002300",
-     "meeting_title": "Historical Commission 1/12/26",
-     "title": "Neighborhood Surveys",
-     "label": "M65#11"
-    },
-    {
-     "video_id": "CAS00002568",
-     "t": 3438,
-     "date": "2026-10-19",
-     "base": "2026-10-21_CAS00002568",
-     "meeting_title": "Historical Commission 10/19/26",
-     "title": "Survey and Planning Grant Priority Area",
-     "label": "M81#6"
-    }
-   ]
-  },
-  {
-   "name": "Historic district certificates of appropriateness and design guidelines",
-   "status": "ongoing",
-   "summary": "The Historic District Commission reviews applications for exterior alterations, fences, and additions on properties within Medford's local historic districts. In 2023, the commission drafted and unanimously approved comprehensive Medford Historic District Design Guidelines that established standards for replacement materials, roofing, windows, and additions while accommodating modern materials that resemble historic features. The commission subsequently adjudicated applications under these guidelines, including window replacements at 15 and 20 Hillside Avenue. It also reviewed and approved plans for a new carriage house accessory dwelling unit at 21 Touro Avenue and organized educational presentations regarding cellular PVC millwork and historic property insurance.",
+   "summary": "Throughout the archive, the Historic District Commission reviewed certificate of appropriateness and applicability applications for exterior work within existing districts, including fences, decks, chimney rebuilds, exterior railings, and window or siding alterations on High Street, Hillside Avenue, South Street, and Whitman Road. When applicants sought modifications, commissioners frequently required material compatibility, discreet solar panel placement, or design adjustments, such as retaining second-floor window openings at 15 Hillside and shingling over a deleted window at 20 Hillside Avenue. In 2026, the commission reviewed and approved a standalone carriage house and accessory dwelling unit at 21 Touro/Truro Avenue, conditioned window replacements at 36 Grandview Avenue on using double-hung windows, and determined a garage door shift at 8 Grandview Avenue non-applicable because it was not visible from the public way. Alongside project reviews, the commission held educational sessions on historic property insurance challenges and cellular PVC millwork and planned winter workshops on historic windows, masonry, and millwork.",
    "citations": [
     {
      "video_id": "MCM00001286",
@@ -558,31 +510,49 @@
      "label": "M08#1"
     },
     {
+     "video_id": "MCM00001290",
+     "t": 1176,
+     "date": "2022-08-11",
+     "base": "2024-08-22_MCM00001290",
+     "meeting_title": "Medford Historic District Commission 08-11-22",
+     "title": "15 High Street Railing Application",
+     "label": "M08#2"
+    },
+    {
      "video_id": "MCM00001298",
-     "t": 1861,
+     "t": 148,
      "date": "2023-02-09",
      "base": "2024-08-22_MCM00001298",
      "meeting_title": "Medford Historic District Commission 02-09-23",
-     "title": "Historic District Design Guidelines",
-     "label": "M19#4"
+     "title": "309 High Street Chimney Repair",
+     "label": "M19#2"
+    },
+    {
+     "video_id": "MCM00001298",
+     "t": 1070,
+     "date": "2023-02-09",
+     "base": "2024-08-22_MCM00001298",
+     "meeting_title": "Medford Historic District Commission 02-09-23",
+     "title": "Solar Energy in Historic Districts",
+     "label": "M19#3"
     },
     {
      "video_id": "MCM00001297",
-     "t": 425,
+     "t": 924,
      "date": "2023-03-23",
      "base": "2024-08-22_MCM00001297",
      "meeting_title": "Medford Historic District Commission 03-23-23",
-     "title": "General Approach and Replacement Materials",
-     "label": "M23#2"
+     "title": "Roofing, Solar Panels, and Windows",
+     "label": "M23#4"
     },
     {
-     "video_id": "MCM00001297",
-     "t": 2852,
-     "date": "2023-03-23",
-     "base": "2024-08-22_MCM00001297",
-     "meeting_title": "Medford Historic District Commission 03-23-23",
-     "title": "Approval of Design Guidelines",
-     "label": "M23#6"
+     "video_id": "MCM00001295",
+     "t": 341,
+     "date": "2023-04-13",
+     "base": "2024-08-22_MCM00001295",
+     "meeting_title": "Medford Historic District Commission 04-13-23",
+     "title": "54 South Street Advisory Review",
+     "label": "M25#1"
     },
     {
      "video_id": "MCM00001295",
@@ -594,13 +564,31 @@
      "label": "M25#2"
     },
     {
+     "video_id": "CAS00002368",
+     "t": 1676,
+     "date": "2026-02-12",
+     "base": "2026-04-03_CAS00002368",
+     "meeting_title": "Historic District Commission 02/12/26",
+     "title": "16 Whitman Road Carriage House Update",
+     "label": "M70#2"
+    },
+    {
      "video_id": "CAS00002429",
      "t": 13,
      "date": "2026-05-14",
      "base": "2026-05-15_CAS00002429",
      "meeting_title": "Historic District Commission 05/14/26",
      "title": "Presentation on Insurance Challenges for Historic Properties",
-     "label": "M72#1"
+     "label": "M75#1"
+    },
+    {
+     "video_id": "CAS00002429",
+     "t": 2797,
+     "date": "2026-05-14",
+     "base": "2026-05-15_CAS00002429",
+     "meeting_title": "Historic District Commission 05/14/26",
+     "title": "Preliminary Discussion: Proposed Carriage House at 21 Touro Avenue",
+     "label": "M75#3"
     },
     {
      "video_id": "CAS00002466",
@@ -609,7 +597,16 @@
      "base": "2026-06-22_CAS00002466",
      "meeting_title": "Historic District Commission 06/18/26",
      "title": "21 Truro Avenue Certificate of Appropriateness",
-     "label": "M74#1"
+     "label": "M77#1"
+    },
+    {
+     "video_id": "CAS00002466",
+     "t": 4187,
+     "date": "2026-06-18",
+     "base": "2026-06-22_CAS00002466",
+     "meeting_title": "Historic District Commission 06/18/26",
+     "title": "Administrative Update and Educational Planning",
+     "label": "M77#4"
     },
     {
      "video_id": "CAS00002479",
@@ -618,7 +615,7 @@
      "base": "2026-07-10_CAS00002479",
      "meeting_title": "Historic District Commission 07/09/26",
      "title": "Certificate of Appropriateness for 21-20 (21 Pro Ev)",
-     "label": "M75#1"
+     "label": "M78#1"
     },
     {
      "video_id": "CAS00002479",
@@ -627,7 +624,7 @@
      "base": "2026-07-10_CAS00002479",
      "meeting_title": "Historic District Commission 07/09/26",
      "title": "Certificate of Appropriateness for 20 Hillside Ave",
-     "label": "M75#2"
+     "label": "M78#2"
     },
     {
      "video_id": "CAS00002559",
@@ -636,148 +633,32 @@
      "base": "2026-10-09_CAS00002559",
      "meeting_title": "Historic District Commission 10/08/26",
      "title": "Presentation on PVC Millwork Applications",
-     "label": "M80#1"
+     "label": "M83#1"
+    },
+    {
+     "video_id": "CAS00002612",
+     "t": 31,
+     "date": "2026-11-19",
+     "base": "2026-11-23_CAS00002612",
+     "meeting_title": "Historic District Commission 11/19/26",
+     "title": "Certificate of Appropriateness: 36 Grandview Ave",
+     "label": "M86#1"
+    },
+    {
+     "video_id": "CAS00002612",
+     "t": 3144,
+     "date": "2026-11-19",
+     "base": "2026-11-23_CAS00002612",
+     "meeting_title": "Historic District Commission 11/19/26",
+     "title": "Certificate of Applicability: 8 Grandview Ave",
+     "label": "M86#3"
     }
    ]
   },
   {
-   "name": "Municipal zoning reform and preservation incentives",
+   "name": "Thomas Brooks Park and Brooks Estate preservation",
    "status": "ongoing",
-   "summary": "The commission monitored and engaged with citywide zoning and planning initiatives to advocate for historic protections and streamline demolition reviews. Members studied neighboring municipal bylaws, such as Reading's preservation zoning ordinance, and drafted potential local amendments to fast-track minor outbuildings or automate significance for pre-1900 structures. Both commissions tracked state housing legislation, formally voting to oppose Senate Bill S.993 over concerns that it would diminish local oversight of historic carriage houses and outbuildings. The Historical Commission actively participated in Medford Square and Boston Avenue rezoning discussions, advocating for dimensional waivers and design incentives in exchange for preserving historic structures.",
-   "citations": [
-    {
-     "video_id": "MCM00001094",
-     "t": 1243,
-     "date": "2022-10-03",
-     "base": "2024-08-05_MCM00001094",
-     "meeting_title": "Medford Historical Commission 10-03-22",
-     "title": "Ordinance Revision Discussion",
-     "label": "M10#3"
-    },
-    {
-     "video_id": "MCM00001105",
-     "t": 4465,
-     "date": "2023-05-08",
-     "base": "2024-08-06_MCM00001105",
-     "meeting_title": "Medford Historical Commission 05-08-23",
-     "title": "Discussion on Ordinance Enforcement with Building Commissioner",
-     "label": "M26#6"
-    },
-    {
-     "video_id": "MCM00001109",
-     "t": 1915,
-     "date": "2023-07-10",
-     "base": "2024-08-06_MCM00001109",
-     "meeting_title": "Medford Historical Commission 07-10-23",
-     "title": "Proposed Bylaw and Process Changes",
-     "label": "M32#5"
-    },
-    {
-     "video_id": "MCM00001614",
-     "t": 341,
-     "date": "2024-11-18",
-     "base": "2024-12-04_MCM00001614",
-     "meeting_title": "Medford Historical Commission 11-18-24",
-     "title": "Preservation Ordinance Discussion",
-     "label": "M54#3"
-    },
-    {
-     "video_id": "MCM00001642",
-     "t": 1426,
-     "date": "2024-12-09",
-     "base": "2024-12-10_MCM00001642",
-     "meeting_title": "Medford Historical Commission 12-09-24",
-     "title": "Historic Preservation Ordinance Discussion",
-     "label": "M55#5"
-    },
-    {
-     "video_id": "MCM00001731",
-     "t": 4190,
-     "date": "2025-02-10",
-     "base": "2025-02-11_MCM00001731",
-     "meeting_title": "Medford Historical Commission 02-10-25",
-     "title": "Preservation Directives and Subcommittee",
-     "label": "M58#8"
-    },
-    {
-     "video_id": "MCM00001781",
-     "t": 3370,
-     "date": "2025-07-14",
-     "base": "2025-07-29_MCM00001781",
-     "meeting_title": "Medford Historical Commission 07-14-25",
-     "title": "Preservation Ordinance Policy Changes",
-     "label": "M59#6"
-    },
-    {
-     "video_id": "MCM00001798",
-     "t": 1211,
-     "date": "2025-08-14",
-     "base": "2025-08-18_MCM00001798",
-     "meeting_title": "Medford Historic District Commission 08/14/25",
-     "title": "Review of Senate Bill S993",
-     "label": "M61#4"
-    },
-    {
-     "video_id": "MCM00001810",
-     "t": 3102,
-     "date": "2025-09-11",
-     "base": "2025-09-17_MCM00001810",
-     "meeting_title": "Medford Historic District Commission 09-11-25.mp 4",
-     "title": "Legislative Letter Opposing S.993",
-     "label": "M63#2"
-    },
-    {
-     "video_id": "CAS00002300",
-     "t": 1303,
-     "date": "2026-01-12",
-     "base": "2026-01-13_CAS00002300",
-     "meeting_title": "Historical Commission 1/12/26",
-     "title": "Medford Square Zoning",
-     "label": "M65#6"
-    },
-    {
-     "video_id": "CAS00002368",
-     "t": 18,
-     "date": "2026-02-12",
-     "base": "2026-04-03_CAS00002368",
-     "meeting_title": "Historic District Commission 02/12/26",
-     "title": "Medford Square Rezoning Discussion",
-     "label": "M67#1"
-    },
-    {
-     "video_id": "CAS00002425",
-     "t": 8,
-     "date": "2026-05-12",
-     "base": "2026-05-12_CAS00002425",
-     "meeting_title": "Historical Commission 05/12/26",
-     "title": "Medford Square Zoning Discussion",
-     "label": "M71#1"
-    },
-    {
-     "video_id": "CAS00002452",
-     "t": 232,
-     "date": "2026-06-09",
-     "base": "2026-06-10_CAS00002452",
-     "meeting_title": "Historical Commission 06/09/26",
-     "title": "Boston Avenue Zoning Discussion",
-     "label": "M73#2"
-    },
-    {
-     "video_id": "CAS00002523",
-     "t": 3179,
-     "date": "2026-09-14",
-     "base": "2026-09-15_CAS00002523",
-     "meeting_title": "Historical Commission 09/14/26",
-     "title": "Boston Avenue Zoning Update",
-     "label": "M78#10"
-    }
-   ]
-  }
- ],
- "periods": [
-  {
-   "period": "2022-2023 term",
-   "narrative": "The commissions established demolition delay protocols, evaluated numerous residential properties, and developed design guidelines while initiating the South Street Local Historic District study. Major capital projects included starting archaeological work and wall repairs at Thomas Brooks Park and coordinating Community Preservation Act funding.",
+   "summary": "From 2022 onward, the Historical Commission oversaw multi-phase archaeological excavations, artifact cataloging, and stone wall restorations at Thomas Brooks Park, including renaming and restoring the fieldstone wall as Pomp's Wall and returning unused Community Preservation Act tree replanting funds. Following Phase One work, the commission collaborated with landscape architect Peter Hedlund to develop a master plan featuring an archaeological cap over the house site, accessible pathways, and interpretive signage, presenting updates at a public meeting in October 2024 and advancing Phase Two tree work, archaeology, and ground-penetrating radar planning through 2026. Separately, the commission tracked preservation and access needs at the Brooks Estate, including manor maintenance, road funding shortfalls, parking lot permeable pavement bids, and appointing a liaison to the Medford Brooks Estate Land Trust. In 2025 and 2026, the commission also funded and awarded an archaeological sensitivity survey for the Brooks Estate to SWCA, which identified sensitive areas while neighborhood survey work sought state review.",
    "citations": [
     {
      "video_id": "MCM00001093",
@@ -790,39 +671,966 @@
     },
     {
      "video_id": "MCM00001099",
-     "t": 23,
+     "t": 5169,
      "date": "2022-05-09",
      "base": "2024-08-05_MCM00001099",
      "meeting_title": "Medford Historical Commission 05-09-22",
-     "title": "69 Jerome Street Preferably Preserved Hearing",
-     "label": "M03#1"
+     "title": "CPA Projects and Survey Updates",
+     "label": "M03#10"
+    },
+    {
+     "video_id": "MCM00001103",
+     "t": 4418,
+     "date": "2022-08-08",
+     "base": "2024-08-06_MCM00001103",
+     "meeting_title": "Medford Historical Commission 08-08-22",
+     "title": "CPA and Survey Project Updates",
+     "label": "M07#10"
+    },
+    {
+     "video_id": "MCM00001112",
+     "t": 3086,
+     "date": "2023-01-09",
+     "base": "2024-08-06_MCM00001112",
+     "meeting_title": "Medford Historical Commission 01-09-23",
+     "title": "Fieldstone Wall and Pomp's Wall Project",
+     "label": "M16#6"
+    },
+    {
+     "video_id": "MCM00001107",
+     "t": 3109,
+     "date": "2023-02-13",
+     "base": "2024-08-06_MCM00001107",
+     "meeting_title": "Medford Historical Commission 02-13-23",
+     "title": "CPA Projects and Thomas Brooks Park Updates",
+     "label": "M20#7"
+    },
+    {
+     "video_id": "MCM00001109",
+     "t": 2681,
+     "date": "2023-07-10",
+     "base": "2024-08-06_MCM00001109",
+     "meeting_title": "Medford Historical Commission 07-10-23",
+     "title": "CPA Projects and Cemetery Restoration Updates",
+     "label": "M32#7"
+    },
+    {
+     "video_id": "MCM00001115",
+     "t": 1096,
+     "date": "2023-11-13",
+     "base": "2024-08-06_MCM00001115",
+     "meeting_title": "Medford Historical Commission 11-13-23",
+     "title": "Thomas Brooks Park Archaeological Cap",
+     "label": "M40#3"
+    },
+    {
+     "video_id": "MCM00001123",
+     "t": 970,
+     "date": "2024-01-08",
+     "base": "2024-08-06_MCM00001123",
+     "meeting_title": "Medford Historical Commission 01-08-24",
+     "title": "Thomas Brooks Park Preservation Design",
+     "label": "M42#3"
+    },
+    {
+     "video_id": "MCM00001122",
+     "t": 40,
+     "date": "2024-03-11",
+     "base": "2024-08-06_MCM00001122",
+     "meeting_title": "Medford Historical Commission 03-11-24",
+     "title": "Thomas Brooks Park Master Plan Concepts",
+     "label": "M44#1"
+    },
+    {
+     "video_id": "MCM00001628",
+     "t": 0,
+     "date": "2024-10-22",
+     "base": "2024-12-05_MCM00001628",
+     "meeting_title": "Medford Historical Commission - Thomas Brooks Park Update 10-22-24",
+     "title": "Master Plan and Phase One Overview",
+     "label": "M53#1"
+    },
+    {
+     "video_id": "MCM00001628",
+     "t": 797,
+     "date": "2024-10-22",
+     "base": "2024-12-05_MCM00001628",
+     "meeting_title": "Medford Historical Commission - Thomas Brooks Park Update 10-22-24",
+     "title": "Phase Three History Walk Concept Design",
+     "label": "M53#2"
+    },
+    {
+     "video_id": "MCM00001628",
+     "t": 1938,
+     "date": "2024-10-22",
+     "base": "2024-12-05_MCM00001628",
+     "meeting_title": "Medford Historical Commission - Thomas Brooks Park Update 10-22-24",
+     "title": "Phase Two Construction Update",
+     "label": "M53#3"
+    },
+    {
+     "video_id": "MCM00001614",
+     "t": 2098,
+     "date": "2024-11-18",
+     "base": "2024-12-04_MCM00001614",
+     "meeting_title": "Medford Historical Commission 11-18-24",
+     "title": "Brooks Estate Update",
+     "label": "M54#7"
+    },
+    {
+     "video_id": "MCM00001705",
+     "t": 4714,
+     "date": "2025-01-13",
+     "base": "2025-01-17_MCM00001705",
+     "meeting_title": "Medford Historical Commission 01-13-25",
+     "title": "CPA Archaeology and Neighborhood Surveys",
+     "label": "M57#8"
+    },
+    {
+     "video_id": "CAS00002174",
+     "t": 3094,
+     "date": "2025-06-09",
+     "base": "2025-07-23_CAS00002174",
+     "meeting_title": "Historical Commission 06/09/25",
+     "title": "Brooks Estate Update",
+     "label": "M59#10"
+    },
+    {
+     "video_id": "CAS00002262",
+     "t": 1833,
+     "date": "2025-11-10",
+     "base": "2025-11-17_CAS00002262",
+     "meeting_title": "Historical Commission 11/10/25",
+     "title": "Brooks Estate Archaeological Survey Funding",
+     "label": "M67#6"
+    },
+    {
+     "video_id": "CAS00002323",
+     "t": 2630,
+     "date": "2026-02-10",
+     "base": "2026-02-11_CAS00002323",
+     "meeting_title": "Historical Commission 2/10/26",
+     "title": "Project and Business Updates",
+     "label": "M69#6"
+    },
+    {
+     "video_id": "CAS00002425",
+     "t": 1909,
+     "date": "2026-05-12",
+     "base": "2026-05-12_CAS00002425",
+     "meeting_title": "Historical Commission 05/12/26",
+     "title": "Project Updates",
+     "label": "M74#3"
+    },
+    {
+     "video_id": "CAS00002452",
+     "t": 2529,
+     "date": "2026-06-09",
+     "base": "2026-06-10_CAS00002452",
+     "meeting_title": "Historical Commission 06/09/26",
+     "title": "Preservation Projects and Section 106 Updates",
+     "label": "M76#6"
+    },
+    {
+     "video_id": "CAS00002452",
+     "t": 3329,
+     "date": "2026-06-09",
+     "base": "2026-06-10_CAS00002452",
+     "meeting_title": "Historical Commission 06/09/26",
+     "title": "Brooks Estate Parking Lot",
+     "label": "M76#8"
+    },
+    {
+     "video_id": "CAS00002481",
+     "t": 150,
+     "date": "2026-07-13",
+     "base": "2026-07-14_CAS00002481",
+     "meeting_title": "Historical Commission 07/13/26",
+     "title": "Medford Brooks Estate Land Trust Appointment",
+     "label": "M79#1"
+    },
+    {
+     "video_id": "CAS00002501",
+     "t": 821,
+     "date": "2026-08-10",
+     "base": "2026-08-12_CAS00002501",
+     "meeting_title": "Historical Commission 08/10/26",
+     "title": "Surveys and Cemetery Restoration",
+     "label": "M80#5"
+    },
+    {
+     "video_id": "CAS00002523",
+     "t": 3658,
+     "date": "2026-09-14",
+     "base": "2026-09-15_CAS00002523",
+     "meeting_title": "Historical Commission 09/14/26",
+     "title": "Brooks Estate Neighborhood Survey",
+     "label": "M81#13"
+    }
+   ]
+  },
+  {
+   "name": "Cross Street Cemetery and local burial grounds",
+   "status": "ongoing",
+   "summary": "Beginning in 2023, the Historical Commission pursued restoration and archaeological investigation of Cross Street Cemetery and its relocated headstones at Oak Grove Cemetery. Consultant assessments estimated repair costs for relocated stones, while exploratory trenching at the former Cross Street Cemetery site uncovered artifacts and human remains, leading to multi-year state coordination and bidding to remove the City Hall upper parking lot for grave exhumation. The commission funded preliminary headstone fieldwork and a pilot restoration of veteran headstones, pursued Community Preservation Act funding for stone cleaning, wall repairs, and front gates, and monitored ongoing headstone discoveries and ground-penetrating radar bidding into late 2026. The commission also addressed other burial grounds, recommending Oak Grove Cemetery buildings for National Register eligibility review, supporting stormwater assessments at Oak Grove, and requesting archaeological monitoring for flagpole excavation at the Salem Street Burying Ground.",
+   "citations": [
+    {
+     "video_id": "MCM00001113",
+     "t": 2,
+     "date": "2023-09-11",
+     "base": "2024-08-06_MCM00001113",
+     "meeting_title": "Medford Historical Commission 09-11-23",
+     "title": "Cross Street Cemetery and Thomas Brooks Park",
+     "label": "M36#1"
+    },
+    {
+     "video_id": "MCM00001117",
+     "t": 2180,
+     "date": "2023-12-18",
+     "base": "2024-08-06_MCM00001117",
+     "meeting_title": "Medford Historical Commission 12-18-23",
+     "title": "National Register eligibility recommendations",
+     "label": "M41#3"
+    },
+    {
+     "video_id": "MCM00001122",
+     "t": 4182,
+     "date": "2024-03-11",
+     "base": "2024-08-06_MCM00001122",
+     "meeting_title": "Medford Historical Commission 03-11-24",
+     "title": "Cross Street Cemetery Funding",
+     "label": "M44#3"
+    },
+    {
+     "video_id": "MCM00001119",
+     "t": 3146,
+     "date": "2024-06-10",
+     "base": "2024-08-06_MCM00001119",
+     "meeting_title": "Medford Historical Commission 06-10-24",
+     "title": "National Register Updates",
+     "label": "M47#7"
+    },
+    {
+     "video_id": "MCM00001388",
+     "t": 3336,
+     "date": "2024-09-09",
+     "base": "2024-09-10_MCM00001388",
+     "meeting_title": "Medford Historical Commission 09-09-24",
+     "title": "Salem Street Burying Ground Flagpole Replacement",
+     "label": "M51#4"
+    },
+    {
+     "video_id": "MCM00001705",
+     "t": 2573,
+     "date": "2025-01-13",
+     "base": "2025-01-17_MCM00001705",
+     "meeting_title": "Medford Historical Commission 01-13-25",
+     "title": "Oak Grove Cemetery Headstone Assessment",
+     "label": "M57#5"
+    },
+    {
+     "video_id": "MCM00001705",
+     "t": 3079,
+     "date": "2025-01-13",
+     "base": "2025-01-17_MCM00001705",
+     "meeting_title": "Medford Historical Commission 01-13-25",
+     "title": "Cross Street Cemetery Site Archaeological Findings",
+     "label": "M57#6"
+    },
+    {
+     "video_id": "MCM00001731",
+     "t": 3633,
+     "date": "2025-02-10",
+     "base": "2025-02-11_MCM00001731",
+     "meeting_title": "Medford Historical Commission 02-10-25",
+     "title": "Cross Street Cemetery Monument Restoration",
+     "label": "M58#7"
+    },
+    {
+     "video_id": "MCM00001781",
+     "t": 3043,
+     "date": "2025-07-14",
+     "base": "2025-07-29_MCM00001781",
+     "meeting_title": "Medford Historical Commission 07-14-25",
+     "title": "Infrastructure and Cemetery Projects",
+     "label": "M60#4"
+    },
+    {
+     "video_id": "MCM00001795",
+     "t": 3553,
+     "date": "2025-08-11",
+     "base": "2025-08-12_MCM00001795",
+     "meeting_title": "Medford Historical Commission 08-11-25",
+     "title": "Cross Street Cemetery restoration application",
+     "label": "M61#8"
+    },
+    {
+     "video_id": "MCM00001806",
+     "t": 4624,
+     "date": "2025-09-08",
+     "base": "2025-09-09_MCM00001806",
+     "meeting_title": "Medford Historical Commission 09-08-25",
+     "title": "Cemetery Maintenance and Expansion",
+     "label": "M63#8"
+    },
+    {
+     "video_id": "CAS00002300",
+     "t": 2471,
+     "date": "2026-01-12",
+     "base": "2026-01-13_CAS00002300",
+     "meeting_title": "Historical Commission 1/12/26",
+     "title": "Cross Street Cemetery Exhumation and Restoration",
+     "label": "M68#10"
+    },
+    {
+     "video_id": "CAS00002425",
+     "t": 1909,
+     "date": "2026-05-12",
+     "base": "2026-05-12_CAS00002425",
+     "meeting_title": "Historical Commission 05/12/26",
+     "title": "Project Updates",
+     "label": "M74#3"
+    },
+    {
+     "video_id": "CAS00002452",
+     "t": 2529,
+     "date": "2026-06-09",
+     "base": "2026-06-10_CAS00002452",
+     "meeting_title": "Historical Commission 06/09/26",
+     "title": "Preservation Projects and Section 106 Updates",
+     "label": "M76#6"
+    },
+    {
+     "video_id": "CAS00002501",
+     "t": 821,
+     "date": "2026-08-10",
+     "base": "2026-08-12_CAS00002501",
+     "meeting_title": "Historical Commission 08/10/26",
+     "title": "Surveys and Cemetery Restoration",
+     "label": "M80#5"
+    },
+    {
+     "video_id": "CAS00002523",
+     "t": 3316,
+     "date": "2026-09-14",
+     "base": "2026-09-15_CAS00002523",
+     "meeting_title": "Historical Commission 09/14/26",
+     "title": "Cross Street Cemetery Restoration",
+     "label": "M81#12"
+    },
+    {
+     "video_id": "CAS00002568",
+     "t": 3932,
+     "date": "2026-10-19",
+     "base": "2026-10-21_CAS00002568",
+     "meeting_title": "Historical Commission 10/19/26",
+     "title": "Zoning Incentives and Cemetery Project Updates",
+     "label": "M84#7"
+    }
+   ]
+  },
+  {
+   "name": "Neighborhood historic surveys and inventory database",
+   "status": "ongoing",
+   "summary": "To document Medford's historic resources and inform demolition reviews, the Historical Commission consistently allocated funds for individual Massachusetts Historical Commission Form B inventory reports and partnered on grant-funded neighborhood surveys. Across the archive, the commission tracked survey projects across Winter Hill, the Brickyards, Fulton Heights, Bradley Hall Estates, Sagamore Vale, Hastings Heights, and the Brooks Estate, selecting Lawrence Estates as its next grant target area in October 2026. Grant administration faced municipal budget roll-over constraints, a temporary pause on new state applications, federal funding uncertainty, and delinquent Certified Local Government annual reports that the commission reconstructed and brought current by late 2025. In 2025, the commission also began developing a searchable digital database and local history wiki from existing inventory forms to make the survey records publicly accessible.",
+   "citations": [
+    {
+     "video_id": "MCM00001093",
+     "t": 1473,
+     "date": "2022-04-11",
+     "base": "2024-08-05_MCM00001093",
+     "meeting_title": "Medford Historical Commission 04-11-22",
+     "title": "Historical Survey Funding",
+     "label": "M01#4"
+    },
+    {
+     "video_id": "MCM00001099",
+     "t": 2600,
+     "date": "2022-05-09",
+     "base": "2024-08-05_MCM00001099",
+     "meeting_title": "Medford Historical Commission 05-09-22",
+     "title": "Form B Expenditures and 29 Summer Street Letter",
+     "label": "M03#7"
+    },
+    {
+     "video_id": "MCM00001103",
+     "t": 4418,
+     "date": "2022-08-08",
+     "base": "2024-08-06_MCM00001103",
+     "meeting_title": "Medford Historical Commission 08-08-22",
+     "title": "CPA and Survey Project Updates",
+     "label": "M07#10"
+    },
+    {
+     "video_id": "MCM00001112",
+     "t": 3726,
+     "date": "2023-01-09",
+     "base": "2024-08-06_MCM00001112",
+     "meeting_title": "Medford Historical Commission 01-09-23",
+     "title": "Historic Survey Projects and Budget Issues",
+     "label": "M16#7"
+    },
+    {
+     "video_id": "MCM00001107",
+     "t": 3439,
+     "date": "2023-02-13",
+     "base": "2024-08-06_MCM00001107",
+     "meeting_title": "Medford Historical Commission 02-13-23",
+     "title": "Historical Survey Projects Update",
+     "label": "M20#8"
+    },
+    {
+     "video_id": "MCM00001116",
+     "t": 3591,
+     "date": "2023-06-12",
+     "base": "2024-08-06_MCM00001116",
+     "meeting_title": "Medford Historical Commission 06-12-23",
+     "title": "Neighborhood Historical Surveys",
+     "label": "M31#9"
+    },
+    {
+     "video_id": "MCM00001109",
+     "t": 2494,
+     "date": "2023-07-10",
+     "base": "2024-08-06_MCM00001109",
+     "meeting_title": "Medford Historical Commission 07-10-23",
+     "title": "Winter Hill/Boynton Subdivision Survey Project",
+     "label": "M32#6"
+    },
+    {
+     "video_id": "MCM00001110",
+     "t": 1639,
+     "date": "2023-08-14",
+     "base": "2024-08-06_MCM00001110",
+     "meeting_title": "Medford Historical Commission 08-14-23",
+     "title": "Certified Local Government Annual Report",
+     "label": "M35#3"
+    },
+    {
+     "video_id": "MCM00001113",
+     "t": 392,
+     "date": "2023-09-11",
+     "base": "2024-08-06_MCM00001113",
+     "meeting_title": "Medford Historical Commission 09-11-23",
+     "title": "Certified Local Government (CLG) Reporting",
+     "label": "M36#4"
+    },
+    {
+     "video_id": "MCM00001121",
+     "t": 2494,
+     "date": "2024-02-12",
+     "base": "2024-08-06_MCM00001121",
+     "meeting_title": "Medford Historical Commission 02-12-24",
+     "title": "Old Business and Project Updates",
+     "label": "M43#7"
+    },
+    {
+     "video_id": "MCM00001120",
+     "t": 2534,
+     "date": "2024-07-08",
+     "base": "2024-08-06_MCM00001120",
+     "meeting_title": "Medford Historical Commission 07-08-24",
+     "title": "Fulton Heights Survey and Future Survey Planning",
+     "label": "M48#8"
+    },
+    {
+     "video_id": "MCM00001178",
+     "t": 3123,
+     "date": "2024-08-12",
+     "base": "2024-08-13_MCM00001178",
+     "meeting_title": "Medford Historical Commission 08-12-24",
+     "title": "Administrative Business and Form B Orders",
+     "label": "M49#8"
+    },
+    {
+     "video_id": "MCM00001586",
+     "t": 4011,
+     "date": "2024-10-07",
+     "base": "2024-10-09_MCM00001586",
+     "meeting_title": "Medford Historical Commission 10-07-24",
+     "title": "Survey Projects and Grant Applications",
+     "label": "M52#8"
+    },
+    {
+     "video_id": "CAS00002174",
+     "t": 2317,
+     "date": "2025-06-09",
+     "base": "2025-07-23_CAS00002174",
+     "meeting_title": "Historical Commission 06/09/25",
+     "title": "Old Business Updates",
+     "label": "M59#7"
+    },
+    {
+     "video_id": "MCM00001781",
+     "t": 5033,
+     "date": "2025-07-14",
+     "base": "2025-07-29_MCM00001781",
+     "meeting_title": "Medford Historical Commission 07-14-25",
+     "title": "CPC and Survey Updates",
+     "label": "M60#8"
+    },
+    {
+     "video_id": "MCM00001795",
+     "t": 2550,
+     "date": "2025-08-11",
+     "base": "2025-08-12_MCM00001795",
+     "meeting_title": "Medford Historical Commission 08-11-25",
+     "title": "Inventory database wiki project",
+     "label": "M61#5"
+    },
+    {
+     "video_id": "MCM00001806",
+     "t": 3544,
+     "date": "2025-09-08",
+     "base": "2025-09-09_MCM00001806",
+     "meeting_title": "Medford Historical Commission 09-08-25",
+     "title": "Wayfinding and Historic Resources Database",
+     "label": "M63#7"
+    },
+    {
+     "video_id": "CAS00002262",
+     "t": 2495,
+     "date": "2025-11-10",
+     "base": "2025-11-17_CAS00002262",
+     "meeting_title": "Historical Commission 11/10/25",
+     "title": "Certified Local Government Paperwork and Annual Report",
+     "label": "M67#7"
+    },
+    {
+     "video_id": "CAS00002300",
+     "t": 3005,
+     "date": "2026-01-12",
+     "base": "2026-01-13_CAS00002300",
+     "meeting_title": "Historical Commission 1/12/26",
+     "title": "Neighborhood Surveys",
+     "label": "M68#11"
+    },
+    {
+     "video_id": "CAS00002452",
+     "t": 2529,
+     "date": "2026-06-09",
+     "base": "2026-06-10_CAS00002452",
+     "meeting_title": "Historical Commission 06/09/26",
+     "title": "Preservation Projects and Section 106 Updates",
+     "label": "M76#6"
+    },
+    {
+     "video_id": "CAS00002523",
+     "t": 3658,
+     "date": "2026-09-14",
+     "base": "2026-09-15_CAS00002523",
+     "meeting_title": "Historical Commission 09/14/26",
+     "title": "Brooks Estate Neighborhood Survey",
+     "label": "M81#13"
+    },
+    {
+     "video_id": "CAS00002568",
+     "t": 3438,
+     "date": "2026-10-19",
+     "base": "2026-10-21_CAS00002568",
+     "meeting_title": "Historical Commission 10/19/26",
+     "title": "Survey and Planning Grant Priority Area",
+     "label": "M84#6"
+    }
+   ]
+  },
+  {
+   "name": "Zoning reform, state legislation, and preservation planning",
+   "status": "ongoing",
+   "summary": "Both commissions increasingly engaged in zoning and legislative advocacy to protect historic buildings outside existing districts. In 2022, the Historical Commission noted that expanded master plan responsibilities required a dedicated city preservation planner, and in 2025 it sought stakeholder status on proposed Salem Street corridor up-zoning affecting pre-1900 structures before establishing a subcommittee to comment on citywide zoning reforms. Later in 2025, both commissions pursued a joint citywide preservation plan and formally opposed state housing legislation (House/Senate Bill 993) over concerns it would curtail local historic district demolition authority. Throughout 2026, both commissions weighed in on Medford Square rezoning—which introduced dimensional waivers in exchange for design review while shifting historic district interest toward an institutional district—and reviewed Boston Avenue zoning proposals submitted to the City Council.",
+   "citations": [
+    {
+     "video_id": "MCM00001095",
+     "t": 1378,
+     "date": "2022-10-17",
+     "base": "2024-08-05_MCM00001095",
+     "meeting_title": "Medford Historical Commission 10-17-22",
+     "title": "Comprehensive Master Plan and Preservation Scope",
+     "label": "M12#5"
+    },
+    {
+     "video_id": "MCM00001731",
+     "t": 5098,
+     "date": "2025-02-10",
+     "base": "2025-02-11_MCM00001731",
+     "meeting_title": "Medford Historical Commission 02-10-25",
+     "title": "Salem Street Corridor Rezoning Discussion",
+     "label": "M58#9"
+    },
+    {
+     "video_id": "MCM00001781",
+     "t": 3188,
+     "date": "2025-07-14",
+     "base": "2025-07-29_MCM00001781",
+     "meeting_title": "Medford Historical Commission 07-14-25",
+     "title": "Legislative and Zoning Discussion",
+     "label": "M60#5"
+    },
+    {
+     "video_id": "MCM00001795",
+     "t": 843,
+     "date": "2025-08-11",
+     "base": "2025-08-12_MCM00001795",
+     "meeting_title": "Medford Historical Commission 08-11-25",
+     "title": "Zoning reform and citywide preservation planning",
+     "label": "M61#3"
+    },
+    {
+     "video_id": "MCM00001798",
+     "t": 742,
+     "date": "2025-08-14",
+     "base": "2025-08-18_MCM00001798",
+     "meeting_title": "Medford Historic District Commission 08/14/25",
+     "title": "Joint Meeting for Citywide Preservation Plan",
+     "label": "M62#3"
+    },
+    {
+     "video_id": "MCM00001798",
+     "t": 1211,
+     "date": "2025-08-14",
+     "base": "2025-08-18_MCM00001798",
+     "meeting_title": "Medford Historic District Commission 08/14/25",
+     "title": "Review of Senate Bill S993",
+     "label": "M62#4"
+    },
+    {
+     "video_id": "MCM00001810",
+     "t": 3102,
+     "date": "2025-09-11",
+     "base": "2025-09-17_MCM00001810",
+     "meeting_title": "Medford Historic District Commission 09-11-25.mp 4",
+     "title": "Legislative Letter Opposing S.993",
+     "label": "M64#2"
+    },
+    {
+     "video_id": "CAS00002300",
+     "t": 1303,
+     "date": "2026-01-12",
+     "base": "2026-01-13_CAS00002300",
+     "meeting_title": "Historical Commission 1/12/26",
+     "title": "Medford Square Zoning",
+     "label": "M68#6"
+    },
+    {
+     "video_id": "CAS00002368",
+     "t": 18,
+     "date": "2026-02-12",
+     "base": "2026-04-03_CAS00002368",
+     "meeting_title": "Historic District Commission 02/12/26",
+     "title": "Medford Square Rezoning Discussion",
+     "label": "M70#1"
+    },
+    {
+     "video_id": "CAS00002407",
+     "t": 1545,
+     "date": "2026-04-09",
+     "base": "2026-05-04_CAS00002407",
+     "meeting_title": "Historic District Commission 04/09/26",
+     "title": "Medford Square rezoning update",
+     "label": "M72#2"
+    },
+    {
+     "video_id": "CAS00002425",
+     "t": 8,
+     "date": "2026-05-12",
+     "base": "2026-05-12_CAS00002425",
+     "meeting_title": "Historical Commission 05/12/26",
+     "title": "Medford Square Zoning Discussion",
+     "label": "M74#1"
+    },
+    {
+     "video_id": "CAS00002452",
+     "t": 232,
+     "date": "2026-06-09",
+     "base": "2026-06-10_CAS00002452",
+     "meeting_title": "Historical Commission 06/09/26",
+     "title": "Boston Avenue Zoning Discussion",
+     "label": "M76#2"
+    },
+    {
+     "video_id": "CAS00002481",
+     "t": 2369,
+     "date": "2026-07-13",
+     "base": "2026-07-14_CAS00002481",
+     "meeting_title": "Historical Commission 07/13/26",
+     "title": "Zoning Update",
+     "label": "M79#3"
+    },
+    {
+     "video_id": "CAS00002523",
+     "t": 3179,
+     "date": "2026-09-14",
+     "base": "2026-09-15_CAS00002523",
+     "meeting_title": "Historical Commission 09/14/26",
+     "title": "Boston Avenue Zoning Update",
+     "label": "M81#10"
+    },
+    {
+     "video_id": "CAS00002568",
+     "t": 3932,
+     "date": "2026-10-19",
+     "base": "2026-10-21_CAS00002568",
+     "meeting_title": "Historical Commission 10/19/26",
+     "title": "Zoning Incentives and Cemetery Project Updates",
+     "label": "M84#7"
+    }
+   ]
+  },
+  {
+   "name": "Site plan, Section 106, and CPA project reviews",
+   "status": "ongoing",
+   "summary": "Beyond demolition delays, the Historical Commission conducted advisory site plan reviews, federal Section 106 preservation consultations, and historical significance determinations for Community Preservation Act grant applications. On site plans, the commission submitted comments on projects ranging from the Saltonstall building and Mystic Avenue developments to the proposed Tufts University Aquatic Center, where commission feedback prompted architectural revisions to the building's exterior. Under Section 106, the commission advocated for archaeological monitoring and documentation at the Walkling Court redevelopment, recommended routing the South Medford Connector Path along the Mystic River rather than Route 16, and worked to document the 1970 Medford High School building. For CPA funding, the commission certified the historical significance of Shiloh Baptist Church, Medford City Hall, and the Hegner Center, while advising the Unitarian Universalist Church, Light Guard Armory, and Isaac Hall House on restoration planning.",
+   "citations": [
+    {
+     "video_id": "MCM00001102",
+     "t": 4234,
+     "date": "2022-09-12",
+     "base": "2024-08-06_MCM00001102",
+     "meeting_title": "Medford Historical Commission 09-12-22",
+     "title": "Historical Significance for CPA Application: Shiloh Baptist Church (1 Holton Street)",
+     "label": "M09#8"
+    },
+    {
+     "video_id": "MCM00001095",
+     "t": 769,
+     "date": "2022-10-17",
+     "base": "2024-08-05_MCM00001095",
+     "meeting_title": "Medford Historical Commission 10-17-22",
+     "title": "Site Plan Review: 121 Riverside Avenue (Saltonstall Building)",
+     "label": "M12#4"
+    },
+    {
+     "video_id": "MCM00001116",
+     "t": 626,
+     "date": "2023-06-12",
+     "base": "2024-08-06_MCM00001116",
+     "meeting_title": "Medford Historical Commission 06-12-23",
+     "title": "Walkling Court Redevelopment",
+     "label": "M31#4"
+    },
+    {
+     "video_id": "MCM00001109",
+     "t": 749,
+     "date": "2023-07-10",
+     "base": "2024-08-06_MCM00001109",
+     "meeting_title": "Medford Historical Commission 07-10-23",
+     "title": "243 Mystic Avenue Proposed Development District Review",
+     "label": "M32#3"
+    },
+    {
+     "video_id": "MCM00001110",
+     "t": 344,
+     "date": "2023-08-14",
+     "base": "2024-08-06_MCM00001110",
+     "meeting_title": "Medford Historical Commission 08-14-23",
+     "title": "Walkling Court MHC Form A Review",
+     "label": "M35#2"
+    },
+    {
+     "video_id": "MCM00001121",
+     "t": 1447,
+     "date": "2024-02-12",
+     "base": "2024-08-06_MCM00001121",
+     "meeting_title": "Medford Historical Commission 02-12-24",
+     "title": "Walkling Court Section 106 Review",
+     "label": "M43#4"
+    },
+    {
+     "video_id": "MCM00001119",
+     "t": 3146,
+     "date": "2024-06-10",
+     "base": "2024-08-06_MCM00001119",
+     "meeting_title": "Medford Historical Commission 06-10-24",
+     "title": "National Register Updates",
+     "label": "M47#7"
+    },
+    {
+     "video_id": "MCM00001119",
+     "t": 3314,
+     "date": "2024-06-10",
+     "base": "2024-08-06_MCM00001119",
+     "meeting_title": "Medford Historical Commission 06-10-24",
+     "title": "Shiloh Baptist Church Preservation Restriction",
+     "label": "M47#8"
+    },
+    {
+     "video_id": "MCM00001120",
+     "t": 63,
+     "date": "2024-07-08",
+     "base": "2024-08-06_MCM00001120",
+     "meeting_title": "Medford Historical Commission 07-08-24",
+     "title": "Wackling Court Demolition Review",
+     "label": "M48#2"
+    },
+    {
+     "video_id": "MCM00001120",
+     "t": 834,
+     "date": "2024-07-08",
+     "base": "2024-08-06_MCM00001120",
+     "meeting_title": "Medford Historical Commission 07-08-24",
+     "title": "Unitarian Universalist Church CPA Application",
+     "label": "M48#4"
+    },
+    {
+     "video_id": "MCM00001178",
+     "t": 2248,
+     "date": "2024-08-12",
+     "base": "2024-08-13_MCM00001178",
+     "meeting_title": "Medford Historical Commission 08-12-24",
+     "title": "Hegner Center / Ralph L. Kendall Fieldhouse",
+     "label": "M49#6"
+    },
+    {
+     "video_id": "MCM00001586",
+     "t": 1485,
+     "date": "2024-10-07",
+     "base": "2024-10-09_MCM00001586",
+     "meeting_title": "Medford Historical Commission 10-07-24",
+     "title": "City Hall CPA Project Determination of Significance",
+     "label": "M52#2"
+    },
+    {
+     "video_id": "MCM00001795",
+     "t": 3005,
+     "date": "2025-08-11",
+     "base": "2025-08-12_MCM00001795",
+     "meeting_title": "Medford Historical Commission 08-11-25",
+     "title": "92 High Street Armory restoration",
+     "label": "M61#7"
+    },
+    {
+     "video_id": "CAS00002340",
+     "t": 1495,
+     "date": "2026-03-09",
+     "base": "2026-03-10_CAS00002340",
+     "meeting_title": "Historical Commission 03/09/26",
+     "title": "Section 106 Review & Site Plan Reviews",
+     "label": "M71#4"
+    },
+    {
+     "video_id": "CAS00002379",
+     "t": 17,
+     "date": "2026-04-13",
+     "base": "2026-04-15_CAS00002379",
+     "meeting_title": "Historical Commission 04/13/26",
+     "title": "South Medford Connector Path Section 106 Review",
+     "label": "M73#1"
+    },
+    {
+     "video_id": "CAS00002379",
+     "t": 903,
+     "date": "2026-04-13",
+     "base": "2026-04-15_CAS00002379",
+     "meeting_title": "Historical Commission 04/13/26",
+     "title": "Tufts Aquatic Center Site Plan Review",
+     "label": "M73#4"
+    },
+    {
+     "video_id": "CAS00002379",
+     "t": 1951,
+     "date": "2026-04-13",
+     "base": "2026-04-15_CAS00002379",
+     "meeting_title": "Historical Commission 04/13/26",
+     "title": "Medford High School Section 106 Review",
+     "label": "M73#7"
+    },
+    {
+     "video_id": "CAS00002425",
+     "t": 2781,
+     "date": "2026-05-12",
+     "base": "2026-05-12_CAS00002425",
+     "meeting_title": "Historical Commission 05/12/26",
+     "title": "Tufts Swimming Pool Design Revisions",
+     "label": "M74#5"
+    },
+    {
+     "video_id": "CAS00002481",
+     "t": 479,
+     "date": "2026-07-13",
+     "base": "2026-07-14_CAS00002481",
+     "meeting_title": "Historical Commission 07/13/26",
+     "title": "South Medford Connector Section 106 Review",
+     "label": "M79#2"
+    },
+    {
+     "video_id": "CAS00002523",
+     "t": 3257,
+     "date": "2026-09-14",
+     "base": "2026-09-15_CAS00002523",
+     "meeting_title": "Historical Commission 09/14/26",
+     "title": "Medford High School Survey",
+     "label": "M81#11"
+    },
+    {
+     "video_id": "CAS00002597",
+     "t": 2521,
+     "date": "2026-11-09",
+     "base": "2026-11-12_CAS00002597",
+     "meeting_title": "Historical Commission 11/09/26",
+     "title": "Isaac Hall House Project Update",
+     "label": "M85#4"
+    },
+    {
+     "video_id": "CAS00002597",
+     "t": 4035,
+     "date": "2026-11-09",
+     "base": "2026-11-12_CAS00002597",
+     "meeting_title": "Historical Commission 11/09/26",
+     "title": "Project Updates, Minutes, and Recognition of Jennifer Keenan",
+     "label": "M85#6"
+    }
+   ]
+  }
+ ],
+ "periods": [
+  {
+   "period": "2022-2023 term",
+   "narrative": "During the 2022–2023 term, the Historical Commission focused on demolition delay hearings, Thomas Brooks Park archaeological digs and Pomp's Wall restoration, neighborhood historic surveys, and enforcement coordination with the Building Commissioner, while working to address delinquent Certified Local Government reporting. Meanwhile, the Historic District Commission deferred a proposed Forest Street district, hired consultant Chris Skelly, adopted citywide Historic District Design Guidelines, and advanced the preliminary report and outreach for the proposed South Street Historic District.",
+   "citations": [
+    {
+     "video_id": "MCM00001093",
+     "t": 3743,
+     "date": "2022-04-11",
+     "base": "2024-08-05_MCM00001093",
+     "meeting_title": "Medford Historical Commission 04-11-22",
+     "title": "Thomas Brooks Park Archeological Dig",
+     "label": "M01#7"
+    },
+    {
+     "video_id": "MCM00001286",
+     "t": 586,
+     "date": "2022-04-14",
+     "base": "2024-08-22_MCM00001286",
+     "meeting_title": "Medford Historic District Commission 04-14-22",
+     "title": "Forest Street Historic District Proposal",
+     "label": "M02#2"
+    },
+    {
+     "video_id": "MCM00001305",
+     "t": 4222,
+     "date": "2022-05-12",
+     "base": "2024-08-22_MCM00001305",
+     "meeting_title": "Medford Historic District Commission 05-12-22",
+     "title": "Consultant Engagement for Local Historic District Strategy",
+     "label": "M04#6"
     },
     {
      "video_id": "MCM00001101",
-     "t": 41,
+     "t": 4972,
      "date": "2022-07-11",
      "base": "2024-08-06_MCM00001101",
      "meeting_title": "Medford Historical Commission 07-11-22",
-     "title": "20 Otis Street Carriage House Preferably Preserved Hearing",
-     "label": "M06#1"
+     "title": "69 Jerome Street Demolition Delay Lift",
+     "label": "M06#8"
     },
     {
-     "video_id": "MCM00001289",
-     "t": 1,
-     "date": "2022-10-13",
-     "base": "2024-08-22_MCM00001289",
-     "meeting_title": "Medford Historic District Commission 10-13-22",
-     "title": "South Street Local Historic District Proposal",
-     "label": "M11#1"
-    },
-    {
-     "video_id": "MCM00001293",
-     "t": 2674,
-     "date": "2023-01-12",
-     "base": "2024-08-22_MCM00001293",
-     "meeting_title": "Medford Historic District Commission 01-12-23",
-     "title": "Engagement of Preservation Consultant",
-     "label": "M17#4"
+     "video_id": "MCM00001112",
+     "t": 3086,
+     "date": "2023-01-09",
+     "base": "2024-08-06_MCM00001112",
+     "meeting_title": "Medford Historical Commission 01-09-23",
+     "title": "Fieldstone Wall and Pomp's Wall Project",
+     "label": "M16#6"
     },
     {
      "video_id": "MCM00001297",
@@ -834,13 +1642,40 @@
      "label": "M23#6"
     },
     {
+     "video_id": "MCM00001105",
+     "t": 4465,
+     "date": "2023-05-08",
+     "base": "2024-08-06_MCM00001105",
+     "meeting_title": "Medford Historical Commission 05-08-23",
+     "title": "Discussion on Ordinance Enforcement with Building Commissioner",
+     "label": "M26#6"
+    },
+    {
      "video_id": "MCM00001116",
-     "t": 626,
+     "t": 3591,
      "date": "2023-06-12",
      "base": "2024-08-06_MCM00001116",
      "meeting_title": "Medford Historical Commission 06-12-23",
-     "title": "Walkling Court Redevelopment",
-     "label": "M31#4"
+     "title": "Neighborhood Historical Surveys",
+     "label": "M31#9"
+    },
+    {
+     "video_id": "MCM00001291",
+     "t": 151,
+     "date": "2023-07-13",
+     "base": "2024-08-22_MCM00001291",
+     "meeting_title": "Medford Historic District Commission 07-13-23",
+     "title": "Approval of Preliminary Report",
+     "label": "M33#1"
+    },
+    {
+     "video_id": "MCM00001110",
+     "t": 1639,
+     "date": "2023-08-14",
+     "base": "2024-08-06_MCM00001110",
+     "meeting_title": "Medford Historical Commission 08-14-23",
+     "title": "Certified Local Government Annual Report",
+     "label": "M35#3"
     },
     {
      "video_id": "MCM00001117",
@@ -855,52 +1690,52 @@
   },
   {
    "period": "2024-2025 term",
-   "narrative": "Preservation work centered on completing the South Street Historic District, advancing Thomas Brooks Park master planning, and conducting archaeological investigations at the former Cross Street Cemetery. The commissions also handled steady demolition reviews, initiated citywide survey updates, and examined preservation incentives amid city zoning updates and proposed state legislation.",
+   "narrative": "In the 2024–2025 term, the Historical Commission advanced the Thomas Brooks Park master plan and Cross Street Cemetery archaeological investigations, streamlined minor outbuilding reviews, initiated a searchable inventory database, and engaged on zoning reform alongside Walkling Court and Community Preservation Act reviews. The Historic District Commission finalized the South Street Historic District map, elected new officers after chair Christopher Bader retired, coordinated with the Historical Commission on citywide preservation planning and opposition to Senate Bill S.993, and initiated a single-property district for 44 Bradley Road.",
    "citations": [
     {
-     "video_id": "MCM00001123",
-     "t": 970,
-     "date": "2024-01-08",
-     "base": "2024-08-06_MCM00001123",
-     "meeting_title": "Medford Historical Commission 01-08-24",
-     "title": "Thomas Brooks Park Preservation Design",
-     "label": "M42#3"
+     "video_id": "MCM00001122",
+     "t": 40,
+     "date": "2024-03-11",
+     "base": "2024-08-06_MCM00001122",
+     "meeting_title": "Medford Historical Commission 03-11-24",
+     "title": "Thomas Brooks Park Master Plan Concepts",
+     "label": "M44#1"
     },
     {
-     "video_id": "MCM00001121",
-     "t": 1923,
-     "date": "2024-02-12",
-     "base": "2024-08-06_MCM00001121",
-     "meeting_title": "Medford Historical Commission 02-12-24",
-     "title": "South Street Local Historic District",
-     "label": "M43#5"
+     "video_id": "MCM00001120",
+     "t": 63,
+     "date": "2024-07-08",
+     "base": "2024-08-06_MCM00001120",
+     "meeting_title": "Medford Historical Commission 07-08-24",
+     "title": "Wackling Court Demolition Review",
+     "label": "M48#2"
     },
     {
      "video_id": "MCM00001586",
-     "t": 3523,
+     "t": 1485,
      "date": "2024-10-07",
      "base": "2024-10-09_MCM00001586",
      "meeting_title": "Medford Historical Commission 10-07-24",
-     "title": "Cross Street Cemetery Archaeological Project",
-     "label": "M52#6"
+     "title": "City Hall CPA Project Determination of Significance",
+     "label": "M52#2"
     },
     {
      "video_id": "MCM00001628",
-     "t": 0,
+     "t": 797,
      "date": "2024-10-22",
      "base": "2024-12-05_MCM00001628",
      "meeting_title": "Medford Historical Commission - Thomas Brooks Park Update 10-22-24",
-     "title": "Master Plan and Phase One Overview",
-     "label": "M53#1"
+     "title": "Phase Three History Walk Concept Design",
+     "label": "M53#2"
     },
     {
      "video_id": "MCM00001696",
-     "t": 155,
+     "t": 527,
      "date": "2024-12-12",
      "base": "2025-01-03_MCM00001696",
      "meeting_title": "Medford Historic District Commission 12-12-24",
-     "title": "South Street Historic District Status",
-     "label": "M56#2"
+     "title": "Election of Officers",
+     "label": "M56#4"
     },
     {
      "video_id": "MCM00001705",
@@ -912,13 +1747,49 @@
      "label": "M57#6"
     },
     {
+     "video_id": "MCM00001731",
+     "t": 5098,
+     "date": "2025-02-10",
+     "base": "2025-02-11_MCM00001731",
+     "meeting_title": "Medford Historical Commission 02-10-25",
+     "title": "Salem Street Corridor Rezoning Discussion",
+     "label": "M58#9"
+    },
+    {
+     "video_id": "CAS00002174",
+     "t": 2317,
+     "date": "2025-06-09",
+     "base": "2025-07-23_CAS00002174",
+     "meeting_title": "Historical Commission 06/09/25",
+     "title": "Old Business Updates",
+     "label": "M59#7"
+    },
+    {
+     "video_id": "MCM00001781",
+     "t": 3370,
+     "date": "2025-07-14",
+     "base": "2025-07-29_MCM00001781",
+     "meeting_title": "Medford Historical Commission 07-14-25",
+     "title": "Preservation Ordinance Policy Changes",
+     "label": "M60#6"
+    },
+    {
+     "video_id": "MCM00001795",
+     "t": 2550,
+     "date": "2025-08-11",
+     "base": "2025-08-12_MCM00001795",
+     "meeting_title": "Medford Historical Commission 08-11-25",
+     "title": "Inventory database wiki project",
+     "label": "M61#5"
+    },
+    {
      "video_id": "MCM00001798",
-     "t": 1211,
+     "t": 742,
      "date": "2025-08-14",
      "base": "2025-08-18_MCM00001798",
      "meeting_title": "Medford Historic District Commission 08/14/25",
-     "title": "Review of Senate Bill S993",
-     "label": "M61#4"
+     "title": "Joint Meeting for Citywide Preservation Plan",
+     "label": "M62#3"
     },
     {
      "video_id": "MCM00001810",
@@ -927,22 +1798,31 @@
      "base": "2025-09-17_MCM00001810",
      "meeting_title": "Medford Historic District Commission 09-11-25.mp 4",
      "title": "44 Bradley Road Single Property Historic District",
-     "label": "M63#1"
+     "label": "M64#1"
+    },
+    {
+     "video_id": "MCM00001810",
+     "t": 3102,
+     "date": "2025-09-11",
+     "base": "2025-09-17_MCM00001810",
+     "meeting_title": "Medford Historic District Commission 09-11-25.mp 4",
+     "title": "Legislative Letter Opposing S.993",
+     "label": "M64#2"
     }
    ]
   },
   {
    "period": "2026-2027 term",
-   "narrative": "The body focused on integrating historic preservation incentives into the Medford Square and Boston Avenue rezoning plans and advancing Cross Street Cemetery headstone restoration and grave exhumations. Commissioners also processed demolition delays for properties including 36 Mystic Street and 141 Grant Avenue and reviewed certificates of appropriateness for new construction in local districts.",
+   "narrative": "During the 2026–2027 term, the Historical Commission reviewed historic preservation incentives in Medford Square and Boston Avenue zoning, evaluated Section 106 reviews for Medford High School and the South Medford Connector Path, continued Brooks Estate and Cross Street Cemetery restoration work, and adjudicated demolition cases including 36 Mystic Street and 141 Grant Avenue. The Historic District Commission held educational sessions on insurance and PVC millwork, approved certificates of appropriateness including an accessory dwelling unit carriage house, advanced the 44 Bradley Avenue single-home district to a preliminary public meeting, and began updating its design guidelines and planning South Street district signage.",
    "citations": [
     {
      "video_id": "CAS00002300",
-     "t": 1303,
+     "t": 2471,
      "date": "2026-01-12",
      "base": "2026-01-13_CAS00002300",
      "meeting_title": "Historical Commission 1/12/26",
-     "title": "Medford Square Zoning",
-     "label": "M65#6"
+     "title": "Cross Street Cemetery Exhumation and Restoration",
+     "label": "M68#10"
     },
     {
      "video_id": "CAS00002323",
@@ -951,16 +1831,25 @@
      "base": "2026-02-11_CAS00002323",
      "meeting_title": "Historical Commission 2/10/26",
      "title": "36 Mystic Street Demolition Delay Hearing",
-     "label": "M66#1"
+     "label": "M69#1"
     },
     {
-     "video_id": "CAS00002340",
-     "t": 2054,
-     "date": "2026-03-09",
-     "base": "2026-03-10_CAS00002340",
-     "meeting_title": "Historical Commission 03/09/26",
-     "title": "Properties Under Demolition Delay",
-     "label": "M68#6"
+     "video_id": "CAS00002379",
+     "t": 17,
+     "date": "2026-04-13",
+     "base": "2026-04-15_CAS00002379",
+     "meeting_title": "Historical Commission 04/13/26",
+     "title": "South Medford Connector Path Section 106 Review",
+     "label": "M73#1"
+    },
+    {
+     "video_id": "CAS00002379",
+     "t": 1951,
+     "date": "2026-04-13",
+     "base": "2026-04-15_CAS00002379",
+     "meeting_title": "Historical Commission 04/13/26",
+     "title": "Medford High School Section 106 Review",
+     "label": "M73#7"
     },
     {
      "video_id": "CAS00002425",
@@ -969,7 +1858,16 @@
      "base": "2026-05-12_CAS00002425",
      "meeting_title": "Historical Commission 05/12/26",
      "title": "Medford Square Zoning Discussion",
-     "label": "M71#1"
+     "label": "M74#1"
+    },
+    {
+     "video_id": "CAS00002429",
+     "t": 13,
+     "date": "2026-05-14",
+     "base": "2026-05-15_CAS00002429",
+     "meeting_title": "Historic District Commission 05/14/26",
+     "title": "Presentation on Insurance Challenges for Historic Properties",
+     "label": "M75#1"
     },
     {
      "video_id": "CAS00002479",
@@ -978,7 +1876,16 @@
      "base": "2026-07-10_CAS00002479",
      "meeting_title": "Historic District Commission 07/09/26",
      "title": "Certificate of Appropriateness for 21-20 (21 Pro Ev)",
-     "label": "M75#1"
+     "label": "M78#1"
+    },
+    {
+     "video_id": "CAS00002501",
+     "t": 821,
+     "date": "2026-08-10",
+     "base": "2026-08-12_CAS00002501",
+     "meeting_title": "Historical Commission 08/10/26",
+     "title": "Surveys and Cemetery Restoration",
+     "label": "M80#5"
     },
     {
      "video_id": "CAS00002523",
@@ -987,16 +1894,16 @@
      "base": "2026-09-15_CAS00002523",
      "meeting_title": "Historical Commission 09/14/26",
      "title": "Boston Avenue Zoning Update",
-     "label": "M78#10"
+     "label": "M81#10"
     },
     {
-     "video_id": "CAS00002568",
-     "t": 3438,
-     "date": "2026-10-19",
-     "base": "2026-10-21_CAS00002568",
-     "meeting_title": "Historical Commission 10/19/26",
-     "title": "Survey and Planning Grant Priority Area",
-     "label": "M81#6"
+     "video_id": "CAS00002559",
+     "t": 46,
+     "date": "2026-10-08",
+     "base": "2026-10-09_CAS00002559",
+     "meeting_title": "Historic District Commission 10/08/26",
+     "title": "Presentation on PVC Millwork Applications",
+     "label": "M83#1"
     },
     {
      "video_id": "CAS00002597",
@@ -1005,26 +1912,62 @@
      "base": "2026-11-12_CAS00002597",
      "meeting_title": "Historical Commission 11/09/26",
      "title": "141 Grant Avenue Public Hearing",
-     "label": "M82#1"
+     "label": "M85#1"
+    },
+    {
+     "video_id": "CAS00002612",
+     "t": 31,
+     "date": "2026-11-19",
+     "base": "2026-11-23_CAS00002612",
+     "meeting_title": "Historic District Commission 11/19/26",
+     "title": "Certificate of Appropriateness: 36 Grandview Ave",
+     "label": "M86#1"
+    },
+    {
+     "video_id": "CAS00002612",
+     "t": 3536,
+     "date": "2026-11-19",
+     "base": "2026-11-23_CAS00002612",
+     "meeting_title": "Historic District Commission 11/19/26",
+     "title": "Meeting Minutes and Guidelines Discussion",
+     "label": "M86#4"
+    },
+    {
+     "video_id": "CAS00002635",
+     "t": 32,
+     "date": "2026-12-10",
+     "base": "2026-12-11_CAS00002635",
+     "meeting_title": "Historic District Commission 12/10/26",
+     "title": "Proposed 44 Bradley Historic District",
+     "label": "M87#1"
+    },
+    {
+     "video_id": "CAS00002635",
+     "t": 1028,
+     "date": "2026-12-10",
+     "base": "2026-12-11_CAS00002635",
+     "meeting_title": "Historic District Commission 12/10/26",
+     "title": "South Street Historic District Signage",
+     "label": "M87#2"
     }
    ]
   }
  ],
- "dropped": 1,
+ "dropped": 0,
  "coverage": {
-  "citations": 103,
-  "meetings_cited": 53,
-  "of_meetings": 82,
-  "max_share": 0.049,
-  "even_share": 0.0122,
-  "concentration_ratio": 4.02,
-  "most_cited": "MCM00001705",
+  "citations": 207,
+  "meetings_cited": 71,
+  "of_meetings": 87,
+  "max_share": 0.039,
+  "even_share": 0.0115,
+  "concentration_ratio": 3.39,
+  "most_cited": "MCM00001781",
   "periods_covered": 3,
   "of_periods": 3
  },
  "usage": {
-  "input_tokens": 31917,
-  "output_tokens": 2393,
-  "model_version": "gemini-3.8-flash"
+  "input_tokens": 33849,
+  "output_tokens": 4543,
+  "model_version": "gemini-4-hydrogen"
  }
 }
