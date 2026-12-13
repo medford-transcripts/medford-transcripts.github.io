@@ -5,7 +5,7 @@
  "model": "gemini-3.8-flash",
  "model_requested": "gemini",
  "transcript_sha": "24d99bb5788c38c0",
- "subject": "",
+ "subject": "Interview with Wrestling Promoter Sheldon Goldberg",
  "overview": "Host Stevie B interviewed wrestling promoter and author Sheldon Goldberg about his career in theater and professional wrestling. Goldberg discussed founding New England Championship Wrestling, shared anecdotes about legendary wrestling figures, and detailed his trilogy of wrestling fiction novels.",
  "items": [
   {
@@ -41,5 +41,6 @@
   "input_tokens": 27163,
   "output_tokens": 329,
   "model_version": "gemini-3.8-flash"
- }
+ },
+ "subject_source": "summary"
 }
