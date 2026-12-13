@@ -1,27 +1,30 @@
 {
  "video_id": "CAS00002158",
  "provider": "gemini",
- "generated_at": "2026-12-13T05:05:35Z",
+ "generated_at": "2026-12-13T06:06:51Z",
  "model": "gemini-4-hydrogen",
  "model_requested": "gemini",
- "transcript_sha": "6131d523c99bd21a",
+ "transcript_sha": "590853b0ba766802",
  "subject": "",
- "overview": "The Commission for Persons with Disabilities deferred approval of past meeting minutes, heard city accessibility and grant updates from DEI Director Frances Nwajei, and held a debrief on the recent Disability Fair. Members also reviewed upcoming Pride and Juneteenth city events.",
+ "overview": "The Commission for Persons with Disabilities heard updates on a municipal accessibility grant application, City Hall and McGlynn School compliance work, and potential commissioner stipends, and held a debrief of its recent Disability Fair. Due to absences, the Commission deferred approval of its April and May meeting minutes to the June meeting.",
  "items": [
   {
-   "title": "Approval of Meeting Minutes",
-   "t": 339,
-   "summary": "Deferred approval of the April and May meeting minutes to the June meeting due to commissioner absences.",
+   "title": "Introductions and Approval of Minutes",
+   "t": 1,
+   "summary": "Commissioners and guests introduced themselves, and the Commission deferred approval of the April and May meeting minutes to the June meeting due to member absences.",
    "speakers": [
     "Frances Nwajei",
     "Susan Bibbins",
-    "Joe Casey"
+    "Joe Casey",
+    "Nicholas Karinge",
+    "Anthony Andreottola",
+    "Kate Ryan"
    ]
   },
   {
-   "title": "Commissioner Stipends Update",
-   "t": 441,
-   "summary": "Frances Nwajei reported that her budget testimony requesting commissioner stipends received support and that the mayor is working on implementing them for the next fiscal year.",
+   "title": "Commissioner Stipend Request",
+   "t": 446,
+   "summary": "Frances Nwajei reported that she requested a stipend for commissioners during her budget testimony and that the mayor is working on an amount expected to take effect in September.",
    "speakers": [
     "Frances Nwajei"
    ]
@@ -29,7 +32,7 @@
   {
    "title": "MOD Planning Grant and City Hall Bathrooms",
    "t": 537,
-   "summary": "Frances Nwajei announced plans to apply for a Mass Office on Disability planning grant with the Institute for Human Centered Design, and Joe Casey agreed to draft a commission letter of support. Nwajei also reported that redesigned plans for all City Hall bathrooms now meet full ADA compliance.",
+   "summary": "Nwajei announced plans to apply for a Massachusetts Office on Disability planning grant with the Institute for Human Centered Design to replace the city's 2004 self-evaluation and transition plan, and commissioners agreed to draft a letter of support. She also reported that redesigned City Hall bathroom plans will bring every bathroom into full compliance.",
    "speakers": [
     "Frances Nwajei",
     "Joe Casey",
@@ -38,63 +41,42 @@
    ]
   },
   {
-   "title": "McGlynn School Accessibility Updates",
+   "title": "McGlynn School Compliance and Commission Updates",
    "t": 1351,
-   "summary": "Frances Nwajei shared that work to level the McGlynn School entrance plaza will begin on June 18 and that a planned HVAC project will require bringing the school into full ADA compliance.",
+   "summary": "Nwajei reported that work to level the McGlynn School entrance plaza will begin June 18 and an upcoming HVAC project will require bringing the school into full compliance, while also urging earlier Commission involvement in city projects and floating a shorter Commission name for branding.",
    "speakers": [
     "Frances Nwajei",
     "Joe Casey",
     "Kate Ryan",
-    "Nicholas Karinge",
-    "Raffaello",
     "Susan Bibbins"
-   ]
-  },
-  {
-   "title": "Commission Name Discussion",
-   "t": 1638,
-   "summary": "Frances Nwajei briefly raised the possibility of shortening the commission's name for branding purposes before leaving the meeting.",
-   "speakers": [
-    "Frances Nwajei"
    ]
   },
   {
    "title": "Disability Fair Debrief",
-   "t": 1856,
-   "summary": "Led by Nicholas Karinge, participants evaluated the recent Disability Fair and offered suggestions for future events, including holding it annually, advertising earlier, adding accessible activities, and reconsidering the schedule.",
+   "t": 1841,
+   "summary": "Following Nwajei's departure, Nicholas Karinge led a debrief of the recent Disability Fair covering weather impacts, scheduling, advertising, activities, and speaker selection, with most participants favoring an annual event.",
    "speakers": [
     "Nicholas Karinge",
-    "Joe Casey",
     "Susan Bibbins",
+    "Joe Casey",
     "Kate Ryan",
-    "Raffaello",
     "Anthony Andreottola"
    ]
   },
   {
-   "title": "City Event Announcements",
+   "title": "Upcoming City Events and Public Comment",
    "t": 3610,
-   "summary": "Nicholas Karinge announced the Pride flag raising and festival on May 30 at 4:30 p.m. and the Juneteenth celebration on June 18 at 4:00 p.m. on the City Hall lawn.",
+   "summary": "Karinge announced the May 30 Pride festival and June 18 Juneteenth celebration at City Hall, a resident shared links to a Museum of Science and Perkins School for the Blind disability panel series, and the next meeting was scheduled for June 25.",
    "speakers": [
     "Nicholas Karinge",
-    "Raffaello",
     "Susan Bibbins"
-   ]
-  },
-  {
-   "title": "Public Comment and Next Meeting",
-   "t": 4023,
-   "summary": "Raffaello shared links to a Museum of Science and Perkins School for the Blind panel series on disability equity, and Nicholas Karinge confirmed the next commission meeting for June 25 at 5:30 p.m.",
-   "speakers": [
-    "Raffaello",
-    "Nicholas Karinge"
    ]
   }
  ],
  "dropped": 0,
  "usage": {
-  "input_tokens": 21486,
-  "output_tokens": 699,
+  "input_tokens": 21487,
+  "output_tokens": 618,
   "model_version": "gemini-4-hydrogen"
  }
 }
