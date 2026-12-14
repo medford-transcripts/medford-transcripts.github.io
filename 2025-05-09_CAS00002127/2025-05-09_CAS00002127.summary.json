@@ -1,0 +1,38 @@
+{
+ "video_id": "CAS00002127",
+ "provider": "gemini",
+ "generated_at": "2026-12-14T18:06:30Z",
+ "model": "gemini-3-flash-preview",
+ "model_requested": "gemini",
+ "transcript_sha": "a35d762b4aa123f8",
+ "subject": "Inaugural Youth Summit Debrief",
+ "overview": "Medford Health Matters reviewed the outcomes of the city's first Youth Summit and shared information regarding upcoming community disability and mental health events.",
+ "items": [
+  {
+   "title": "Youth Summit Debrief",
+   "t": 52,
+   "summary": "The committee reported that over 70 youth participated in the inaugural summit, which featured workshops on job preparation, financial management, and mental health. Members noted successful participation from local businesses conducting on-the-spot job applications and discussed plans to expand the event next year with Parks and Recreation.",
+   "speakers": [
+    "Catherine Dhingra",
+    "Noreen Melanson",
+    "Tobogo McKenna",
+    "Paulette Van der Kloot"
+   ]
+  },
+  {
+   "title": "Community Announcements",
+   "t": 413,
+   "summary": "Participants shared details for upcoming events including the Medford Disability Fair, Haitian Flag Day at the Andrews School, and the NAMI walk on the Boston Common.",
+   "speakers": [
+    "Catherine Dhingra",
+    "Noreen Melanson"
+   ]
+  }
+ ],
+ "dropped": 0,
+ "usage": {
+  "input_tokens": 3846,
+  "output_tokens": 280,
+  "model_version": "gemini-3-flash-preview"
+ }
+}
