@@ -5,7 +5,7 @@
  "model": "gemini-4-hydrogen",
  "model_requested": "gemini",
  "transcript_sha": "9aceac152f320467",
- "subject": "",
+ "subject": "Medford High School Spring Sports",
  "overview": "This episode of On the Sideline from Medford High School recapped recent records and upcoming schedules for six spring sports teams and featured an interview with track team captain Sasha.",
  "items": [
   {
@@ -31,5 +31,6 @@
   "input_tokens": 2054,
   "output_tokens": 204,
   "model_version": "gemini-4-hydrogen"
- }
+ },
+ "subject_source": "summary"
 }
