@@ -1,0 +1,35 @@
+{
+ "video_id": "CAS00002129",
+ "provider": "gemini",
+ "generated_at": "2026-12-14T05:06:22Z",
+ "model": "gemini-4-hydrogen",
+ "model_requested": "gemini",
+ "transcript_sha": "9aceac152f320467",
+ "subject": "",
+ "overview": "This episode of On the Sideline from Medford High School recapped recent records and upcoming schedules for six spring sports teams and featured an interview with track team captain Sasha.",
+ "items": [
+  {
+   "title": "Spring Sports Recap",
+   "t": 30,
+   "summary": "James Kloggish reviewed recent results and upcoming matchups for Medford High School baseball (1-2), girls tennis (2-0), boys tennis (1-1), volleyball (1-3), boys lacrosse (3-1), and girls lacrosse (6-0).",
+   "speakers": [
+    "James Kloggish"
+   ]
+  },
+  {
+   "title": "Track Team Captain Interview",
+   "t": 116,
+   "summary": "Track captain Sasha discussed competing at nationals with a relay team last year, aiming to run a 4x8 relay at the upcoming state meet, and enjoying team bus rides on meet days.",
+   "speakers": [
+    "James Kloggish",
+    "Sasha"
+   ]
+  }
+ ],
+ "dropped": 0,
+ "usage": {
+  "input_tokens": 2054,
+  "output_tokens": 204,
+  "model_version": "gemini-4-hydrogen"
+ }
+}
