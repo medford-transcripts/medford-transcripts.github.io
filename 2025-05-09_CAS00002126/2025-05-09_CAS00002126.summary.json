@@ -1,0 +1,69 @@
+{
+ "video_id": "CAS00002126",
+ "provider": "gemini",
+ "generated_at": "2026-12-14T19:06:54Z",
+ "model": "gemini-3.8-flash",
+ "model_requested": "gemini",
+ "transcript_sha": "074481f258cf34e4",
+ "subject": "",
+ "overview": "City planning staff, City Council leadership, and planning consultants presented proposed zoning updates for Medford Square, West Medford Square, and accessory dwelling units (ADUs), followed by a public question-and-answer session on implementation, dimensional standards, and upcoming hearings.",
+ "items": [
+  {
+   "title": "Welcome and Format Overview",
+   "t": 0,
+   "summary": "Planning Director Alicia Hunt introduced city officials and consultants and outlined the hybrid format for the informational session.",
+   "speakers": [
+    "Alicia Hunt"
+   ]
+  },
+  {
+   "title": "Presentation on Squares and ADU Zoning Proposals",
+   "t": 213,
+   "summary": "Consultant Paula Ramos Martinez presented proposed mixed-use zoning districts and heights for Medford Square and West Medford, daylight protection standards, and municipal updates required under Massachusetts accessory dwelling unit law.",
+   "speakers": [
+    "Paula Ramos Martinez",
+    "Emily Innes",
+    "Alicia Hunt"
+   ]
+  },
+  {
+   "title": "Demonstration of Interactive Zoning Tool",
+   "t": 2602,
+   "summary": "Consultant Jimmy Rocha and staff highlighted a public online GIS map allowing residents to inspect parcel-by-parcel existing conditions and proposed dimensional standards.",
+   "speakers": [
+    "Paula Ramos Martinez",
+    "Alicia Hunt",
+    "Jimmy Rocha"
+   ]
+  },
+  {
+   "title": "Public Q&A and Process Timeline",
+   "t": 2781,
+   "summary": "Residents questioned officials on parking regulations, building heights, basement conversions, private way infrastructure, and vacant storefronts, while Council leadership clarified the upcoming hearing schedule before the Community Development Board and City Council.",
+   "speakers": [
+    "Zac Bears",
+    "Alicia Hunt",
+    "Elizabeth Bayle",
+    "Haggerty",
+    "Kit Collins",
+    "Richard Orlando",
+    "Sheila Ehrens",
+    "William Navarre",
+    "Emily Innes",
+    "Sharon Wentworth",
+    "Roberta Cameron",
+    "Milva McDonald",
+    "Jimmy Rocha",
+    "Paula Ramos Martinez",
+    "Lauretta James",
+    "Rocco"
+   ]
+  }
+ ],
+ "dropped": 0,
+ "usage": {
+  "input_tokens": 44127,
+  "output_tokens": 503,
+  "model_version": "gemini-3.8-flash"
+ }
+}
