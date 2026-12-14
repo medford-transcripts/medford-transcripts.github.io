@@ -1,0 +1,42 @@
+{
+    "SPEAKER_00": {
+        "value": "Unidentified",
+        "source": "embedding_match",
+        "score": 0.8955110771685146,
+        "from": "MCM00001223_SPEAKER_05",
+        "at": "2026-12-14T20:08:02Z",
+        "previous": "SPEAKER_00"
+    },
+    "SPEAKER_01": {
+        "value": "Theresa Dupont",
+        "source": "embedding_match",
+        "score": 0.9458560759791115,
+        "from": "CAS00002429_SPEAKER_07",
+        "at": "2026-12-14T20:08:02Z",
+        "previous": "SPEAKER_01"
+    },
+    "SPEAKER_02": {
+        "value": "Peter Miller",
+        "source": "embedding_match",
+        "score": 0.9743980960359752,
+        "from": "CAS00002466_SPEAKER_00",
+        "at": "2026-12-14T20:08:02Z",
+        "previous": "SPEAKER_02"
+    },
+    "SPEAKER_03": {
+        "value": "Ryan Hayward",
+        "source": "embedding_match",
+        "score": 0.9233290117386707,
+        "from": "MCM00001105_SPEAKER_11",
+        "at": "2026-12-14T20:08:03Z",
+        "previous": "SPEAKER_03"
+    },
+    "SPEAKER_04": {
+        "value": "MCM00001828_SPEAKER_03",
+        "source": "embedding_match",
+        "score": 0.8892253764147303,
+        "from": "MCM00001810_SPEAKER_00",
+        "at": "2026-12-14T20:08:03Z",
+        "previous": "SPEAKER_04"
+    }
+}
