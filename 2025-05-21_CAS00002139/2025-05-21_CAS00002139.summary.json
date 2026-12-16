@@ -1,25 +1,25 @@
 {
  "video_id": "CAS00002139",
  "provider": "gemini",
- "generated_at": "2026-12-16T20:06:25Z",
- "model": "gemini-3.6-flash",
+ "generated_at": "2026-12-16T21:06:43Z",
+ "model": "gemini-4-hydrogen",
  "model_requested": "gemini",
- "transcript_sha": "0bee236117c301e6",
- "subject": "Tufts Institutional Zoning",
- "overview": "City staff and council leadership hosted a public focus group to gather community input on establishing an institutional zoning district for Tufts University. Participants discussed building height limits, neighborhood buffers, Dover Amendment constraints, and potential adaptations from Somerville's institutional zoning framework.",
+ "transcript_sha": "eb0ae6ec654726aa",
+ "subject": "Tufts University Institutional Zoning",
+ "overview": "City staff, Councilor Kit Collins, and residents held an initial focus group to gather community input before drafting a new Tufts Institutional Zoning District. No formal votes were taken, and staff targeted May 28 or June 11 to present a first draft to the Planning and Permitting Committee.",
  "items": [
   {
-   "title": "Presentation on Zoning Process and Current Tufts Area Zoning",
+   "title": "Rezoning Timeline and Tufts Campus Zoning Overview",
    "t": 0,
-   "summary": "Paula Ramos Martinez presented the city's comprehensive rezoning timeline and detailed current dimensional standards and zoning classifications surrounding Tufts University.",
+   "summary": "Paula Ramos Martinez outlined the city's comprehensive rezoning schedule and reviewed current zoning around Tufts University, noting that Apartment 2 and Commercial 1 districts allow structures up to 15 stories.",
    "speakers": [
     "Paula Ramos Martinez"
    ]
   },
   {
-   "title": "Public Comment on Institutional Boundaries, Heights, and Dover Amendment Constraints",
+   "title": "Public Comment and Q&A on Campus Boundaries and Heights",
    "t": 621,
-   "summary": "Residents voiced concerns regarding building heights, shadows, traffic, and setbacks along neighborhood borders, while staff explained the legal scope of the state's Dover Amendment and site plan review procedures.",
+   "summary": "Abutters urged lower height limits, hillside shadow protections, green buffers, site-level setback enforcement, and exclusion of the T station and Stearns Field from development, while one Q&A comment supported campus expansion. Alicia Hunt, Danielle Evans, and Kit Collins explained how Dover Amendment exemptions apply to nonprofit educational uses versus taxable Walnut Hill Properties and noted that legal counsel will join the next meeting.",
    "speakers": [
     "Kit Collins",
     "John",
@@ -32,36 +32,44 @@
     "Erica",
     "Jeremy Martin",
     "Daniel Murdock",
+    "Paula Ramos Martinez",
     "Marcela Rodriguez"
    ]
   },
   {
-   "title": "Review of Somerville's Institutional Zoning Model",
+   "title": "Somerville Tufts Special District Model",
    "t": 4897,
-   "summary": "Paula Ramos Martinez outlined Somerville's Tufts special district model—including stepped height bands, setback requirements, and parcel lot coverage caps—and demonstrated how a height-map approach could apply to Medford.",
+   "summary": "Paula Ramos Martinez summarized Somerville's Tufts Special District—which uses stepped height bands, measuring parcels, setbacks, and parking ratios—and showed an exploratory thought-experiment extending that height-map approach to Medford.",
    "speakers": [
-    "Paula Ramos Martinez",
+    "Paula Ramos Martinez"
+   ]
+  },
+  {
+   "title": "Feedback on the Somerville Height-Map Approach",
+   "t": 5525,
+   "summary": "Judith Weinstock and John cautioned that any height bands must account for Medford's north-facing hillside shadows, off-campus Tufts properties, and lower-density residential streets, while Kit Collins read related Q&A comments into the record.",
+   "speakers": [
     "Kit Collins",
     "Judith Weinstock",
     "John"
    ]
   },
   {
-   "title": "Next Steps and Schedule",
-   "t": 6072,
-   "summary": "Staff and committee leadership announced that Boston Avenue corridor zoning will be introduced on May 14, with initial drafts of the Tufts institutional zone targeted for late May or June.",
+   "title": "Mapping Tools and Upcoming Schedule",
+   "t": 5903,
+   "summary": "Alicia Hunt, Paula Ramos Martinez, and Kit Collins announced plans to post presentation slides, launch a GIS mapping tool, and map Tufts and Walnut Hill properties, with corridor zoning scheduled for May 14 and a draft Tufts zone targeted for May 28 or June 11.",
    "speakers": [
+    "Alicia Hunt",
     "Kit Collins",
     "Jeremy Martin",
-    "Alicia Hunt",
     "Paula Ramos Martinez"
    ]
   }
  ],
  "dropped": 0,
  "usage": {
-  "input_tokens": 33422,
-  "output_tokens": 537,
-  "model_version": "gemini-3.6-flash"
+  "input_tokens": 33485,
+  "output_tokens": 725,
+  "model_version": "gemini-4-hydrogen"
  }
 }
