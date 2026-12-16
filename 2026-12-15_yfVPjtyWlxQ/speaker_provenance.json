@@ -1,0 +1,26 @@
+{
+    "SPEAKER_00": {
+        "value": "John Petrella",
+        "source": "embedding_match",
+        "score": 0.9734715607968419,
+        "from": "_2Cz4ZglgzA_SPEAKER_02",
+        "at": "2026-12-16T03:49:07Z",
+        "previous": "SPEAKER_00"
+    },
+    "SPEAKER_01": {
+        "value": "Unidentified",
+        "source": "embedding_match",
+        "score": 0.8172574517432045,
+        "from": "CAS00002242_SPEAKER_00",
+        "at": "2026-12-16T03:49:07Z",
+        "previous": "SPEAKER_01"
+    },
+    "SPEAKER_02": {
+        "value": "CAS00002319_SPEAKER_05",
+        "source": "embedding_match",
+        "score": 0.8149225001876421,
+        "from": "CAS00002284_SPEAKER_01",
+        "at": "2026-12-16T03:49:07Z",
+        "previous": "SPEAKER_02"
+    }
+}
