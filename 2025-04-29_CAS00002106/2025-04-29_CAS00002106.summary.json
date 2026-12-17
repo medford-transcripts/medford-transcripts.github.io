@@ -5,7 +5,7 @@
  "model": "gemini-3.8-flash",
  "model_requested": "gemini",
  "transcript_sha": "d5feab985f1d4eee",
- "subject": "",
+ "subject": "Medford High Spring Sports Athlete Interviews",
  "overview": "Student hosts interviewed Medford High School spring sports athletes about their expectations and preparations across rowing, lacrosse, tennis, and volleyball.",
  "items": [
   {
@@ -52,5 +52,6 @@
   "input_tokens": 4909,
   "output_tokens": 391,
   "model_version": "gemini-3.8-flash"
- }
+ },
+ "subject_source": "summary"
 }

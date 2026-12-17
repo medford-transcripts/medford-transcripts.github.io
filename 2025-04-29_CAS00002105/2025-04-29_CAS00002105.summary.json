@@ -1,0 +1,45 @@
+{
+ "video_id": "CAS00002105",
+ "provider": "gemini",
+ "generated_at": "2026-12-17T11:09:01Z",
+ "model": "gemini-3.6-flash",
+ "model_requested": "gemini",
+ "transcript_sha": "7336a0d6eafa7b86",
+ "subject": "Munch Madness School Lunch Bracket",
+ "overview": "The hosts announced spring sports tryouts before evaluating a 'Munch Madness' bracket to determine the best school lunch at Medford High School. The chicken sandwich was selected as the overall winner.",
+ "items": [
+  {
+   "title": "Spring Sports Updates",
+   "t": 0,
+   "summary": "The hosts announced the start of spring sports tryouts and shared the season schedules.",
+   "speakers": [
+    "James Collier",
+    "Carlos Laredo"
+   ]
+  },
+  {
+   "title": "Student Lunch Survey",
+   "t": 83,
+   "summary": "The hosts presented survey responses from students choosing between paired high school lunch menu items.",
+   "speakers": [
+    "James Collier",
+    "Carlos Laredo"
+   ]
+  },
+  {
+   "title": "Munch Madness Bracket Evaluation",
+   "t": 186,
+   "summary": "Hosts Carlos Laredo and James Collier evaluated each lunch matchup in the bracket, ultimately naming the chicken sandwich as the best school lunch.",
+   "speakers": [
+    "Carlos Laredo",
+    "James Collier"
+   ]
+  }
+ ],
+ "dropped": 0,
+ "usage": {
+  "input_tokens": 6003,
+  "output_tokens": 209,
+  "model_version": "gemini-3.6-flash"
+ }
+}

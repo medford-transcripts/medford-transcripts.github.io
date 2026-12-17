@@ -5,7 +5,7 @@
  "model": "gemini-3.8-flash",
  "model_requested": "gemini",
  "transcript_sha": "fdd10e96f2c51c01",
- "subject": "",
+ "subject": "Medford High Winter and Spring Sports Broadcast",
  "overview": "Medford High students hosted a special edition of the athletics broadcast, reviewing the winter sports postseason and previewing spring sports through student-athlete interviews.",
  "items": [
   {
@@ -57,5 +57,6 @@
   "input_tokens": 2865,
   "output_tokens": 432,
   "model_version": "gemini-3.8-flash"
- }
+ },
+ "subject_source": "summary"
 }
