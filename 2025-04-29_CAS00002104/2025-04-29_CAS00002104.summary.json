@@ -1,0 +1,61 @@
+{
+ "video_id": "CAS00002104",
+ "provider": "gemini",
+ "generated_at": "2026-12-17T10:06:58Z",
+ "model": "gemini-3.8-flash",
+ "model_requested": "gemini",
+ "transcript_sha": "fdd10e96f2c51c01",
+ "subject": "",
+ "overview": "Medford High students hosted a special edition of the athletics broadcast, reviewing the winter sports postseason and previewing spring sports through student-athlete interviews.",
+ "items": [
+  {
+   "title": "Show Introduction",
+   "t": 0,
+   "summary": "Student hosts introduced the \"Women Edition\" of the show to cover Medford High athletics.",
+   "speakers": []
+  },
+  {
+   "title": "Winter Sports Recap",
+   "t": 103,
+   "summary": "Hosts recapped state tournament appearances by the boys' ice hockey and girls' basketball teams, noting hockey player Vincent Castro Jr. joining the 100-point club.",
+   "speakers": []
+  },
+  {
+   "title": "Tennis Season Preview",
+   "t": 134,
+   "summary": "A student tennis player discussed off-season preparation, skill development, and match play preferences ahead of the spring season.",
+   "speakers": []
+  },
+  {
+   "title": "Track and Field Interview",
+   "t": 205,
+   "summary": "Track runner Nora Burson shared her goals to qualify for nationals in relay events and discussed key seasonal meets.",
+   "speakers": [
+    "Nora Burson"
+   ]
+  },
+  {
+   "title": "Softball Season Preview",
+   "t": 257,
+   "summary": "Hannah Bloch interviewed catcher Jamie Anzalone regarding team chemistry, catching responsibilities, and game-day preparation.",
+   "speakers": [
+    "Hannah Bloch",
+    "Jamie Anzalone"
+   ]
+  },
+  {
+   "title": "Announcements and Sign-off",
+   "t": 312,
+   "summary": "Hosts reminded students to register for spring sports and concluded the episode.",
+   "speakers": [
+    "Laura Suarez Gomez"
+   ]
+  }
+ ],
+ "dropped": 0,
+ "usage": {
+  "input_tokens": 2865,
+  "output_tokens": 432,
+  "model_version": "gemini-3.8-flash"
+ }
+}

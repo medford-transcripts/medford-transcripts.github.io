@@ -1,0 +1,56 @@
+{
+ "video_id": "CAS00002106",
+ "provider": "gemini",
+ "generated_at": "2026-12-17T10:09:12Z",
+ "model": "gemini-3.8-flash",
+ "model_requested": "gemini",
+ "transcript_sha": "d5feab985f1d4eee",
+ "subject": "",
+ "overview": "Student hosts interviewed Medford High School spring sports athletes about their expectations and preparations across rowing, lacrosse, tennis, and volleyball.",
+ "items": [
+  {
+   "title": "Boys Varsity Rowing Interview",
+   "t": 44,
+   "summary": "Boys varsity rowing captain Matt Stricker discussed the significance of 2,000-meter ergometer testing for boat placement and the team's preparations to defend their state sculling title.",
+   "speakers": [
+    "Matt Stricker"
+   ]
+  },
+  {
+   "title": "Girls Lacrosse Interview",
+   "t": 207,
+   "summary": "Lacrosse player Becky discussed her 100th career point last season and the team's goal of securing ten wins to qualify for the state tournament.",
+   "speakers": [
+    "Becky"
+   ]
+  },
+  {
+   "title": "Girls Tennis Interview",
+   "t": 312,
+   "summary": "Tennis player Maria highlighted the arrival of roughly fifteen new players to the team and encouraged newcomers to try the sport.",
+   "speakers": [
+    "Maria"
+   ]
+  },
+  {
+   "title": "Boys Tennis Interview",
+   "t": 419,
+   "summary": "First-year tennis player Wesley discussed learning the fundamentals of the sport and anticipating an upcoming match against Malden.",
+   "speakers": [
+    "Wesley"
+   ]
+  },
+  {
+   "title": "Volleyball Interview",
+   "t": 468,
+   "summary": "The boys volleyball team captain described integrating incoming freshmen after losing seniors, navigating past coaching disruptions, and preparing for the home opener.",
+   "speakers": []
+  }
+ ],
+ "dropped": 0,
+ "usage": {
+  "input_tokens": 4909,
+  "output_tokens": 391,
+  "model_version": "gemini-3.8-flash"
+ }
+}
