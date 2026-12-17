@@ -1,22 +1,22 @@
 {
  "committee": "CC Zoning Board of Appeals",
  "provider": "gemini",
- "model": "gemini-3.6-flash",
+ "model": "gemini-3.8-flash",
  "model_requested": "gemini",
- "generated_at": "2026-11-22T19:07:15Z",
- "sources_sha": "36a226c8b13e34ee",
- "n_meetings": 76,
+ "generated_at": "2026-12-17T20:12:38Z",
+ "sources_sha": "03c8ea1777b0bd25",
+ "n_meetings": 81,
  "period_style": "term",
  "span": [
   "2022-04-21",
-  "2026-10-29"
+  "2026-12-03"
  ],
- "overview": "The Medford Zoning Board of Appeals is a public municipal body responsible for adjudicating petitions for dimensional variances, special permits, site plan reviews, administrative zoning appeals, and Chapter 40B comprehensive permit applications. Operating across 76 recorded meetings between April 2022 and October 2026, the board evaluates proposed residential expansions, commercial redevelopments, multi-family housing projects, and retail cannabis dispensaries. Throughout this period, the board conducted extensive peer-reviewed public hearings for major Chapter 40B housing developments while resolving local setback, lot area, and use variance requests. As of the most recent meeting in October 2026, the board evaluated protected accessory dwelling unit proposals under updated state guidelines, approved special permits and variances for residential alterations and demolitions, and extended relief for a long-standing mixed-use redevelopment.",
+ "overview": "The Medford Zoning Board of Appeals is the municipal body responsible for adjudicating petitions for variances, special permits, comprehensive permits under Massachusetts General Laws Chapter 40B, and administrative appeals of building commissioner determinations. Its work spans major multi-family and commercial developments, institutional and cannabis licensing, infrastructure and parking waivers, and residential dimensional alterations across the city. The archive covers 81 meetings from April 2022 through December 2026. At its most recent meeting, the board denied court-remanded architectural modifications for a residential project on Canal Street while approving site plan revisions for a 45-unit mixed-use development on Boston Avenue, a multi-story storage warehouse on Mystic Avenue, and multiple residential conversions.",
  "threads": [
   {
-   "name": "4000 Mystic Valley Parkway 40B Comprehensive Permit",
+   "name": "4000 Mystic Valley Parkway comprehensive permit",
    "status": "settled",
-   "summary": "In late 2022, the board reopened public hearings for a Chapter 40B comprehensive permit petition proposing a 350-unit residential development at 4000 Mystic Valley Parkway [M10#1]. Over numerous sessions in early 2023, the board and peer review consultants evaluated civil engineering, traffic impacts, site circulation, building massing, and fire safety protocols for wood-frame construction [M13#2, M16#1, M28#2]. In July 2023, the board formally approved the comprehensive permit, incorporating conditions for linkage fee waivers, fire safety occupancy plans, and public art [M32#1, M32#5, M32#7]. In October 2024, the board determined that subsequent design refinements to external access and rooftop amenities constituted insubstantial changes under 40B regulations [M59#2].",
+   "summary": "The board reopened hearings in late 2022 for an eight-story, 350-unit Chapter 40B comprehensive permit presented by MVP Mystic LLC, authorizing peer reviews across architecture, traffic, and civil engineering [M10#1, M10#3]. Through early 2023, the board conducted detailed reviews addressing wood-frame fire safety, bicycle parking, site circulation, and linkage fee exemptions [M13#3, M20#3, M28#5]. The board officially closed the public hearing in June 2023 and voted to approve the comprehensive permit with conditions in July 2023 [M31#3, M32#7]. In October 2024, the board determined that subsequent architectural and layout modifications to bike rooms and rooftop amenities were insubstantial changes under 40B regulations [M59#2].",
    "citations": [
     {
      "video_id": "MCM00000607",
@@ -28,22 +28,49 @@
      "label": "M10#1"
     },
     {
-     "video_id": "MCM00000634",
-     "t": 101,
-     "date": "2023-02-06",
-     "base": "2024-05-17_MCM00000634",
-     "meeting_title": "Medford Zoning Board of Appeals 02-06-23",
-     "title": "4000 Mystic Valley Parkway (40B-2022-01)",
-     "label": "M16#1"
+     "video_id": "MCM00000607",
+     "t": 7588,
+     "date": "2022-11-29",
+     "base": "2024-05-14_MCM00000607",
+     "meeting_title": "Medford Zoning Board of Appeals 11-29-22",
+     "title": "Authorization of Peer Reviews",
+     "label": "M10#3"
+    },
+    {
+     "video_id": "MCM00000633",
+     "t": 1189,
+     "date": "2023-01-09",
+     "base": "2024-05-17_MCM00000633",
+     "meeting_title": "Medford Zoning Board of Appeals 01-09-23",
+     "title": "Building Safety and Fire Protection Recommendations",
+     "label": "M13#3"
+    },
+    {
+     "video_id": "MCM00000620",
+     "t": 1247,
+     "date": "2023-03-27",
+     "base": "2024-05-14_MCM00000620",
+     "meeting_title": "Medford Zoning Board of Appeals 03-27-23",
+     "title": "Bicycle Storage and Parking Analysis",
+     "label": "M20#3"
     },
     {
      "video_id": "MCM00000616",
-     "t": 239,
+     "t": 6660,
      "date": "2023-05-24",
      "base": "2024-05-14_MCM00000616",
      "meeting_title": "Medford Zoning Board of Appeals 05-24-23",
-     "title": "Engineering Peer Review",
-     "label": "M28#2"
+     "title": "Linkage Fee Finding",
+     "label": "M28#5"
+    },
+    {
+     "video_id": "MCM00000612",
+     "t": 10463,
+     "date": "2023-06-12",
+     "base": "2024-05-14_MCM00000612",
+     "meeting_title": "Medford Zoning Board of Appeals 06-12-23",
+     "title": "Hearing Closure and Next Steps",
+     "label": "M31#3"
     },
     {
      "video_id": "MCM00000619",
@@ -66,9 +93,9 @@
    ]
   },
   {
-   "name": "970 Fellsway Chapter 40B Permit and Lot Split",
+   "name": "970 Fellsway comprehensive permit and site changes",
    "status": "settled",
-   "summary": "The board initiated comprehensive permit hearings for a 289-unit Chapter 40B housing development at 970 Fellsway in late 2023 [M37#2]. In early 2024, the applicant submitted revised alternative concept plans stepping down building heights near residential neighbors and increasing public green space [M40#1, M41#1]. Following comprehensive civil engineering and traffic peer reviews [M47#1, M51#2], the board approved the 40B comprehensive permit in May 2024 alongside a partial linkage fee waiver for off-site infrastructure improvements [M54#3]. In January 2025, the board granted a special permit to demolish a section of an adjacent commercial building to execute a lot split supporting the approved residential development [M61#2].",
+   "summary": "The board opened hearings in late 2023 on a 289-unit Chapter 40B comprehensive permit petition by The Davis Companies, engaging consultants for design, engineering, and traffic reviews [M37#2]. Over early 2024, the applicant submitted alternative designs that stepped down building heights near adjacent streets and reconfigured site circulation [M40#1, M41#1, M51#2]. After determining linkage ordinance applicability and public mitigation credits, the board approved the comprehensive permit in May 2024 [M53#2, M54#3]. In January 2025, the board granted a special permit to demolish a portion of an existing commercial building on the site to facilitate a lot split preserving the self-storage facility alongside the housing development [M61#2].",
    "citations": [
     {
      "video_id": "MCM00000610",
@@ -80,6 +107,15 @@
      "label": "M37#2"
     },
     {
+     "video_id": "MCM00000642",
+     "t": 1,
+     "date": "2024-01-30",
+     "base": "2024-05-17_MCM00000642",
+     "meeting_title": "Medford Zoning Board of Appeals 01-30-24",
+     "title": "Architectural Peer Review and Alternative Concept Plan",
+     "label": "M40#1"
+    },
+    {
      "video_id": "MCM00000643",
      "t": 82,
      "date": "2024-02-15",
@@ -89,13 +125,22 @@
      "label": "M41#1"
     },
     {
-     "video_id": "MCM00000649",
-     "t": 94,
-     "date": "2024-04-11",
-     "base": "2024-05-20_MCM00000649",
-     "meeting_title": "Medford Zoning Board of Appeals 04-11-24",
-     "title": "970 Fellsway (Case 40B-2023-01)",
-     "label": "M47#1"
+     "video_id": "MCM00000653",
+     "t": 109,
+     "date": "2024-05-09",
+     "base": "2024-05-20_MCM00000653",
+     "meeting_title": "Medford Zoning Board of Appeals 05-09-24",
+     "title": "970 Fellsway Civil Engineering Presentation",
+     "label": "M51#2"
+    },
+    {
+     "video_id": "MCM00000686",
+     "t": 2070,
+     "date": "2024-05-21",
+     "base": "2024-05-23_MCM00000686",
+     "meeting_title": "Medford Zoning Board Of Appeals 05-21-24",
+     "title": "Linkage Ordinance Applicability and Determination",
+     "label": "M53#2"
     },
     {
      "video_id": "MCM00000760",
@@ -118,9 +163,9 @@
    ]
   },
   {
-   "name": "590 Boston Avenue Mixed-Use Redevelopment",
+   "name": "590 Boston Avenue redevelopment",
    "status": "ongoing",
-   "summary": "In July 2022, the board granted a 12-month extension for a special permit and variance to replace a gas station at 590 Boston Avenue with a 40-unit mixed-use building [M04#1]. The board approved additional six-month extensions in January 2023 [M12#3] and January 2024 [M38#2]. In November 2023, the board approved plan modifications increasing the residential unit count to 45 and reconfiguring parking to an at-grade design [M36#2]. The board granted a further two-year extension for the variance and special permit in October 2026 [M76#2].",
+   "summary": "The board repeatedly considered relief and timeline extensions for the redevelopment of a former gas station and car wash site into a multi-family mixed-use development [M04#1, M12#3, M33#1]. In November 2023, the board approved modifications increasing the residential unit count from 40 to 45 and adjusting parking to an at-grade layout [M36#2]. The board granted further time extensions in 2024 and 2026 to keep the approvals active [M38#2, M80#2]. In December 2026, the board approved site plan modifications to shift the building footprint away from overhead utility lines, attaching conditions regarding public art, landscaping, and resident on-street parking permit ineligibility [M81#6].",
    "citations": [
     {
      "video_id": "MCM00000606",
@@ -139,6 +184,15 @@
      "meeting_title": "Medford Zoning Board of Appeals 01-05-23",
      "title": "590 Boston Avenue",
      "label": "M12#3"
+    },
+    {
+     "video_id": "MCM00000611",
+     "t": 275,
+     "date": "2023-07-13",
+     "base": "2024-05-14_MCM00000611",
+     "meeting_title": "Medford Zoning Board of Appeals 07-13-23",
+     "title": "590 Boston Avenue",
+     "label": "M33#1"
     },
     {
      "video_id": "MCM00000618",
@@ -165,14 +219,23 @@
      "base": "2026-11-02_CAS00002586",
      "meeting_title": "Zoning Board of Appeals 10/29/26",
      "title": "590 Boston Avenue",
-     "label": "M76#2"
+     "label": "M80#2"
+    },
+    {
+     "video_id": "CAS00002623",
+     "t": 12907,
+     "date": "2026-12-03",
+     "base": "2026-12-04_CAS00002623",
+     "meeting_title": "Zoning Board of Appeals 12/03/26",
+     "title": "590 Boston Avenue",
+     "label": "M81#6"
     }
    ]
   },
   {
-   "name": "Cannabis Dispensary and Delivery Special Permits",
-   "status": "settled",
-   "summary": "The board granted a special permit and site plan approval for Theory Wellness to open a retail dispensary at 162 Mystic Avenue in August 2022 [M05#5], later expanding the permit to include medical cannabis sales in February 2026 [M68#4]. In April 2023, the board approved a retail dispensary special permit for New England Organics at 114 Mystic Avenue [M22#2]. In May 2026, the board approved medical cannabis sales and manufacturing for Victory Gardens at 114 Mystic Avenue [M71#2], followed by approval of a cannabis delivery courier special permit at the location in July 2026 [M73#1].",
+   "name": "Cannabis business special permits",
+   "status": "ongoing",
+   "summary": "The board began adjudicating special permits for adult-use cannabis establishments under the municipal zoning framework in 2022, approving a retail dispensary and arts center for Theory Wellness at 162 Mystic Avenue [M05#5]. In April 2023, the board approved a retail dispensary permit for New England Organics LLC at 114 Mystic Avenue [M22#2]. Theory Wellness returned in February 2026 to secure a special permit adding medical cannabis sales at 162 Mystic Avenue [M72#4]. For 114 Mystic Avenue, the board approved special permits for medical sales and product manufacturing in May 2026, followed by approval of cannabis delivery services in July 2026 [M75#2, M77#1].",
    "citations": [
     {
      "video_id": "MCM00000603",
@@ -199,7 +262,7 @@
      "base": "2026-02-27_CAS00002333",
      "meeting_title": "Zoning Board of Appeals 02/26/26",
      "title": "162 Mystic Avenue",
-     "label": "M68#4"
+     "label": "M72#4"
     },
     {
      "video_id": "CAS00002445",
@@ -208,7 +271,7 @@
      "base": "2026-06-01_CAS00002445",
      "meeting_title": "Zoning Board of Appeals 05/28/26",
      "title": "114 Mystic Avenue: Cannabis Dispensary Special Permits",
-     "label": "M71#2"
+     "label": "M75#2"
     },
     {
      "video_id": "CAS00002495",
@@ -217,23 +280,66 @@
      "base": "2026-07-31_CAS00002495",
      "meeting_title": "Zoning Board of Appeals 07/30/26",
      "title": "Special Permit for Cannabis Delivery at 114 Mystic Avenue",
-     "label": "M73#1"
+     "label": "M77#1"
     }
    ]
   },
   {
-   "name": "Accessory Dwelling Unit (ADU) Relief under State Law",
-   "status": "settled",
-   "summary": "In July 2026, the board continued petitions for attic expansions to create accessory dwelling units at 1-3 Vassar Street and 12 Wellesley Street to seek municipal legal advice on newly enacted state ADU legislation [M73#3, M73#4]. The cases were continued through September 2026 while the board evaluated modified building scale and design requirements [M75#1]. In October 2026, the board ruled that variances were not required under state law for protected ADUs and issued site-specific findings and special permits allowing the dimensional relief for both properties [M76#3, M76#4].",
+   "name": "80 Canal Street reconstruction and litigation remand",
+   "status": "ongoing",
+   "summary": "The board dismissed an initial appeal for residential alterations at 80 Canal Street in February 2023 due to statutory filing deadlines [M17#4]. In August 2023, the board approved a special permit to reconstruct and expand a pre-existing nonconforming four-family home damaged by fire [M34#3]. Following a Land Court remand, the board reviewed the project again in December 2026 and voted to deny proposed architectural modifications, citing unstamped plans and concerns that roof decks functioned as unpermitted enclosed living space rather than a legal half-story [M81#2].",
+   "citations": [
+    {
+     "video_id": "MCM00000614",
+     "t": 3580,
+     "date": "2023-02-23",
+     "base": "2024-05-14_MCM00000614",
+     "meeting_title": "Medford Zoning Board of Appeals 02-23-23",
+     "title": "80 Canal Street Jurisdictional Dismissal",
+     "label": "M17#4"
+    },
+    {
+     "video_id": "MCM00000617",
+     "t": 4772,
+     "date": "2023-08-24",
+     "base": "2024-05-14_MCM00000617",
+     "meeting_title": "Medford Zoning Board of Appeals 08-24-23",
+     "title": "Special Permit Application for 80 Canal Street",
+     "label": "M34#3"
+    },
+    {
+     "video_id": "CAS00002623",
+     "t": 2787,
+     "date": "2026-12-03",
+     "base": "2026-12-04_CAS00002623",
+     "meeting_title": "Zoning Board of Appeals 12/03/26",
+     "title": "80 Canal Street Remand",
+     "label": "M81#2"
+    }
+   ]
+  },
+  {
+   "name": "Accessory Dwelling Units",
+   "status": "ongoing",
+   "summary": "Beginning in mid-2026, the board began evaluating petitions for accessory dwelling units (ADUs) in light of evolving state zoning regulations, approving a rear setback variance for an ADU addition at 621 Fulton Street [M77#6]. Companion applications for third-story ADUs at 1-3 Vassar Street and 12 Wellesley Street were continued across several meetings to seek legal guidance and allow the applicant to scale down designs [M77#3, M77#4, M78#1, M79#1, M79#2]. In October 2026, the board formally approved the dimensional relief and special permits for the protected ADUs at both Vassar Street and Wellesley Street [M80#3, M80#4].",
    "citations": [
     {
      "video_id": "CAS00002495",
-     "t": 2626,
+     "t": 6609,
      "date": "2026-07-30",
      "base": "2026-07-31_CAS00002495",
      "meeting_title": "Zoning Board of Appeals 07/30/26",
-     "title": "Attic Expansion and ADU Variance at 1-3 Vassar Street",
-     "label": "M73#3"
+     "title": "Setback Variances for ADU Addition at 621 Fulton Street",
+     "label": "M77#6"
+    },
+    {
+     "video_id": "CAS00002509",
+     "t": 85,
+     "date": "2026-08-27",
+     "base": "2026-08-28_CAS00002509",
+     "meeting_title": "Zoning Board of Appeals 08/27/26",
+     "title": "1-3 Vassar Street and 12-14 Wellesley Street",
+     "label": "M78#1"
     },
     {
      "video_id": "CAS00002540",
@@ -242,7 +348,16 @@
      "base": "2026-09-28_CAS00002540",
      "meeting_title": "Zoning Board of Appeals 09/24/26",
      "title": "1-3 Vassar Street",
-     "label": "M75#1"
+     "label": "M79#1"
+    },
+    {
+     "video_id": "CAS00002540",
+     "t": 5678,
+     "date": "2026-09-24",
+     "base": "2026-09-28_CAS00002540",
+     "meeting_title": "Zoning Board of Appeals 09/24/26",
+     "title": "12 Wellesley Street",
+     "label": "M79#2"
     },
     {
      "video_id": "CAS00002586",
@@ -251,7 +366,7 @@
      "base": "2026-11-02_CAS00002586",
      "meeting_title": "Zoning Board of Appeals 10/29/26",
      "title": "1-3 Vassar Street",
-     "label": "M76#3"
+     "label": "M80#3"
     },
     {
      "video_id": "CAS00002586",
@@ -260,41 +375,138 @@
      "base": "2026-11-02_CAS00002586",
      "meeting_title": "Zoning Board of Appeals 10/29/26",
      "title": "12 Wellesley Street",
-     "label": "M76#4"
+     "label": "M80#4"
     }
    ]
   },
   {
-   "name": "280 Mystic Avenue 40B Comprehensive Permit",
+   "name": "Administrative appeals of zoning enforcement",
    "status": "settled",
-   "summary": "The board opened hearings on a Chapter 40B comprehensive permit application for a proposed 378-unit residential development at 280 Mystic Avenue in April 2024, authorizing peer review consultants [M50#1]. In May 2024, the board voted to require peer review fee payments, citing a lack of responsiveness from the applicant [M54#2]. The applicant formally requested to withdraw the comprehensive permit petition in June 2024, which the board accepted without prejudice [M55#2].",
+   "summary": "In December 2022, the board overturned a classification by the building inspector for 54 South Street, determining that the project constituted single-family attached dwellings rather than a multiple-dwelling use [M11#2]. In March 2026, the board considered an appeal of a zoning violation for keeping domestic chickens at 33 Watson Street and upheld the citation when a motion to overturn failed to achieve a supermajority [M73#4]. In May 2026, the board reviewed an appeal concerning 91 Waterville Road and voted to uphold the building commissioner's notice of violation against operating a commercial gutter business in a residential zoning district [M74#2, M75#1].",
    "citations": [
     {
-     "video_id": "MCM00000652",
-     "t": 44,
-     "date": "2024-04-30",
-     "base": "2024-05-20_MCM00000652",
-     "meeting_title": "Medford Zoning Board of Appeals 04-30-24",
-     "title": "280 Mystic Avenue Comprehensive Permit (Case 40B-2024-01)",
-     "label": "M50#1"
+     "video_id": "MCM00000609",
+     "t": 180,
+     "date": "2022-12-01",
+     "base": "2024-05-14_MCM00000609",
+     "meeting_title": "Medford Zoning Board of Appeals 12-01-22",
+     "title": "54 South Street",
+     "label": "M11#2"
+    },
+    {
+     "video_id": "CAS00002360",
+     "t": 709,
+     "date": "2026-03-26",
+     "base": "2026-03-31_CAS00002360",
+     "meeting_title": "Zoning Board of Appeals 03/26/26",
+     "title": "Zoning Appeal – 33 Watson Street",
+     "label": "M73#4"
+    },
+    {
+     "video_id": "CAS00002406",
+     "t": 1606,
+     "date": "2026-04-30",
+     "base": "2026-05-04_CAS00002406",
+     "meeting_title": "Zoning Board of Appeals 04/30/26",
+     "title": "91 Waterville Road",
+     "label": "M74#2"
+    },
+    {
+     "video_id": "CAS00002445",
+     "t": 27,
+     "date": "2026-05-28",
+     "base": "2026-06-01_CAS00002445",
+     "meeting_title": "Zoning Board of Appeals 05/28/26",
+     "title": "91 Waterville Road: Administrative Appeal of Notice of Violation",
+     "label": "M75#1"
+    }
+   ]
+  },
+  {
+   "name": "Board governance and procedural modernization",
+   "status": "ongoing",
+   "summary": "The board experienced several leadership transitions, electing Mike Caldera as chair in March 2023, Jamie Thompson in April 2024, Mike Caldera again in February 2025, and Andre Leroux in March 2026 [M19#1, M49#1, M63#1, M73#1]. Members adjusted their operational rules, advancing regular meeting start times in 2023 and adopting modernized application procedures in May 2025 to streamline CitizenServe filings and replace permit refusal letters [M25#7, M65#3]. Across 2024 and 2025, the board and staff repeatedly evaluated administrative software and AI tools to address a recurring backlog of meeting minutes [M54#9, M62#3, M64#6, M65#3].",
+   "citations": [
+    {
+     "video_id": "MCM00000632",
+     "t": 146,
+     "date": "2023-03-13",
+     "base": "2024-05-17_MCM00000632",
+     "meeting_title": "Medford Zoning Board of Appeals 03-13-23",
+     "title": "Election of Chair",
+     "label": "M19#1"
+    },
+    {
+     "video_id": "MCM00000637",
+     "t": 9505,
+     "date": "2023-04-27",
+     "base": "2024-05-17_MCM00000637",
+     "meeting_title": "Medford Zoning Board of Appeals 04-27-23",
+     "title": "Administrative Updates and Rules of Order",
+     "label": "M25#7"
+    },
+    {
+     "video_id": "MCM00000651",
+     "t": 82,
+     "date": "2024-04-25",
+     "base": "2024-05-20_MCM00000651",
+     "meeting_title": "Medford Zoning Board of Appeals 04-25-24",
+     "title": "Election of Board Chair",
+     "label": "M49#1"
     },
     {
      "video_id": "MCM00000760",
-     "t": 231,
+     "t": 10487,
      "date": "2024-05-30",
      "base": "2024-05-31_MCM00000760",
      "meeting_title": "Medford Zoning Board Of Appeals 05-30-24",
-     "title": "278–282 Mystic Avenue comprehensive permit",
-     "label": "M54#2"
+     "title": "Administrative updates",
+     "label": "M54#9"
     },
     {
-     "video_id": "MCM00000913",
-     "t": 263,
-     "date": "2024-06-27",
-     "base": "2024-07-17_MCM00000913",
-     "meeting_title": "Medford Zoning Board Of Appeals 06-27-24",
-     "title": "280 Mystic Avenue",
-     "label": "M55#2"
+     "video_id": "MCM00001724",
+     "t": 1641,
+     "date": "2025-01-30",
+     "base": "2025-01-31_MCM00001724",
+     "meeting_title": "Medford Zoning Board Of Appeals 01-30-25",
+     "title": "Administrative Updates",
+     "label": "M62#3"
+    },
+    {
+     "video_id": "MCM00001757",
+     "t": 57,
+     "date": "2025-02-27",
+     "base": "2025-03-03_MCM00001757",
+     "meeting_title": "Medford Zoning Board Of Appeals 02-27-25",
+     "title": "Election of Board Chair",
+     "label": "M63#1"
+    },
+    {
+     "video_id": "CAS00002113",
+     "t": 6910,
+     "date": "2025-04-24",
+     "base": "2025-05-01_CAS00002113",
+     "meeting_title": "Zoning Board of Appeals 04/24/25",
+     "title": "Administrative Updates and Approval of Minutes",
+     "label": "M64#6"
+    },
+    {
+     "video_id": "CAS00002571",
+     "t": 6227,
+     "date": "2025-05-29",
+     "base": "2026-10-22_CAS00002571",
+     "meeting_title": "Zoning Board of Appeals 05/29/25",
+     "title": "Administrative Updates and Board Rules",
+     "label": "M65#3"
+    },
+    {
+     "video_id": "CAS00002360",
+     "t": 21,
+     "date": "2026-03-26",
+     "base": "2026-03-31_CAS00002360",
+     "meeting_title": "Zoning Board of Appeals 03/26/26",
+     "title": "Election of Board Chair",
+     "label": "M73#1"
     }
    ]
   }
@@ -302,7 +514,7 @@
  "periods": [
   {
    "period": "2022-2023 term",
-   "narrative": "The board reviewed major life science and Chapter 40B developments, established special permit procedures for retail cannabis dispensaries, and adjudicated numerous residential dimensional variance requests.",
+   "narrative": "The board reviewed zoning recodification materials and navigated extensive public hearings for the 350-unit Chapter 40B comprehensive permit at 4000 Mystic Valley Parkway while granting numerous residential and commercial variances.",
    "citations": [
     {
      "video_id": "MCM00000596",
@@ -314,13 +526,13 @@
      "label": "M03#4"
     },
     {
-     "video_id": "MCM00000603",
-     "t": 1372,
-     "date": "2022-08-25",
-     "base": "2024-05-14_MCM00000603",
-     "meeting_title": "Medford Zoning Board of Appeals 08-25-22",
-     "title": "162 Mystic Avenue (Case SP-2022-01)",
-     "label": "M05#5"
+     "video_id": "MCM00000605",
+     "t": 841,
+     "date": "2022-11-16",
+     "base": "2024-05-14_MCM00000605",
+     "meeting_title": "Medford Zoning Board of Appeals 11-16-22",
+     "title": "Recodification Purpose and Timeline",
+     "label": "M09#3"
     },
     {
      "video_id": "MCM00000607",
@@ -339,21 +551,30 @@
      "meeting_title": "Medford Zoning Board of Appeals 07-11-23",
      "title": "Final Decision and Permit Approval",
      "label": "M32#7"
+    },
+    {
+     "video_id": "MCM00000618",
+     "t": 373,
+     "date": "2023-11-02",
+     "base": "2024-05-14_MCM00000618",
+     "meeting_title": "Medford Zoning Board of Appeals 11-02-23",
+     "title": "590 Boston Avenue Amendments",
+     "label": "M36#2"
     }
    ]
   },
   {
    "period": "2024-2025 term",
-   "narrative": "The board conducted extensive peer reviews for large-scale Chapter 40B proposals on the Fellsway and Mystic Avenue, approved commercial auto dealership height modifications, and navigated board leadership transitions.",
+   "narrative": "Work was headlined by multi-session design and traffic hearings culminating in the approval of the 970 Fellsway 40B permit, alongside leadership changes and the formal overhaul of board application filing rules.",
    "citations": [
     {
-     "video_id": "MCM00000643",
-     "t": 82,
-     "date": "2024-02-15",
-     "base": "2024-05-17_MCM00000643",
-     "meeting_title": "Medford Zoning Board of Appeals 02-15-24",
-     "title": "970 Fellsway Comprehensive Permit (Case 40B-2023-01)",
-     "label": "M41#1"
+     "video_id": "MCM00000642",
+     "t": 1,
+     "date": "2024-01-30",
+     "base": "2024-05-17_MCM00000642",
+     "meeting_title": "Medford Zoning Board of Appeals 01-30-24",
+     "title": "Architectural Peer Review and Alternative Concept Plan",
+     "label": "M40#1"
     },
     {
      "video_id": "MCM00000651",
@@ -374,19 +595,28 @@
      "label": "M54#3"
     },
     {
-     "video_id": "MCM00000913",
-     "t": 263,
-     "date": "2024-06-27",
-     "base": "2024-07-17_MCM00000913",
-     "meeting_title": "Medford Zoning Board Of Appeals 06-27-24",
-     "title": "280 Mystic Avenue",
-     "label": "M55#2"
+     "video_id": "MCM00001757",
+     "t": 57,
+     "date": "2025-02-27",
+     "base": "2025-03-03_MCM00001757",
+     "meeting_title": "Medford Zoning Board Of Appeals 02-27-25",
+     "title": "Election of Board Chair",
+     "label": "M63#1"
+    },
+    {
+     "video_id": "CAS00002571",
+     "t": 6227,
+     "date": "2025-05-29",
+     "base": "2026-10-22_CAS00002571",
+     "meeting_title": "Zoning Board of Appeals 05/29/25",
+     "title": "Administrative Updates and Board Rules",
+     "label": "M65#3"
     }
    ]
   },
   {
    "period": "2026-2027 term",
-   "narrative": "The board ruled on administrative zoning violation appeals, authorized new medical cannabis and delivery services, and established local procedures for reviewing protected accessory dwelling units under state law.",
+   "narrative": "The board addressed enforcement appeals, expanded cannabis operations into medical and delivery services, adjudicated accessory dwelling unit petitions under updated state regulations, and resolved remanded court proceedings.",
    "citations": [
     {
      "video_id": "CAS00002333",
@@ -395,16 +625,16 @@
      "base": "2026-02-27_CAS00002333",
      "meeting_title": "Zoning Board of Appeals 02/26/26",
      "title": "162 Mystic Avenue",
-     "label": "M68#4"
+     "label": "M72#4"
     },
     {
      "video_id": "CAS00002360",
-     "t": 709,
+     "t": 21,
      "date": "2026-03-26",
      "base": "2026-03-31_CAS00002360",
      "meeting_title": "Zoning Board of Appeals 03/26/26",
-     "title": "Zoning Appeal – 33 Watson Street",
-     "label": "M69#4"
+     "title": "Election of Board Chair",
+     "label": "M73#1"
     },
     {
      "video_id": "CAS00002445",
@@ -413,7 +643,16 @@
      "base": "2026-06-01_CAS00002445",
      "meeting_title": "Zoning Board of Appeals 05/28/26",
      "title": "91 Waterville Road: Administrative Appeal of Notice of Violation",
-     "label": "M71#1"
+     "label": "M75#1"
+    },
+    {
+     "video_id": "CAS00002495",
+     "t": 376,
+     "date": "2026-07-30",
+     "base": "2026-07-31_CAS00002495",
+     "meeting_title": "Zoning Board of Appeals 07/30/26",
+     "title": "Special Permit for Cannabis Delivery at 114 Mystic Avenue",
+     "label": "M77#1"
     },
     {
      "video_id": "CAS00002586",
@@ -422,26 +661,35 @@
      "base": "2026-11-02_CAS00002586",
      "meeting_title": "Zoning Board of Appeals 10/29/26",
      "title": "1-3 Vassar Street",
-     "label": "M76#3"
+     "label": "M80#3"
+    },
+    {
+     "video_id": "CAS00002623",
+     "t": 2787,
+     "date": "2026-12-03",
+     "base": "2026-12-04_CAS00002623",
+     "meeting_title": "Zoning Board of Appeals 12/03/26",
+     "title": "80 Canal Street Remand",
+     "label": "M81#2"
     }
    ]
   }
  ],
- "dropped": 0,
+ "dropped": 1,
  "coverage": {
-  "citations": 39,
-  "meetings_cited": 26,
-  "of_meetings": 76,
-  "max_share": 0.103,
-  "even_share": 0.0132,
-  "concentration_ratio": 7.83,
+  "citations": 65,
+  "meetings_cited": 42,
+  "of_meetings": 81,
+  "max_share": 0.062,
+  "even_share": 0.0123,
+  "concentration_ratio": 5.02,
   "most_cited": "CAS00002586",
   "periods_covered": 3,
   "of_periods": 3
  },
  "usage": {
-  "input_tokens": 26576,
-  "output_tokens": 1899,
-  "model_version": "gemini-3.6-flash"
+  "input_tokens": 28464,
+  "output_tokens": 2545,
+  "model_version": "gemini-3.8-flash"
  }
 }
