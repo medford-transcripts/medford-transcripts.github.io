@@ -1,30 +1,49 @@
 {
  "video_id": "CAS00002162",
  "provider": "gemini",
- "generated_at": "2026-12-19T18:06:07Z",
+ "generated_at": "2026-12-19T19:08:55Z",
  "model": "gemini-3.8-flash",
  "model_requested": "gemini",
- "transcript_sha": "e98ffecf0a80ddfa",
+ "transcript_sha": "8a5c5a59d97a7be6",
  "subject": "",
- "overview": "The Medford Traffic Commission approved three handicap parking sign requests and an all-way stop sign petition on Bradbury Avenue. The commission tabled a permit parking request for Martin Street and denied a resident-only restriction petition for Spencer Road while referring it for a traffic study.",
+ "overview": "The Traffic Commission approved three residential handicap parking signs and an all-way stop sign at Bradbury Avenue and 3rd Street. The commission also tabled a permit parking petition on Martin Street for further neighborhood outreach, denied a resident-only traffic restriction on Spencer Road in favor of a traffic study, and discussed handling backlogged commercial parking proposals.",
  "items": [
   {
-   "title": "Handicap Parking Sign Requests",
+   "title": "2025-33: Handicap Parking Sign for 573 Riverside Avenue",
    "t": 63,
-   "summary": "The commission approved handicap parking sign petitions for 573 Riverside Avenue, 62 Metcalf Street, and 7 Sheridan Avenue.",
+   "summary": "Approved a designated on-street handicap parking space in front of 573 Riverside Avenue.",
    "speakers": [
     "Jack Buckley",
     "Sharon Moss",
     "Alicia Hunt",
-    "Bob Dickinson",
-    "Todd Blake",
-    "Stephanie"
+    "Bob Dickinson"
    ]
   },
   {
-   "title": "Stop Sign Request: Bradbury Avenue at 3rd Street",
+   "title": "2025-34: Handicap Parking Sign for 62 Metcalf Street",
+   "t": 445,
+   "summary": "Approved a handicap parking space in front of 62 Metcalf Street.",
+   "speakers": [
+    "Jack Buckley",
+    "Alicia Hunt",
+    "Todd Blake",
+    "Bob Dickinson"
+   ]
+  },
+  {
+   "title": "2025-38: Handicap Parking Sign for 7 Sheridan Avenue",
+   "t": 952,
+   "summary": "Approved a handicap parking sign for 7 Sheridan Avenue.",
+   "speakers": [
+    "Jack Buckley",
+    "Bob Dickinson",
+    "Alicia Hunt"
+   ]
+  },
+  {
+   "title": "2025-35: Stop Signs on Bradbury Avenue at 3rd Street",
    "t": 1374,
-   "summary": "Approved all-way stop signs on Bradbury Avenue at 3rd Street following resident safety concerns and a review showing seven related vehicle accidents over two years.",
+   "summary": "Approved installing all-way stop signs on Bradbury Avenue at the 3rd Street intersection to address speeding and crash history near the park.",
    "speakers": [
     "Jack Buckley",
     "Thomas Downs",
@@ -34,34 +53,31 @@
    ]
   },
   {
-   "title": "Permit Parking Petition: Martin Street",
+   "title": "2025-36: Permit Parking Petition for Martin Street",
    "t": 1865,
-   "summary": "Tabled a petition for resident permit parking on Martin Street until the May meeting to gather broader neighbor feedback and allow absent commissioners to weigh in.",
+   "summary": "Tabled a petition for resident permit parking on Martin Street until the May meeting to gather broader neighborhood input and allow absent commissioners to weigh in.",
    "speakers": [
     "Jack Buckley",
-    "Vincent Giacalone",
     "Bob Dickinson",
     "Todd Blake",
-    "Alicia Hunt",
-    "Goldsmith"
+    "Alicia Hunt"
    ]
   },
   {
-   "title": "Resident-Only Travel Restriction Petition: Spencer Road",
+   "title": "2025-37: Resident-Only Restriction Petition for Spencer Road",
    "t": 3523,
-   "summary": "Denied a petition for peak-hour resident-only restrictions on Spencer Road and referred the matter to the police traffic division and the transportation director for a data study and alternative traffic-calming recommendations.",
+   "summary": "Denied a petition to make Spencer Road residents-only during peak commuting hours, voting instead to refer the corridor to the police traffic division and transportation director for a traffic study and alternative safety measures.",
    "speakers": [
     "Jack Buckley",
-    "Kimberly Marcelino",
     "Todd Blake",
     "Alicia Hunt",
     "Bob Dickinson"
    ]
   },
   {
-   "title": "Discussion of Tabled Business and Commercial Vehicle Regulations",
+   "title": "Discussion on Tabled Items and Commercial Vehicle Regulations",
    "t": 5241,
-   "summary": "Commissioners discussed addressing long-tabled agenda items, including referring commercial parking and abandoned vehicle rule updates to the parking department and city staff.",
+   "summary": "Commissioners reviewed the backlog of tabled items, agreeing to coordinate with the Parking Department on a comprehensive commercial vehicle parking policy and a review of the 48-hour parking rule.",
    "speakers": [
     "Jack Buckley",
     "Bob Dickinson",
@@ -73,7 +89,7 @@
  "dropped": 0,
  "usage": {
   "input_tokens": 42341,
-  "output_tokens": 512,
+  "output_tokens": 732,
   "model_version": "gemini-3.8-flash"
  }
 }
