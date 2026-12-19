@@ -1,0 +1,26 @@
+{
+    "SPEAKER_00": {
+        "value": "CAS00002129_SPEAKER_01",
+        "source": "embedding_match",
+        "score": 0.922124161123654,
+        "from": "CAS00002085_SPEAKER_02",
+        "at": "2026-12-19T20:23:01Z",
+        "previous": "SPEAKER_00"
+    },
+    "SPEAKER_01": {
+        "value": "CAS00002106_SPEAKER_04",
+        "source": "embedding_match",
+        "score": 0.9124219324742388,
+        "from": "CAS00002084_SPEAKER_02",
+        "at": "2026-12-19T20:23:01Z",
+        "previous": "SPEAKER_01"
+    },
+    "SPEAKER_02": {
+        "value": "CAS00002289_SPEAKER_04",
+        "source": "embedding_match",
+        "score": 0.784124950454259,
+        "from": "CAS00002289_SPEAKER_04",
+        "at": "2026-12-19T20:23:02Z",
+        "previous": "SPEAKER_02"
+    }
+}
