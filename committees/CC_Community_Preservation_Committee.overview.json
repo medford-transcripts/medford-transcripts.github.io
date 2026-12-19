@@ -1,22 +1,22 @@
 {
  "committee": "CC Community Preservation Committee",
  "provider": "gemini",
- "model": "gemini-3.6-flash",
+ "model": "gemini-3.8-flash",
  "model_requested": "gemini",
- "generated_at": "2026-11-23T12:08:27Z",
- "sources_sha": "0922ff8ddce383c9",
- "n_meetings": 38,
+ "generated_at": "2026-12-19T12:08:22Z",
+ "sources_sha": "0a1c10e687a9dc4a",
+ "n_meetings": 43,
  "period_style": "term",
  "span": [
   "2018-03-12",
-  "2026-11-10"
+  "2026-12-08"
  ],
- "overview": "The CC Community Preservation Committee administers local Community Preservation Act funds derived from property tax surcharges and state trust fund matches to support affordable housing, open space, recreation, and historic preservation projects in Medford. The committee's archived meetings cover a timeline extending from March 12, 2018, through November 10, 2026. Over this span, the body has evaluated annual grant applications, established funding set-asides, monitored active capital projects, and executed emergency and small grant recommendations. At its November 10, 2026 meeting, the committee evaluated FY27 proposals for shoreline design and Affordable Housing Trust support, approved an emergency roof grant for the Unitarian Universalist Church, and reallocated lighting funds between municipal parks.",
+ "overview": "The Medford Community Preservation Committee administers local Community Preservation Act (CPA) funds, evaluating applications and recommending allocations for community housing, historic preservation, and open space and recreation projects. The committee has been meeting across recorded proceedings spanning from 2018 through late 2026. Over this span, the body has reviewed annual and off-cycle applications, monitored ongoing multi-phase capital projects, and set annual revenue set-asides and budget distributions. Its work also involves establishing grant compliance conditions, such as accessibility standards and historic preservation restrictions. At its most recent meeting in December 2026, the committee recommended funding awards for multiple FY2027 project applications while deferring decisions on municipal building restorations and park tree plantings into early 2027.",
  "threads": [
   {
-   "name": "Affordable housing and Walkling Court redevelopment",
+   "name": "Affordable housing support and Trust allocations",
    "status": "ongoing",
-   "summary": "The committee evaluated affordable housing initiatives early in its tenure, reviewing proposals from local housing organizations for multi-unit construction and heating conversions (M02#3, M03#2, M03#3). In late 2022, the Medford Housing Authority presented a multi-million dollar proposal for the expansion and redevelopment of Walkling Court (M11#7). The committee voted to recommend $800,000 in pre-development loan funding for Walkling Court Phase 1 in early 2023, followed by additional construction allocation support later that year (M14#1, M17#3). The committee also expanded housing efforts by recommending seed funding and annual allocations to the newly created Medford Affordable Housing Trust (M24#2, M25#10, M38#2). By mid-2026, construction for Walkling Court Phase 1 was confirmed to begin in late summer 2026 (M33#4).",
+   "summary": "The committee began funding housing initiatives in early rounds, including requests from Medford Community Housing and the Somerville Community Corporation [M02#3, M03#2]. Over time, large multi-year allocations were directed toward Medford Housing Authority redevelopments such as Walkling Court [M11#7, M14#1, M17#3, M37#4]. As municipal structures evolved, the committee coordinated with the newly established Affordable Housing Trust, providing seed funds and annual tranches [M18#3, M25#10, M27#1, M32#3]. The committee also repeatedly backed direct rental and homelessness prevention programs run by Housing Families and ABCD [M10#7, M25#11, M32#4, M43#4]. In late 2026, the committee approved the FY27 funding allocation for the Medford Affordable Housing Trust [M43#3].",
    "citations": [
     {
      "video_id": "I5lIrWN8Vh8",
@@ -28,15 +28,6 @@
      "label": "M02#3"
     },
     {
-     "video_id": "0HXibsUvumY",
-     "t": 1404,
-     "date": "2018-05-01",
-     "base": "2018-05-07_0HXibsUvumY",
-     "meeting_title": "Community Preservation Committee Meeting 05/01/18",
-     "title": "St. Clement and St. Francis Affordable Housing Development",
-     "label": "M03#2"
-    },
-    {
      "video_id": "MCM00001074",
      "t": 7493,
      "date": "2022-11-30",
@@ -44,33 +35,6 @@
      "meeting_title": "Medford Community Preservation Committee 11-30-22",
      "title": "Walkland Court Affordable Housing Redevelopment",
      "label": "M11#7"
-    },
-    {
-     "video_id": "MCM00001038",
-     "t": 84,
-     "date": "2023-03-14",
-     "base": "2024-07-29_MCM00001038",
-     "meeting_title": "Medford Community Preservation Committee 03-14-23",
-     "title": "Walkling Court Phase 1 Funding",
-     "label": "M14#1"
-    },
-    {
-     "video_id": "MCM00001036",
-     "t": 787,
-     "date": "2023-08-22",
-     "base": "2024-07-29_MCM00001036",
-     "meeting_title": "Medford Community Preservation Committee 08-22-23",
-     "title": "Walkland Court Funding Request",
-     "label": "M17#3"
-    },
-    {
-     "video_id": "MCM00001588",
-     "t": 613,
-     "date": "2024-10-22",
-     "base": "2024-11-26_MCM00001588",
-     "meeting_title": "Medford Community Preservation Committee 10-22-24",
-     "title": "Affordable Housing Trust Funding Proposal",
-     "label": "M24#2"
     },
     {
      "video_id": "MCM00001648",
@@ -82,47 +46,47 @@
      "label": "M25#10"
     },
     {
-     "video_id": "CAS00002455",
-     "t": 4463,
-     "date": "2026-06-09",
-     "base": "2026-06-11_CAS00002455",
-     "meeting_title": "Community Preservation Committee 06/09/26",
-     "title": "Walkling Court Redevelopment Update",
-     "label": "M33#4"
+     "video_id": "CAS00002280",
+     "t": 6615,
+     "date": "2025-12-09",
+     "base": "2025-12-10_CAS00002280",
+     "meeting_title": "Community Preservation Committee 12/09/25",
+     "title": "Affordable Housing Trust FY26 Tranche",
+     "label": "M32#3"
     },
     {
-     "video_id": "CAS00002598",
-     "t": 2230,
-     "date": "2026-11-10",
-     "base": "2026-11-13_CAS00002598",
-     "meeting_title": "Community Preservation Committee 11/10/26",
-     "title": "Medford Affordable Housing Trust FY27 Funding Request",
-     "label": "M38#2"
+     "video_id": "CAS00002631",
+     "t": 3565,
+     "date": "2026-12-08",
+     "base": "2026-12-10_CAS00002631",
+     "meeting_title": "Community Preservation Committee 12/08/26",
+     "title": "Medford Affordable Housing Trust CPA Application",
+     "label": "M43#3"
+    },
+    {
+     "video_id": "CAS00002631",
+     "t": 4016,
+     "date": "2026-12-08",
+     "base": "2026-12-10_CAS00002631",
+     "meeting_title": "Community Preservation Committee 12/08/26",
+     "title": "ABCD Move-In Assistance Program CPA Application",
+     "label": "M43#4"
     }
    ]
   },
   {
-   "name": "Brooks Estate historic preservation and land management",
+   "name": "Brooks Estate preservation and restoration",
    "status": "ongoing",
-   "summary": "Preservation and restoration at the Shepherd Brooks Estate emerged as an early focus, covering invasive species control, access drive engineering, stone wall repair, and manor wood trim painting (M02#4, M02#6, M05#3, M05#4). In 2022 and 2023, the committee evaluated further requests for water line testing, access drive design amendments, and exterior envelope restorations (M10#6, M13#12). The body also funded small grant initiatives to design an archaeological protective cap at Thomas Brooks Park (M17#5). In 2026, the committee approved a $10,000 small grant for a desktop archaeological survey covering the estate and neighboring land (M29#1, M35#1).",
+   "summary": "Historic preservation and landscape work at the Brooks Estate has been an ongoing fixture of funding cycles, starting in 2018 with invasive species removal, manor entryway restorations, and access drive planning [M02#4, M02#5, M02#6]. Proposals continued in subsequent rounds for trail repairs, stone wall restoration, and manor wood trim maintenance [M05#2, M05#3, M05#4]. The committee later recommended grant amendments and substantial construction funding for access drives, parking, and ADA pathways [M13#12, M32#6]. Small grant support was also authorized for archaeological assessments on the estate grounds [M33#1, M39#1].",
    "citations": [
     {
      "video_id": "I5lIrWN8Vh8",
-     "t": 3034,
+     "t": 3907,
      "date": "2018-04-24",
      "base": "2018-04-26_I5lIrWN8Vh8",
      "meeting_title": "Community Preservation Committee Meeting 04/24/18",
-     "title": "Brooks Estate Invasive Species Management",
-     "label": "M02#4"
-    },
-    {
-     "video_id": "I5lIrWN8Vh8",
-     "t": 4500,
-     "date": "2018-04-24",
-     "base": "2018-04-26_I5lIrWN8Vh8",
-     "meeting_title": "Community Preservation Committee Meeting 04/24/18",
-     "title": "Brooks Estate Access Drive Design",
-     "label": "M02#6"
+     "title": "Brooks Estate Manor East Entryways Restoration",
+     "label": "M02#5"
     },
     {
      "video_id": "_Zabvvh8vxM",
@@ -152,22 +116,13 @@
      "label": "M13#12"
     },
     {
-     "video_id": "MCM00001036",
-     "t": 6625,
-     "date": "2023-08-22",
-     "base": "2024-07-29_MCM00001036",
-     "meeting_title": "Medford Community Preservation Committee 08-22-23",
-     "title": "Thomas Brooks Park Archaeological Cap",
-     "label": "M17#5"
-    },
-    {
-     "video_id": "CAS00002301",
-     "t": 70,
-     "date": "2026-01-13",
-     "base": "2026-01-14_CAS00002301",
-     "meeting_title": "Community Preservation Committee 01/13/26",
-     "title": "Brooks Estate Archaeological Survey Small Grant Application",
-     "label": "M29#1"
+     "video_id": "CAS00002280",
+     "t": 7683,
+     "date": "2025-12-09",
+     "base": "2025-12-10_CAS00002280",
+     "meeting_title": "Community Preservation Committee 12/09/25",
+     "title": "Brooks Estate ADA Pathways and Parking Construction",
+     "label": "M32#6"
     },
     {
      "video_id": "CAS00002519",
@@ -176,154 +131,14 @@
      "base": "2026-09-09_CAS00002519",
      "meeting_title": "Community Preservation Committee 09/08/26",
      "title": "Brooks Estate Archaeological Survey",
-     "label": "M35#1"
+     "label": "M39#1"
     }
    ]
   },
   {
-   "name": "Historic church building restorations",
+   "name": "Park and recreation facility improvements",
    "status": "ongoing",
-   "summary": "In 2022, Shiloh Baptist Church requested CPA funds to restore historic stained-glass windows, resulting in a recommended $150,000 grant conditioned on a preservation restriction and the exclusion of religious imagery from funded panels (M11#6, M13#2). During the same period, the committee recommended window restoration funds for the historic Isaac Hall House (M11#5, M13#5). Shiloh Baptist Church later secured additional recommendations for ADA accessibility improvements and Phase 2 stained-glass restoration across subsequent grant cycles (M25#9, M29#5, M35#5). In late 2026, the committee evaluated further requests for Shiloh Baptist Church windows and voted to approve an emergency roof grant for the Unitarian Universalist Church (M37#1, M38#3).",
-   "citations": [
-    {
-     "video_id": "MCM00001074",
-     "t": 5805,
-     "date": "2022-11-30",
-     "base": "2024-08-05_MCM00001074",
-     "meeting_title": "Medford Community Preservation Committee 11-30-22",
-     "title": "Isaac Hall House Exterior Restoration",
-     "label": "M11#5"
-    },
-    {
-     "video_id": "MCM00001074",
-     "t": 6645,
-     "date": "2022-11-30",
-     "base": "2024-08-05_MCM00001074",
-     "meeting_title": "Medford Community Preservation Committee 11-30-22",
-     "title": "Shiloh Baptist Church Window Restoration",
-     "label": "M11#6"
-    },
-    {
-     "video_id": "MCM00001035",
-     "t": 884,
-     "date": "2023-01-10",
-     "base": "2024-07-29_MCM00001035",
-     "meeting_title": "Medford Community Preservation Committee 01-10-23",
-     "title": "Shiloh Baptist Church Funding Recommendation",
-     "label": "M13#2"
-    },
-    {
-     "video_id": "MCM00001035",
-     "t": 4424,
-     "date": "2023-01-10",
-     "base": "2024-07-29_MCM00001035",
-     "meeting_title": "Medford Community Preservation Committee 01-10-23",
-     "title": "Isaac Hall House (Islamic Cultural Center of Medford)",
-     "label": "M13#5"
-    },
-    {
-     "video_id": "MCM00001648",
-     "t": 3570,
-     "date": "2024-12-10",
-     "base": "2024-12-12_MCM00001648",
-     "meeting_title": "Medford Community Preservation Committee 12-10-24",
-     "title": "Shiloh Baptist Church ADA Improvements",
-     "label": "M25#9"
-    },
-    {
-     "video_id": "CAS00002301",
-     "t": 3535,
-     "date": "2026-01-13",
-     "base": "2026-01-14_CAS00002301",
-     "meeting_title": "Community Preservation Committee 01/13/26",
-     "title": "Shiloh Baptist Church Window Restoration Phase Two",
-     "label": "M29#5"
-    },
-    {
-     "video_id": "CAS00002582",
-     "t": 59,
-     "date": "2026-10-27",
-     "base": "2026-10-28_CAS00002582",
-     "meeting_title": "Community Preservation Committee 10/27/26",
-     "title": "Shiloh Baptist Church Stained Glass Window Restoration",
-     "label": "M37#1"
-    },
-    {
-     "video_id": "CAS00002598",
-     "t": 3242,
-     "date": "2026-11-10",
-     "base": "2026-11-13_CAS00002598",
-     "meeting_title": "Community Preservation Committee 11/10/26",
-     "title": "Unitarian Universalist Church Roof Repair Grant",
-     "label": "M38#3"
-    }
-   ]
-  },
-  {
-   "name": "Condon Shell facility and lighting upgrades",
-   "status": "ongoing",
-   "summary": "Initial CPA support for the Condon Shell was introduced in 2018 to fund exterior cleaning, masonry weatherproofing, and lighting repair requests (M03#1). In 2023, the committee approved a $3,276 small grant to install electrical outlets and safety lighting for public performances and events (M17#2). Proponents returned in late 2024 with a request for app-controlled field and walkway lighting, which received a recommendation for $98,285 in funding (M24#1, M25#4). In late 2026, to address unexpected construction cost shortfalls, the committee approved reallocating $50,000 from an existing Tufts Park grant to complete the Condon Shell lighting work (M36#4, M38#4).",
-   "citations": [
-    {
-     "video_id": "0HXibsUvumY",
-     "t": 21,
-     "date": "2018-05-01",
-     "base": "2018-05-07_0HXibsUvumY",
-     "meeting_title": "Community Preservation Committee Meeting 05/01/18",
-     "title": "Condon Shell Renovations",
-     "label": "M03#1"
-    },
-    {
-     "video_id": "MCM00001036",
-     "t": 205,
-     "date": "2023-08-22",
-     "base": "2024-07-29_MCM00001036",
-     "meeting_title": "Medford Community Preservation Committee 08-22-23",
-     "title": "Condon Shell Electrical Upgrade",
-     "label": "M17#2"
-    },
-    {
-     "video_id": "MCM00001588",
-     "t": 115,
-     "date": "2024-10-22",
-     "base": "2024-11-26_MCM00001588",
-     "meeting_title": "Medford Community Preservation Committee 10-22-24",
-     "title": "Condon Shell Lighting Application",
-     "label": "M24#1"
-    },
-    {
-     "video_id": "MCM00001648",
-     "t": 1663,
-     "date": "2024-12-10",
-     "base": "2024-12-12_MCM00001648",
-     "meeting_title": "Medford Community Preservation Committee 12-10-24",
-     "title": "Condon Shell Lighting Improvements",
-     "label": "M25#4"
-    },
-    {
-     "video_id": "CAS00002562",
-     "t": 2758,
-     "date": "2026-10-13",
-     "base": "2026-10-14_CAS00002562",
-     "meeting_title": "Community Preservation Committee 10/13/26",
-     "title": "Condon Shell Lighting Budget Pivot",
-     "label": "M36#4"
-    },
-    {
-     "video_id": "CAS00002598",
-     "t": 4849,
-     "date": "2026-11-10",
-     "base": "2026-11-13_CAS00002598",
-     "meeting_title": "Community Preservation Committee 11/10/26",
-     "title": "Condon Shell Field Lighting Funding Reallocation",
-     "label": "M38#4"
-    }
-   ]
-  },
-  {
-   "name": "School playground and youth recreation improvements",
-   "status": "settled",
-   "summary": "Recreation requests initially included surfacing replacement at Roberts Elementary School (M02#2). In 2022 and 2023, the committee evaluated and recommended $900,000 across two phases for a universally accessible playground at the McGlynn School (M11#4, M13#4, M17#4). Small grants were awarded in 2024 to install additional play features at Roberts and McGlynn schools while construction on the main inclusive playground neared completion (M20#2, M20#3, M20#4). In 2026, the committee shifted focus to broader youth accessibility by reviewing architectural design studies for playgrounds across three additional elementary schools (M37#4).",
+   "summary": "The committee regularly funds park rehabilitations, sports courts, and recreational facility infrastructure across Medford. Early projects included surface and amenity improvements at Roberts School, Condon Shell, and Harris Park [M02#2, M03#1, M05#1]. Subsequent cycles funded court and lighting improvements at Tufts Park, Carr Park, Duggar Park, and Playstead Park [M10#3, M13#11, M24#4, M25#5, M33#6]. Significant investments were also made in the universal playground at the McGlynn Complex and Condon Shell lighting upgrades [M13#4, M17#4, M25#4, M42#4]. Most recently, funding was approved for athletic court resurfacing at Victory Park and a major flood mitigation and field reconstruction initiative at Tufts Park [M43#9, M43#10].",
    "citations": [
     {
      "video_id": "I5lIrWN8Vh8",
@@ -335,13 +150,13 @@
      "label": "M02#2"
     },
     {
-     "video_id": "MCM00001074",
-     "t": 2856,
-     "date": "2022-11-30",
-     "base": "2024-08-05_MCM00001074",
-     "meeting_title": "Medford Community Preservation Committee 11-30-22",
-     "title": "McGlynn University Accessible Playground",
-     "label": "M11#4"
+     "video_id": "0HXibsUvumY",
+     "t": 21,
+     "date": "2018-05-01",
+     "base": "2018-05-07_0HXibsUvumY",
+     "meeting_title": "Community Preservation Committee Meeting 05/01/18",
+     "title": "Condon Shell Renovations",
+     "label": "M03#1"
     },
     {
      "video_id": "MCM00001035",
@@ -362,57 +177,57 @@
      "label": "M17#4"
     },
     {
-     "video_id": "MCM00001449",
-     "t": 1303,
-     "date": "2024-06-11",
-     "base": "2024-09-17_MCM00001449",
-     "meeting_title": "Medford Community Preservation Committee 06-11-24",
-     "title": "Roberts Elementary School Basketball Hoop",
-     "label": "M20#2"
+     "video_id": "MCM00001648",
+     "t": 1759,
+     "date": "2024-12-10",
+     "base": "2024-12-12_MCM00001648",
+     "meeting_title": "Medford Community Preservation Committee 12-10-24",
+     "title": "Playstead Park Tennis Courts Reconstruction",
+     "label": "M25#5"
     },
     {
-     "video_id": "MCM00001449",
-     "t": 2451,
-     "date": "2024-06-11",
-     "base": "2024-09-17_MCM00001449",
-     "meeting_title": "Medford Community Preservation Committee 06-11-24",
-     "title": "McGlynn School Gaga Ball Pit",
-     "label": "M20#3"
+     "video_id": "CAS00002301",
+     "t": 4146,
+     "date": "2026-01-13",
+     "base": "2026-01-14_CAS00002301",
+     "meeting_title": "Community Preservation Committee 01/13/26",
+     "title": "Tufts Park Field Lighting Improvements",
+     "label": "M33#6"
     },
     {
-     "video_id": "MCM00001449",
-     "t": 2772,
-     "date": "2024-06-11",
-     "base": "2024-09-17_MCM00001449",
-     "meeting_title": "Medford Community Preservation Committee 06-11-24",
-     "title": "McGlynn School Playground Project Update",
-     "label": "M20#4"
+     "video_id": "CAS00002598",
+     "t": 4849,
+     "date": "2026-11-10",
+     "base": "2026-11-13_CAS00002598",
+     "meeting_title": "Community Preservation Committee 11/10/26",
+     "title": "Condon Shell Field Lighting Funding Reallocation",
+     "label": "M42#4"
     },
     {
-     "video_id": "CAS00002582",
-     "t": 3485,
-     "date": "2026-10-27",
-     "base": "2026-10-28_CAS00002582",
-     "meeting_title": "Community Preservation Committee 10/27/26",
-     "title": "Medford Public Schools Playground and Curtis Tufts Preservation Studies",
-     "label": "M37#4"
+     "video_id": "CAS00002631",
+     "t": 4796,
+     "date": "2026-12-08",
+     "base": "2026-12-10_CAS00002631",
+     "meeting_title": "Community Preservation Committee 12/08/26",
+     "title": "Victory Park Athletic Court Resurfacing CPA Application",
+     "label": "M43#9"
+    },
+    {
+     "video_id": "CAS00002631",
+     "t": 4871,
+     "date": "2026-12-08",
+     "base": "2026-12-10_CAS00002631",
+     "meeting_title": "Community Preservation Committee 12/08/26",
+     "title": "Tufts Park Stormwater Mitigation CPA Application",
+     "label": "M43#10"
     }
    ]
   },
   {
-   "name": "Municipal cemetery preservation and maintenance",
+   "name": "Historic cemetery restoration and planning",
    "status": "ongoing",
-   "summary": "Early cemetery preservation efforts focused on tree replacements and informational kiosk installation at Oak Grove Cemetery (M04#4). In 2022 and 2023, the committee reviewed and recommended funding for perimeter brick wall repairs at Salem Street Burial Ground and a feasibility study for Oak Grove's historic caretakers' quarters (M10#2, M10#4, M13#3). Subsequent cycles yielded recommendations for Oak Grove building preservation design, veteran headstone restoration at Cross Street Cemetery, and system repairs for the Angel of Victory and Peace Fountain (M25#8, M26#1, M28#1, M35#3, M35#4). DPW officials continue to engage the committee on broader master planning and facility options for cemetery structures (M28#6).",
+   "summary": "Preservation of the city's historic burial grounds and municipal cemetery assets has recurred across multiple application cycles. Initial efforts addressed tree plantings and landscape rehabilitation at Oak Grove Cemetery and wall repairs at Salem Street Burial Ground [M04#4, M10#4]. Work expanded to include architectural studies and construction document design for historic buildings and caretakers' quarters at Oak Grove Cemetery [M10#2, M13#3, M24#5, M25#8]. Additional grants were recommended to restore veteran headstones and repair monuments at Cross Street Cemetery [M26#1, M33#4, M39#4]. Restorations for the World War II Angel of Victory and Peace Fountain at Oak Grove Cemetery were also recommended and approved [M31#1, M33#3, M39#3].",
    "citations": [
-    {
-     "video_id": "sBk_gQcj4fU",
-     "t": 2400,
-     "date": "2018-09-25",
-     "base": "2018-10-01_sBk_gQcj4fU",
-     "meeting_title": "Medford CPC Meeting 9/25/18",
-     "title": "Oak Grove Cemetery Landscape Rehabilitation",
-     "label": "M04#4"
-    },
     {
      "video_id": "MCM00001075",
      "t": 126,
@@ -421,15 +236,6 @@
      "meeting_title": "Medford Community Preservation Committee 11-15-22",
      "title": "Oak Grove Cemetery Caretakers' Quarters Feasibility Study",
      "label": "M10#2"
-    },
-    {
-     "video_id": "MCM00001075",
-     "t": 1949,
-     "date": "2022-11-15",
-     "base": "2024-08-05_MCM00001075",
-     "meeting_title": "Medford Community Preservation Committee 11-15-22",
-     "title": "Salem Street Burial Ground Wall Restoration",
-     "label": "M10#4"
     },
     {
      "video_id": "MCM00001035",
@@ -459,13 +265,13 @@
      "label": "M26#1"
     },
     {
-     "video_id": "MCM00001830",
-     "t": 159,
-     "date": "2025-10-14",
-     "base": "2025-11-26_MCM00001830",
-     "meeting_title": "Community Preservation Committee 10-14-25",
-     "title": "Angel of Victory and Peace Fountain Restoration",
-     "label": "M28#1"
+     "video_id": "CAS00002301",
+     "t": 3250,
+     "date": "2026-01-13",
+     "base": "2026-01-14_CAS00002301",
+     "meeting_title": "Community Preservation Committee 01/13/26",
+     "title": "World War II Angel of Victory and Peace Fountain Restoration",
+     "label": "M33#3"
     },
     {
      "video_id": "CAS00002519",
@@ -474,7 +280,7 @@
      "base": "2026-09-09_CAS00002519",
      "meeting_title": "Community Preservation Committee 09/08/26",
      "title": "Angel of Victory and Peace Fountain Restoration",
-     "label": "M35#3"
+     "label": "M39#3"
     },
     {
      "video_id": "CAS00002519",
@@ -483,50 +289,217 @@
      "base": "2026-09-09_CAS00002519",
      "meeting_title": "Community Preservation Committee 09/08/26",
      "title": "Cross Street Cemetery Restoration Phase 2",
-     "label": "M35#4"
+     "label": "M39#4"
     }
    ]
   },
   {
-   "name": "Small Grants Program policy and expansion",
-   "status": "settled",
-   "summary": "The committee created a Small Grants Program in 2018 to offer a streamlined application pathway for funding requests up to $5,000 (M01#3). The program was sustained with annual reserve set-asides for rolling grant awards supporting park tree inventories and school play equipment (M06#2, M19#2, M20#2). In early 2025, the committee formally adopted policy changes that doubled the maximum small grant award limit to $10,000 and removed mandatory matching requirements (M26#4).",
+   "name": "Historic church restorations and private property preservation",
+   "status": "ongoing",
+   "summary": "The committee has evaluated several proposals seeking CPA preservation funding for historic church buildings. Grants were recommended for exterior siding and emergency roof repairs at the Unitarian Universalist Church and the associated Osgood House [M23#3, M25#6, M38#1, M42#3]. Window restoration applications were also reviewed for St. Francis Church [M24#3]. Extensive phased funding was recommended for window restorations, masonry repairs, and accessibility upgrades at Shiloh Baptist Church across several cycles [M13#2, M25#9, M33#5, M39#5, M41#1, M43#2]. In reviewing these applications and private condominium requests like the Medford Armory, the committee grappled with public benefit requirements and preservation restriction terms [M29#1, M30#1, M30#2].",
    "citations": [
     {
-     "video_id": "33evm6nt4PM",
-     "t": 213,
-     "date": "2018-03-12",
-     "base": "2018-03-16_33evm6nt4PM",
-     "meeting_title": "Community Preservation Committee FY2018 Info Session 3/12/18",
-     "title": "Small Grants Program and Funding Allocations",
-     "label": "M01#3"
+     "video_id": "MCM00001035",
+     "t": 884,
+     "date": "2023-01-10",
+     "base": "2024-07-29_MCM00001035",
+     "meeting_title": "Medford Community Preservation Committee 01-10-23",
+     "title": "Shiloh Baptist Church Funding Recommendation",
+     "label": "M13#2"
     },
     {
-     "video_id": "w_xBmBEZF2M",
-     "t": 169,
-     "date": "2019-02-26",
-     "base": "2019-03-04_w_xBmBEZF2M",
-     "meeting_title": "Medford Community Preservation Committee Presentation February 26, 2019",
-     "title": "Available FY 2019 Funding and Small Grants Program",
-     "label": "M06#2"
+     "video_id": "MCM00001648",
+     "t": 2423,
+     "date": "2024-12-10",
+     "base": "2024-12-12_MCM00001648",
+     "meeting_title": "Medford Community Preservation Committee 12-10-24",
+     "title": "Unitarian Universalist Church Siding Restoration",
+     "label": "M25#6"
     },
     {
-     "video_id": "MCM00001448",
-     "t": 196,
-     "date": "2024-05-14",
-     "base": "2024-09-17_MCM00001448",
-     "meeting_title": "Medford Community Preservation Committee 05-14-24",
-     "title": "Trees Medford Small Grant Application",
-     "label": "M19#2"
+     "video_id": "MCM00001648",
+     "t": 3570,
+     "date": "2024-12-10",
+     "base": "2024-12-12_MCM00001648",
+     "meeting_title": "Medford Community Preservation Committee 12-10-24",
+     "title": "Shiloh Baptist Church ADA Improvements",
+     "label": "M25#9"
+    },
+    {
+     "video_id": "MCM00001775",
+     "t": 74,
+     "date": "2025-07-08",
+     "base": "2025-07-09_MCM00001775",
+     "meeting_title": "Community Preservation Committee 07-08-25",
+     "title": "Medford Armory Emergency Building Restoration",
+     "label": "M30#1"
+    },
+    {
+     "video_id": "MCM00001775",
+     "t": 1909,
+     "date": "2025-07-08",
+     "base": "2025-07-09_MCM00001775",
+     "meeting_title": "Community Preservation Committee 07-08-25",
+     "title": "Guidelines for Private Building Preservation",
+     "label": "M30#2"
+    },
+    {
+     "video_id": "CAS00002486",
+     "t": 116,
+     "date": "2026-07-14",
+     "base": "2026-07-16_CAS00002486",
+     "meeting_title": "Community Preservation Committee 07/14/26",
+     "title": "Osgood House Restoration Funding",
+     "label": "M38#1"
+    },
+    {
+     "video_id": "CAS00002598",
+     "t": 3242,
+     "date": "2026-11-10",
+     "base": "2026-11-13_CAS00002598",
+     "meeting_title": "Community Preservation Committee 11/10/26",
+     "title": "Unitarian Universalist Church Roof Repair Grant",
+     "label": "M42#3"
+    },
+    {
+     "video_id": "CAS00002631",
+     "t": 1896,
+     "date": "2026-12-08",
+     "base": "2026-12-10_CAS00002631",
+     "meeting_title": "Community Preservation Committee 12/08/26",
+     "title": "Shiloh Baptist Church CPA Application",
+     "label": "M43#2"
+    }
+   ]
+  },
+  {
+   "name": "School playground and educational site improvements",
+   "status": "ongoing",
+   "summary": "CPA funding has frequently been directed to Medford Public Schools properties for recreational and preservation purposes. Starting with early playground surface repairs at Roberts School, the committee later authorized major phased funding for an accessible playground at the McGlynn complex [M02#2, M11#4, M13#4, M17#4, M20#4]. The committee also awarded smaller grants for district bicycle infrastructure, a basketball hoop, and a gaga ball pit [M20#1, M20#2, M20#3]. In 2026, the committee examined potential CPA involvement in non-reimbursable elements of the Medford High School construction project [M38#3]. Most recently, funding was approved for design studies to restore the Curtis Tufts School building and design accessible playgrounds at Brooks, Roberts, and Missituk schools [M41#4, M43#5, M43#7].",
+   "citations": [
+    {
+     "video_id": "I5lIrWN8Vh8",
+     "t": 114,
+     "date": "2018-04-24",
+     "base": "2018-04-26_I5lIrWN8Vh8",
+     "meeting_title": "Community Preservation Committee Meeting 04/24/18",
+     "title": "Roberts School Playground Surfacing",
+     "label": "M02#2"
+    },
+    {
+     "video_id": "MCM00001035",
+     "t": 2696,
+     "date": "2023-01-10",
+     "base": "2024-07-29_MCM00001035",
+     "meeting_title": "Medford Community Preservation Committee 01-10-23",
+     "title": "McGlynn Playground Rehabilitation",
+     "label": "M13#4"
+    },
+    {
+     "video_id": "MCM00001036",
+     "t": 3516,
+     "date": "2023-08-22",
+     "base": "2024-07-29_MCM00001036",
+     "meeting_title": "Medford Community Preservation Committee 08-22-23",
+     "title": "McGlynn School Playground Renovation",
+     "label": "M17#4"
     },
     {
      "video_id": "MCM00001449",
-     "t": 1303,
+     "t": 32,
      "date": "2024-06-11",
      "base": "2024-09-17_MCM00001449",
      "meeting_title": "Medford Community Preservation Committee 06-11-24",
-     "title": "Roberts Elementary School Basketball Hoop",
-     "label": "M20#2"
+     "title": "Medford Public Schools Bicycle Infrastructure Enhancements",
+     "label": "M20#1"
+    },
+    {
+     "video_id": "MCM00001449",
+     "t": 2772,
+     "date": "2024-06-11",
+     "base": "2024-09-17_MCM00001449",
+     "meeting_title": "Medford Community Preservation Committee 06-11-24",
+     "title": "McGlynn School Playground Project Update",
+     "label": "M20#4"
+    },
+    {
+     "video_id": "CAS00002486",
+     "t": 1343,
+     "date": "2026-07-14",
+     "base": "2026-07-16_CAS00002486",
+     "meeting_title": "Community Preservation Committee 07/14/26",
+     "title": "Medford High School Project Introduction",
+     "label": "M38#3"
+    },
+    {
+     "video_id": "CAS00002631",
+     "t": 4164,
+     "date": "2026-12-08",
+     "base": "2026-12-10_CAS00002631",
+     "meeting_title": "Community Preservation Committee 12/08/26",
+     "title": "Brooks, Roberts, and Missituk Playground Designs CPA Application",
+     "label": "M43#5"
+    },
+    {
+     "video_id": "CAS00002631",
+     "t": 4470,
+     "date": "2026-12-08",
+     "base": "2026-12-10_CAS00002631",
+     "meeting_title": "Community Preservation Committee 12/08/26",
+     "title": "Curtis Tufts School Historic Preservation CPA Application",
+     "label": "M43#7"
+    }
+   ]
+  },
+  {
+   "name": "Budget formulation and allocation policies",
+   "status": "ongoing",
+   "summary": "The committee determines annual statutory percentage allocations across open space, historic preservation, and affordable housing based on projected local revenue and state trust fund matches [M01#2, M08#3, M16#3]. Over time, the committee adjusted its allocation strategies, shifting the housing reserve from the statutory 10% baseline up to 15% and later 25% to support city housing initiatives and state designations [M19#4, M28#3, M36#4]. The body also modified programmatic policies, establishing administrative spending thresholds and increasing small grant limits from $5,000 to $10,000 while eliminating matching requirements [M22#3, M26#4].",
+   "citations": [
+    {
+     "video_id": "33evm6nt4PM",
+     "t": 78,
+     "date": "2018-03-12",
+     "base": "2018-03-16_33evm6nt4PM",
+     "meeting_title": "Community Preservation Committee FY2018 Info Session 3/12/18",
+     "title": "Funding Sources and Revenue Projections",
+     "label": "M01#2"
+    },
+    {
+     "video_id": "MCM00001034",
+     "t": 4801,
+     "date": "2022-05-10",
+     "base": "2024-07-29_MCM00001034",
+     "meeting_title": "Medford Community Preservation Committee 05-10-22",
+     "title": "FY23 Budget Recommendation",
+     "label": "M08#3"
+    },
+    {
+     "video_id": "MCM00001039",
+     "t": 808,
+     "date": "2023-05-17",
+     "base": "2024-07-29_MCM00001039",
+     "meeting_title": "Medford Community Preservation Committee 05-17-23",
+     "title": "FY24 Budget Allocation Recommendation",
+     "label": "M16#3"
+    },
+    {
+     "video_id": "MCM00001448",
+     "t": 3104,
+     "date": "2024-05-14",
+     "base": "2024-09-17_MCM00001448",
+     "meeting_title": "Medford Community Preservation Committee 05-14-24",
+     "title": "FY25 Budget Disbursement",
+     "label": "M19#4"
+    },
+    {
+     "video_id": "MCM00001447",
+     "t": 5973,
+     "date": "2024-09-10",
+     "base": "2024-09-17_MCM00001447",
+     "meeting_title": "Medford Community Preservation Committee 09-10-24",
+     "title": "Administrative Fund Expenditure Policy",
+     "label": "M22#3"
     },
     {
      "video_id": "MCM00001737",
@@ -536,6 +509,24 @@
      "meeting_title": "Medford Community Preservation Committee 02-11-25",
      "title": "Small Grant Funding Policy",
      "label": "M26#4"
+    },
+    {
+     "video_id": "CAS00002119",
+     "t": 3280,
+     "date": "2025-05-06",
+     "base": "2025-05-07_CAS00002119",
+     "meeting_title": "Community Preservation Committee 05/06/25",
+     "title": "FY26 CPA Budget Reallocation",
+     "label": "M28#3"
+    },
+    {
+     "video_id": "CAS00002383",
+     "t": 1904,
+     "date": "2026-04-14",
+     "base": "2026-04-16_CAS00002383",
+     "meeting_title": "Community Preservation Committee 04/14/26",
+     "title": "FY27 CPA Budget",
+     "label": "M36#4"
     }
    ]
   }
@@ -543,7 +534,7 @@
  "periods": [
   {
    "period": "2018-2019 term",
-   "narrative": "During its inaugural term, the committee defined its operational structure, established funding guidelines and timelines, and reviewed initial applications across affordable housing, open space, and historic estate preservation.",
+   "narrative": "The committee conducted its inaugural funding rounds, established application guidelines, and reviewed initial proposals across housing, open space, and historic restoration.",
    "citations": [
     {
      "video_id": "33evm6nt4PM",
@@ -553,15 +544,6 @@
      "meeting_title": "Community Preservation Committee FY2018 Info Session 3/12/18",
      "title": "Introduction to the CPA and Committee Structure",
      "label": "M01#1"
-    },
-    {
-     "video_id": "33evm6nt4PM",
-     "t": 78,
-     "date": "2018-03-12",
-     "base": "2018-03-16_33evm6nt4PM",
-     "meeting_title": "Community Preservation Committee FY2018 Info Session 3/12/18",
-     "title": "Funding Sources and Revenue Projections",
-     "label": "M01#2"
     },
     {
      "video_id": "I5lIrWN8Vh8",
@@ -585,25 +567,16 @@
   },
   {
    "period": "2022-2023 term",
-   "narrative": "The committee updated its Community Preservation Plan, established annual budget allocation ratios, and approved major funding commitments for Walkling Court pre-development, the McGlynn School playground, and emergency repairs to the Chevalier Theater.",
+   "narrative": "The committee resumed after an administrative gap, recommending large awards for the McGlynn playground and Walkling Court while hiring a full-time CPA manager.",
    "citations": [
     {
      "video_id": "MCM00001503",
-     "t": 4967,
+     "t": 0,
      "date": "2022-04-12",
      "base": "2024-09-20_MCM00001503",
      "meeting_title": "Medford CPA Annual Hearing 04-12-22",
-     "title": "Chevalier Theater Emergency Funding",
-     "label": "M07#5"
-    },
-    {
-     "video_id": "MCM00001034",
-     "t": 4801,
-     "date": "2022-05-10",
-     "base": "2024-07-29_MCM00001034",
-     "meeting_title": "Medford Community Preservation Committee 05-10-22",
-     "title": "FY23 Budget Recommendation",
-     "label": "M08#3"
+     "title": "Annual Public Hearing Presentation",
+     "label": "M07#1"
     },
     {
      "video_id": "MCM00001035",
@@ -624,19 +597,19 @@
      "label": "M14#1"
     },
     {
-     "video_id": "MCM00001036",
-     "t": 787,
-     "date": "2023-08-22",
-     "base": "2024-07-29_MCM00001036",
-     "meeting_title": "Medford Community Preservation Committee 08-22-23",
-     "title": "Walkland Court Funding Request",
-     "label": "M17#3"
+     "video_id": "MCM00001040",
+     "t": 167,
+     "date": "2023-04-11",
+     "base": "2024-07-29_MCM00001040",
+     "meeting_title": "Medford Community Preservation Committee 04-11-23",
+     "title": "Introductions and Personnel Changes",
+     "label": "M15#1"
     }
    ]
   },
   {
    "period": "2024-2025 term",
-   "narrative": "The committee increased set-asides for affordable housing, doubled the small grant award cap, and recommended over $2 million for City Hall window restorations, historic church preservation, cemetery structures, and seed money for the Affordable Housing Trust.",
+   "narrative": "The body increased housing budget reserves, adjusted small grant limits, and evaluated major multi-year applications for parks, City Hall, and historic structures.",
    "citations": [
     {
      "video_id": "MCM00001448",
@@ -657,15 +630,6 @@
      "label": "M25#7"
     },
     {
-     "video_id": "MCM00001648",
-     "t": 3874,
-     "date": "2024-12-10",
-     "base": "2024-12-12_MCM00001648",
-     "meeting_title": "Medford Community Preservation Committee 12-10-24",
-     "title": "Medford Affordable Housing Trust Seed Funding",
-     "label": "M25#10"
-    },
-    {
      "video_id": "MCM00001737",
      "t": 3811,
      "date": "2025-02-11",
@@ -675,83 +639,83 @@
      "label": "M26#4"
     },
     {
-     "video_id": "MCM00001775",
-     "t": 74,
-     "date": "2025-07-08",
-     "base": "2025-07-09_MCM00001775",
-     "meeting_title": "Community Preservation Committee 07-08-25",
-     "title": "Medford Armory Emergency Building Restoration",
-     "label": "M27#1"
+     "video_id": "CAS00002119",
+     "t": 3280,
+     "date": "2025-05-06",
+     "base": "2025-05-07_CAS00002119",
+     "meeting_title": "Community Preservation Committee 05/06/25",
+     "title": "FY26 CPA Budget Reallocation",
+     "label": "M28#3"
+    },
+    {
+     "video_id": "CAS00002280",
+     "t": 94,
+     "date": "2025-12-09",
+     "base": "2025-12-10_CAS00002280",
+     "meeting_title": "Community Preservation Committee 12/09/25",
+     "title": "FY26 CPA Funding Deliberations and Scenario Modeling",
+     "label": "M32#1"
     }
    ]
   },
   {
    "period": "2026-2027 term",
-   "narrative": "The committee recommended funding for field lighting and cemetery monuments, approved emergency building maintenance grants, reallocated park lighting funds, and began reviewing preliminary FY27 requests for shoreline revitalization and municipal facilities.",
+   "narrative": "The committee deliberated and recommended awards for FY26 and FY27 projects, initiated high school funding strategy discussions, and backed major park flood mitigation designs.",
    "citations": [
     {
      "video_id": "CAS00002301",
-     "t": 4146,
+     "t": 1440,
      "date": "2026-01-13",
      "base": "2026-01-14_CAS00002301",
      "meeting_title": "Community Preservation Committee 01/13/26",
-     "title": "Tufts Park Field Lighting Improvements",
-     "label": "M29#6"
+     "title": "FY26 Application Deliberations and Budget Review",
+     "label": "M33#2"
+    },
+    {
+     "video_id": "CAS00002486",
+     "t": 1343,
+     "date": "2026-07-14",
+     "base": "2026-07-16_CAS00002486",
+     "meeting_title": "Community Preservation Committee 07/14/26",
+     "title": "Medford High School Project Introduction",
+     "label": "M38#3"
     },
     {
      "video_id": "CAS00002519",
-     "t": 3249,
+     "t": 1435,
      "date": "2026-09-08",
      "base": "2026-09-09_CAS00002519",
      "meeting_title": "Community Preservation Committee 09/08/26",
-     "title": "Angel of Victory and Peace Fountain Restoration",
-     "label": "M35#3"
+     "title": "Fiscal Year 2026 Budget and Project Overview",
+     "label": "M39#2"
     },
     {
-     "video_id": "CAS00002582",
-     "t": 59,
-     "date": "2026-10-27",
-     "base": "2026-10-28_CAS00002582",
-     "meeting_title": "Community Preservation Committee 10/27/26",
-     "title": "Shiloh Baptist Church Stained Glass Window Restoration",
-     "label": "M37#1"
-    },
-    {
-     "video_id": "CAS00002598",
-     "t": 76,
-     "date": "2026-11-10",
-     "base": "2026-11-13_CAS00002598",
-     "meeting_title": "Community Preservation Committee 11/10/26",
-     "title": "Mystic River West Medford Shoreline Revitalization Presentation",
-     "label": "M38#1"
-    },
-    {
-     "video_id": "CAS00002598",
-     "t": 4849,
-     "date": "2026-11-10",
-     "base": "2026-11-13_CAS00002598",
-     "meeting_title": "Community Preservation Committee 11/10/26",
-     "title": "Condon Shell Field Lighting Funding Reallocation",
-     "label": "M38#4"
+     "video_id": "CAS00002631",
+     "t": 4871,
+     "date": "2026-12-08",
+     "base": "2026-12-10_CAS00002631",
+     "meeting_title": "Community Preservation Committee 12/08/26",
+     "title": "Tufts Park Stormwater Mitigation CPA Application",
+     "label": "M43#10"
     }
    ]
   }
  ],
- "dropped": 0,
+ "dropped": 2,
  "coverage": {
-  "citations": 72,
-  "meetings_cited": 26,
-  "of_meetings": 38,
-  "max_share": 0.083,
-  "even_share": 0.0263,
-  "concentration_ratio": 3.15,
-  "most_cited": "MCM00001648",
+  "citations": 68,
+  "meetings_cited": 28,
+  "of_meetings": 43,
+  "max_share": 0.118,
+  "even_share": 0.0233,
+  "concentration_ratio": 5.07,
+  "most_cited": "CAS00002631",
   "periods_covered": 4,
   "of_periods": 4
  },
  "usage": {
-  "input_tokens": 15835,
-  "output_tokens": 2466,
-  "model_version": "gemini-3.6-flash"
+  "input_tokens": 18009,
+  "output_tokens": 2467,
+  "model_version": "gemini-3.8-flash"
  }
 }
