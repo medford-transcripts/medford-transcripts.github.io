@@ -5,7 +5,7 @@
  "model": "gemini-3.8-flash",
  "model_requested": "gemini",
  "transcript_sha": "87161ecf64c6928a",
- "subject": "",
+ "subject": "Medford High School Winter Sports Recap",
  "overview": "Hosts Carlos Herrero and James Klugisch recap recent Medford High School winter sports results and interview student athletes.",
  "items": [
   {
@@ -65,5 +65,6 @@
   "input_tokens": 3151,
   "output_tokens": 535,
   "model_version": "gemini-3.8-flash"
- }
+ },
+ "subject_source": "summary"
 }

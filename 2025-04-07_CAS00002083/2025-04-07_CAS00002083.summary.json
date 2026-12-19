@@ -1,0 +1,40 @@
+{
+ "video_id": "CAS00002083",
+ "provider": "gemini",
+ "generated_at": "2026-12-19T21:09:44Z",
+ "model": "gemini-3.8-flash",
+ "model_requested": "gemini",
+ "transcript_sha": "084a184c02adb8d4",
+ "subject": "",
+ "overview": "The Medford High School broadcast recaps recent performances and upcoming schedules across winter sports teams. The episode also features interviews with student-athletes Jonathan Malerba and Ava LaVoy.",
+ "items": [
+  {
+   "title": "Winter Sports Team Updates",
+   "t": 39,
+   "summary": "Hosts reviewed recent results, standings, and upcoming games for the boys and girls basketball, boys and girls hockey, track, and swim teams.",
+   "speakers": []
+  },
+  {
+   "title": "Interview with Jonathan Malerba",
+   "t": 144,
+   "summary": "Unified basketball captain and track team member Jonathan Malerba discussed the supportive environment of the Unified team and his role photographing Medford High sports.",
+   "speakers": [
+    "Jonathan Malerba"
+   ]
+  },
+  {
+   "title": "Interview with Ava LaVoy",
+   "t": 248,
+   "summary": "Girls basketball captain Ava LaVoy discussed the team's early success, handling midseason challenges, and leadership preparations ahead of upcoming games.",
+   "speakers": [
+    "Ava LaVoy"
+   ]
+  }
+ ],
+ "dropped": 0,
+ "usage": {
+  "input_tokens": 3760,
+  "output_tokens": 265,
+  "model_version": "gemini-3.8-flash"
+ }
+}
