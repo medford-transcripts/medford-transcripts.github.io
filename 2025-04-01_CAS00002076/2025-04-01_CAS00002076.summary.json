@@ -1,0 +1,72 @@
+{
+ "video_id": "CAS00002076",
+ "provider": "gemini",
+ "generated_at": "2026-12-20T14:09:23Z",
+ "model": "gemini-3.8-flash",
+ "model_requested": "gemini",
+ "transcript_sha": "3bd8ead8aaab9fc9",
+ "subject": "",
+ "overview": "The Medford Zoning Board of Appeals met to hear three cases. The board approved removing a retail requirement from a prior variance to allow a residential conversion at 640 Boston Avenue, and granted continuances on applications for 77 Shepard Road and 289 Felsway West.",
+ "items": [
+  {
+   "title": "77 Shepard Road (Case A-2025-08)",
+   "t": 40,
+   "summary": "Continued to April 24 at the applicant's request to allow time to review an attorney letter received from a neighbor.",
+   "speakers": [
+    "Mike Caldera",
+    "Denis MacDougall"
+   ]
+  },
+  {
+   "title": "640 Boston Avenue (Case A-2025-06)",
+   "t": 186,
+   "summary": "Approved an amendment to a 2015 variance removing the condition requiring ground-floor commercial space, enabling the conversion of a vacant 700-square-foot retail unit into a one-bedroom apartment.",
+   "speakers": [
+    "Denis MacDougall",
+    "Anne Vigorito",
+    "Paul Spivak",
+    "Eric Weyant",
+    "Mike Caldera",
+    "Chris D'Aveta",
+    "Andre Leroux",
+    "Mary Lee",
+    "Shirene Cousins"
+   ]
+  },
+  {
+   "title": "289 Felsway West (Case A-2025-07)",
+   "t": 2805,
+   "summary": "Continued the application to convert a single-family dwelling to a two-family home to April 24, directing the applicant to provide written input from the city engineer regarding utility connections and from the building commissioner regarding front-yard parking requirements.",
+   "speakers": [
+    "Denis MacDougall",
+    "Mike Caldera",
+    "Edmond DeMori",
+    "Chris D'Aveta",
+    "Mary Lee",
+    "Andre Leroux",
+    "Scott Vandewalle",
+    "CAS00002113_SPEAKER_01",
+    "CAS00002113_SPEAKER_02"
+   ]
+  },
+  {
+   "title": "Administrative updates",
+   "t": 6702,
+   "summary": "Staff and the building commissioner provided updates on board member recruitment and the newly enacted state law regarding accessory dwelling units (ADUs).",
+   "speakers": [
+    "Mike Caldera",
+    "Denis MacDougall",
+    "Scott Vandewalle",
+    "CAS00002113_SPEAKER_02",
+    "Chris D'Aveta",
+    "Mary Lee"
+   ]
+  }
+ ],
+ "dropped": 0,
+ "usage": {
+  "input_tokens": 37389,
+  "output_tokens": 553,
+  "model_version": "gemini-3.8-flash"
+ }
+}
