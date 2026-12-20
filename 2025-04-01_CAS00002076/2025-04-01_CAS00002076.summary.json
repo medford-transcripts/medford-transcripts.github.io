@@ -1,32 +1,33 @@
 {
  "video_id": "CAS00002076",
  "provider": "gemini",
- "generated_at": "2026-12-20T14:09:23Z",
- "model": "gemini-3.8-flash",
+ "generated_at": "2026-12-20T15:07:48Z",
+ "model": "gemini-3.6-flash",
  "model_requested": "gemini",
- "transcript_sha": "3bd8ead8aaab9fc9",
+ "transcript_sha": "fc9513b3e5380e0f",
  "subject": "",
- "overview": "The Medford Zoning Board of Appeals met to hear three cases. The board approved removing a retail requirement from a prior variance to allow a residential conversion at 640 Boston Avenue, and granted continuances on applications for 77 Shepard Road and 289 Felsway West.",
+ "overview": "The Medford Zoning Board of Appeals approved a variance amendment to allow a ground-floor commercial space to be converted into a residential unit on Boston Avenue. The board also voted to continue hearings regarding a hot tub setback at 77 Shepard Road and a single-to-two-family conversion at 289 Fellsway West to April 24, 2025.",
  "items": [
   {
-   "title": "77 Shepard Road (Case A-2025-08)",
-   "t": 40,
-   "summary": "Continued to April 24 at the applicant's request to allow time to review an attorney letter received from a neighbor.",
+   "title": "77 Shepard Road Continuance",
+   "t": 73,
+   "summary": "The board granted a continuance to April 24, 2025, for a variance petition to maintain a hot tub, allowing the applicant time to review legal correspondence from a neighbor.",
    "speakers": [
     "Mike Caldera",
     "Denis MacDougall"
    ]
   },
   {
-   "title": "640 Boston Avenue (Case A-2025-06)",
+   "title": "640 Boston Avenue Variance Amendment",
    "t": 186,
-   "summary": "Approved an amendment to a 2015 variance removing the condition requiring ground-floor commercial space, enabling the conversion of a vacant 700-square-foot retail unit into a one-bedroom apartment.",
+   "summary": "The board approved an amendment to a 2015 variance to remove a ground-floor commercial space requirement, allowing the conversion of a vacant retail space into a one-bedroom apartment.",
    "speakers": [
     "Denis MacDougall",
+    "Mike Caldera",
     "Anne Vigorito",
     "Paul Spivak",
     "Eric Weyant",
-    "Mike Caldera",
+    "Jim Tirani",
     "Chris D'Aveta",
     "Andre Leroux",
     "Mary Lee",
@@ -34,9 +35,9 @@
    ]
   },
   {
-   "title": "289 Felsway West (Case A-2025-07)",
+   "title": "289 Fellsway West Variance Application",
    "t": 2805,
-   "summary": "Continued the application to convert a single-family dwelling to a two-family home to April 24, directing the applicant to provide written input from the city engineer regarding utility connections and from the building commissioner regarding front-yard parking requirements.",
+   "summary": "The board continued a variance petition to convert a single-family home into a two-family home to April 24, 2025. The delay allows the building commissioner and city engineer time to evaluate parking requirements and shared utility line issues raised by abutters.",
    "speakers": [
     "Denis MacDougall",
     "Mike Caldera",
@@ -45,19 +46,18 @@
     "Mary Lee",
     "Andre Leroux",
     "Scott Vandewalle",
-    "CAS00002113_SPEAKER_01",
-    "CAS00002113_SPEAKER_02"
+    "Rob Brown",
+    "Nina Miller-Brown"
    ]
   },
   {
-   "title": "Administrative updates",
-   "t": 6702,
-   "summary": "Staff and the building commissioner provided updates on board member recruitment and the newly enacted state law regarding accessory dwelling units (ADUs).",
+   "title": "Administrative Updates",
+   "t": 6705,
+   "summary": "Building Commissioner Scott Vandewalle updated the board on the implementation of the state's new Accessory Dwelling Unit law, and staff discussed board recruitment and meeting minute production.",
    "speakers": [
     "Mike Caldera",
     "Denis MacDougall",
     "Scott Vandewalle",
-    "CAS00002113_SPEAKER_02",
     "Chris D'Aveta",
     "Mary Lee"
    ]
@@ -65,8 +65,8 @@
  ],
  "dropped": 0,
  "usage": {
-  "input_tokens": 37389,
-  "output_tokens": 553,
-  "model_version": "gemini-3.8-flash"
+  "input_tokens": 37390,
+  "output_tokens": 533,
+  "model_version": "gemini-3.6-flash"
  }
 }
