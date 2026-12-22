@@ -1013,6 +1013,7 @@ GENERATED_PATHS = [
     "search_index.json",
     "video_data.json",
     "medford_index.json",
+    "castus_index.json",
 ]
 
 
@@ -1060,6 +1061,41 @@ def finish_async(yt_id):
     finally:
         request_git_push()
 
+def identify_speakers(yt_id):
+    """Everything that puts names on a freshly written transcript, in order."""
+    track_speakers.match_embeddings(yt_id)
+    track_speakers.match_to_reference2(yt_id=yt_id)
+    track_speakers.propagate()
+
+    # NAME WHAT IS LEFT FROM THE WORDS SPOKEN IN THE MEETING. Runs AFTER the
+    # embedding machinery deliberately: match_embeddings, match_to_reference2
+    # and propagate get first claim on every cluster, and this only fills what
+    # they left blank -- it cannot overwrite a human, a reference voice, an
+    # embedding match or a propagation. Before do_one so the names reach the
+    # page in the same pass.
+    #
+    # EVERY ROUTE COMES THROUGH HERE. This used to live in rebuild_from_model
+    # alone, so no newly transcribed meeting was ever named from its own words.
+    #
+    # NEVER FATAL. A failure here must not cost a finished transcription, the
+    # same rule as the startup site-wide rebuild.
+    try:
+        _dir = speaker_provenance.find_meeting_dir(yt_id)
+        if _dir:
+            _got = identify_from_text.apply_to_meeting(
+                _dir, utils.get_video_data().get(yt_id) or {}, apply=True)
+            if _got:
+                print('identify_from_text: named %d speaker(s) in %s: %s'
+                      % (len(_got), yt_id,
+                         ', '.join(sorted(v[0] for v in _got.values()))),
+                      flush=True)
+                # a name written at a cluster's home still has to come back here
+                track_speakers.propagate()
+    except Exception as _e:
+        print('identify_from_text FAILED for %s (%s: %s) -- continuing'
+              % (yt_id, type(_e).__name__, str(_e)[:120]), flush=True)
+
+
 def rebuild_from_model(yt_id):
     
     video_data = utils.get_video_data()
@@ -1077,32 +1113,8 @@ def rebuild_from_model(yt_id):
     mp3file = audio_path + '/' + base + '.mp3'
     generate_output(diarize_result,mp3file)
 
-    track_speakers.match_embeddings(yt_id)
-    track_speakers.match_to_reference2(yt_id=yt_id)
-    track_speakers.propagate()
+    identify_speakers(yt_id)
 
-    # NAME WHAT IS LEFT FROM THE WORDS SPOKEN IN THE MEETING. Runs AFTER the
-    # embedding machinery deliberately: match_embeddings, match_to_reference2
-    # and propagate get first claim on every cluster, and this only fills what
-    # they left blank -- it cannot overwrite a human, a reference voice, an
-    # embedding match or a propagation. Before do_one so the names reach the
-    # page in the same pass.
-    #
-    # NEVER FATAL. A failure here must not cost a finished transcription, the
-    # same rule as the startup site-wide rebuild.
-    try:
-        _dir = speaker_provenance.find_meeting_dir(yt_id)
-        if _dir:
-            _got = identify_from_text.apply_to_meeting(
-                _dir, utils.get_video_data().get(yt_id) or {}, apply=True)
-            if _got:
-                print('identify_from_text: named %d speaker(s) in %s: %s'
-                      % (len(_got), yt_id,
-                         ', '.join(sorted(v[0] for v in _got.values()))),
-                      flush=True)
-    except Exception as _e:
-        print('identify_from_text FAILED for %s (%s: %s) -- continuing'
-              % (yt_id, type(_e).__name__, str(_e)[:120]), flush=True)
     srt2html.do_one(yt_id=yt_id)
     request_git_push()
 
@@ -1121,9 +1133,7 @@ def transcribe_with_preempt(download_only=False, id_file="ids_to_transcribe.txt"
                 try:
                     utils.update_video_data_one(priority_yt_id)
                     if transcribe(priority_yt_id, download_only=download_only, redo=redo, transcribe_only=transcribe_only):
-                        track_speakers.match_embeddings(priority_yt_id)
-                        track_speakers.match_to_reference2(yt_id=priority_yt_id)
-                        track_speakers.propagate()
+                        identify_speakers(priority_yt_id)
 
                         thread = threading.Thread(target=finish_async, args=(priority_yt_id,))
                         thread.start()
@@ -1144,9 +1154,7 @@ def transcribe_with_preempt(download_only=False, id_file="ids_to_transcribe.txt"
         # wrap in try so don't halt progress
         try: 
             if transcribe(yt_id, download_only=download_only, redo=redo, transcribe_only=transcribe_only):
-                track_speakers.match_embeddings(yt_id)
-                track_speakers.match_to_reference2(yt_id=yt_id)
-                track_speakers.propagate()
+                identify_speakers(yt_id)
 
                 thread = threading.Thread(target=finish_async, args=(yt_id,))
                 thread.start()
@@ -1176,9 +1184,7 @@ def transcribe_with_preempt(download_only=False, id_file="ids_to_transcribe.txt"
                 if why_not is not None:
                     continue
                 if transcribe(yt_id, transcribe_only=transcribe_only, retranscribing=True):
-                    track_speakers.match_embeddings(yt_id)
-                    track_speakers.match_to_reference2(yt_id=yt_id)
-                    track_speakers.propagate()
+                    identify_speakers(yt_id)
                     thread = threading.Thread(target=finish_async, args=(yt_id,))
                     thread.start()
                     return True

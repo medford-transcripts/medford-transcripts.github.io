@@ -48,6 +48,21 @@ WHAT THE SAMPLE SHOWED, which is what this script has to cope with:
     whoever set up the room's Zoom client, not whoever is speaking. The tell
     is that it never changes while the camera and the speaker do. Treat a
     label that is constant across a camera move as a room label.
+  * A HYBRID MEETING CAN HAVE NO TILE FOR THE PERSON TALKING, and this is the
+    worst case in the list because every existing guard passes it. IdtnKgt5ogU
+    reads "John Jones" on all nine strips -- a personal webcam, a plausible
+    name, not a room label, the same label across 40 seconds of the TARGET's
+    own speech on turns of 5.4s, 5.4s and 7.0s, all above MIN_TURN_FOR_VIEW.
+    The transcript settles it: SPEAKER_02 says "My name's Jane Smith"
+    and her address, and SPEAKER_01 says "John Jones" and his, after
+    the chair queues him ("John, you will be next" ... "go next to John
+    online"). She was at the podium IN THE ROOM, so she had no tile at all, and
+    the active-speaker view sat on the online speaker waiting his turn.
+    MIN_TURN_FOR_VIEW cannot help: this is not lag, and no longer turn fixes
+    it. The tell is not in the band -- it is in the live CAPTIONS in the same
+    frame, which carry the in-room speaker's words while the name beside them
+    belongs to someone else. Until that is read, a hybrid meeting's podium
+    commenters are a blind spot this method cannot see into.
   * A BROADCAST CHYRON IS NOT A ZOOM OVERLAY, and must not be read as one.
     -Ad9b17iUII is "Medford Happenings", a produced TV programme whose lower
     thirds read "Liam Murphy / AAU Jr OLYMPIC MEDALIST" and "MICHAEL LEUNG /
@@ -296,7 +311,7 @@ SELF_ID = [re.compile(p) for p in (
     # formula people use when a chair asks them to state a name. Seen on
     # 39QZXkKLDII_SPEAKER_10 and KdVL9syClrc.
     r"for the record,?\s+(" + _N + r")\s*(?:,|\s+(?:with|from)\b)",
-    # "It's John Carroll and I'm at 35 Clayton Avenue" -- the form people use
+    # "It's Jane Smith and I'm at 12 Elm Street" -- the form people use
     # when a chair asks for name and address. aBgYkA4WX0I_SPEAKER_08, whose
     # Zoom account is "Jack's iPhone", so the overlay can never name him.
     r"\b[Ii]t'?s\s+(" + _N + r")\s*(?:,|\s+and\b)",
@@ -919,10 +934,10 @@ def reground(video_data):
         was = rec.get("transcript_says")
         # ACROSS ALL ATTEMPTS, NOT THE FIRST ONE THAT HITS. A cluster speaking
         # in several meetings states its name in each, and ASR mangles it
-        # differently every time: aBgYkA4WX0I heard "It's John Carroll Lamont
-        # Warren, 35 Clayton Avenue" while two other meetings heard plainly
-        # "It's John Carroll and I'm at 35" and "It's John Carroll from 35
-        # Clayton Avenue". Taking whichever came first made the garbled one the
+        # differently every time: aBgYkA4WX0I heard "It's Jane Smith Lamont
+        # Warren, 12 Elm Street" while two other meetings heard plainly
+        # "It's Jane Smith and I'm at 12" and "It's Jane Smith from 12
+        # Elm Street". Taking whichever came first made the garbled one the
         # ground truth. The one that RECURS is the real name; ties break toward
         # the shorter, since ASR adds words far more often than it drops them.
         seen = []
@@ -1008,13 +1023,22 @@ def apply_named(apply=False):
         if current == name:
             continue                       # already applied
         last = (rec.get("attempts") or [{}])[-1]
+        # THE SOURCE DEPENDS ON WHAT THE FRAME ACTUALLY CARRIED. When the
+        # overlay held only a fragment -- a first name, initials, a handle --
+        # the name being written is the TRANSCRIPT'S and the frame is merely
+        # the corroboration, so recording it as "video_overlay" would credit
+        # the pixel with a full name it never showed. See the comment block
+        # above PROTECTED_SOURCES for why each basis gets its own name.
+        source = ("frame_confirms_fragment"
+                  if rec.get("agreement") == "frame_confirms_fragment"
+                  else "video_overlay")
         plan.append({"placeholder": ph, "name": name, "dir": hdir,
-                     "key": hspk, "path": hpath,
+                     "key": hspk, "path": hpath, "source": source,
                      "read_in": last.get("yt"), "overlay": last.get("overlay")})
 
     for p in plan:
-        print("  %-26s -> %-24s %s[%s]"
-              % (p["placeholder"], p["name"], p["dir"], p["key"]))
+        print("  %-26s -> %-24s %-24s %s[%s]"
+              % (p["placeholder"], p["name"], p["source"], p["dir"], p["key"]))
     for ph, name, why in skipped:
         print("  SKIP %-26s %-20s %s" % (ph, name, why))
     print()
@@ -1042,7 +1066,7 @@ def apply_named(apply=False):
         prov = sp.load_provenance(hdir)
         for p in items:
             ids[p["key"]] = p["name"]
-            sp.record(hdir, p["key"], p["name"], "video_overlay",
+            sp.record(hdir, p["key"], p["name"], p["source"],
                       from_=p.get("read_in"), provenance=prov)
         sp.atomic_write_json(path, ids)
         sp.save_provenance(hdir, prov)

@@ -9,6 +9,9 @@ the single command to continue it, and the rules that were paid for in
 mistakes rather than reasoning. Read it before starting anything, so the same
 ground is not re-derived. PENDING.md is the older backlog behind it.
 
+Both are local only (gitignored), because they discuss named residents. Never
+commit them, and use invented names for residents in code comments and tests.
+
 ## Read PRINCIPLES.md first
 
 PRINCIPLES.md holds the standing constraints on this archive -- who may be

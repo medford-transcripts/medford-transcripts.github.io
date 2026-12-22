@@ -21,7 +21,7 @@ disagreement, inventing 29,342 "distinct speakers" in a city whose meetings have
 Correctness barely moves; the error rate explodes. Keep the set small.
 
 AND EDIT DISTANCE BEATS PHONETICS, which was a surprise. The mutilation is
-TRUNCATION, not sound-alike substitution ("Jocelyn Mc" for Jocelyn McCarthy,
+TRUNCATION, not sound-alike substitution ("Jocelyn Mc" for Jocelyn McAdams,
 "Mullay" for Mullane), and cutting a surname short changes its consonant
 skeleton, so soundex breaks exactly where it is needed: "Mc" codes M200 against
 McCarthy's M263. partial_ratio scores that pair at 100. Soundex is kept only as
@@ -229,6 +229,11 @@ def turns(srt_text):
     return out, seq
 
 
+# SRT blocks from the start of a turn searched for the speaker's own name. See
+# the measurement in cues_in() for why this is 4 and not 2.
+INTRO_BLOCKS = 4
+
+
 def cues_in(srt_text):
     """Yield (speaker_key, stated_name, cue, address_or_None) per identity cue."""
     turn_list, seq = turns(srt_text)
@@ -241,8 +246,36 @@ def cues_in(srt_text):
     #    comment runs "Good evening, my name is Jane Smith." / "I live at 12 Elm
     #    Street." across several SRT blocks, so a two-block window found name and
     #    address together only 364 times where a wider one finds far more.
+    #
+    #    THE NAME WINDOW WAS TWO AND THAT WAS THE SAME MISTAKE, one block later.
+    #    A speaker who says anything before their name falls outside it, and
+    #    public comment opens with pleasantries, so the name routinely lands in
+    #    block three:
+    #
+    #        "Okay." / "Good evening." / "My name is Jane Smith."
+    #        "Yeah, thanks everybody." / "I appreciate the opportunity to
+    #         comment." / "My name is John Smith-Jones."
+    #
+    #    MEASURED 2026-10-20 over 4,316 meeting directories, by running the real
+    #    apply_to_meeting() at each width and scoring what it WOULD WRITE against
+    #    clusters a human has already named:
+    #
+    #        window 2   would write  2   ground truth 157 exact / 3 variant / 5 wrong = 3.0%
+    #        window 4   would write 26   ground truth 192 exact / 3 variant / 6 wrong = 3.0%
+    #
+    #    Thirteen times the names at an UNCHANGED error rate -- one new
+    #    disagreement in the whole corpus. The raw cue rate is useless here and
+    #    says the opposite: ~25% of SELF_INTRO hits disagree with the cluster's
+    #    label at EVERY width including two, because a cluster spans the whole
+    #    meeting and several people's introductions land inside one contaminated
+    #    City Council cluster. What matters is what survives the closed-set match
+    #    and the fuzzy-self-introduction drop, which is the 3.0% above.
+    #
+    #    Four, not eight: the raw hits flatten after four (2,873 -> 3,029) and
+    #    eight has not been measured through apply_to_meeting. Widening further
+    #    needs its own run of the same harness.
     for spk, parts in turn_list:
-        m = SELF_INTRO.search(" ".join(parts[:2]))
+        m = SELF_INTRO.search(" ".join(parts[:INTRO_BLOCKS]))
         if not m:
             continue
         addr = ADDRESS.search(" ".join(parts[:8]))
@@ -265,21 +298,144 @@ def cues_in(srt_text):
             yield spk2, m.group(1).strip(), cue, None
 
 
-def match(stated, candidates):
-    """(name, tier, score, method) or None. Closed set only -- never open."""
+def _tokens(name):
+    return [w for w in re.findall(r"[A-Za-z'\-]+", str(name or "")) if len(w) > 1]
+
+
+def given_name_compatible(stated, candidate):
+    """False when the candidate's GIVEN name contradicts the spoken one.
+
+    (Names in this file's examples are invented; the cases are real.)
+
+    THE DEFECT THIS CLOSES, found 2026-10-20 by reading what the cue would
+    write rather than what it scores. partial_ratio runs over the WHOLE name
+    and finds the best matching substring, so a surname match alone carries the
+    pair over the 80 cutoff and the given name is never examined:
+
+        said "Emily Harwick"   -> wrote "Ari Harwick"      (her household)
+        said "Nancy Weldon"   -> wrote "Tom Weldon"
+        said "Michelle Parker"  -> wrote "Michael Parkett"
+
+    Every one of those is a DIFFERENT PERSON, named on a voice that said
+    something else, and two of them are a different person in the same house.
+    A name on the wrong speaker is this project's worst failure mode
+    (PRINCIPLES 4), and "the surname matched" is not evidence of a person.
+
+    Equal, or one a prefix of the other, counts -- Ed/Edward, Chris/Christopher,
+    Tom/Thomas are the same person introducing themselves short. Soundex does
+    NOT count: Michelle and Michael share a soundex key and are not the same
+    name. A single-token stated name or candidate is left alone; this rule only
+    speaks where both sides actually carry a given name.
+    """
+    a, b = _tokens(stated), _tokens(candidate)
+    if len(a) < 2 or len(b) < 2:
+        return True
+    x, y = a[0].lower(), b[0].lower()
+    if x == y or x.startswith(y) or y.startswith(x):
+        return True
+    # A SPELLING VARIANT IS THE SAME NAME. The corpus audit turned up
+    # "Nicole Marlowe" written as "Nichole Merlow" -- a correct
+    # identification of a real person whose name the ASR spelled differently,
+    # and the first version of this rule rejected it. 85 admits Nicole/Nichole
+    # (92) and still refuses Michelle/Michael (80), which is the pair that has
+    # to stay refused.
+    #
+    # DELIBERATELY TIGHT, AND IT COSTS SOMETHING: Steven/Stephen scores 77 and
+    # is rejected, as are the diminutives a score cannot reach (Bob/Robert 44,
+    # Liz/Elizabeth 50, Mike/Michael 55 -- none of them a prefix either). Those
+    # are names NOT WRITTEN, which a human can still add. The alternative is a
+    # nickname table, and this repo already learned that a word list for this
+    # job is endless (see given_names()). A missing name is a gap; a wrong one
+    # is a false claim about a real person published under our name, and
+    # PRINCIPLES 4 says which way to err.
+    return fuzz.ratio(x, y) >= 85
+
+
+def surname_supported(stated, candidate, vouched=False):
+    """False when nothing supports the candidate's SURNAME.
+
+    The companion to the rule above, for the case where the given name agrees
+    and the surname is unrelated:
+
+        said "Kathleen Foster"  -> wrote "Kathleen Kent"   (a different Kathleen)
+
+    `vouched` is the exception, and it is the whole reason this is not simply
+    "surnames must match": when the candidate is the ONLY person recorded at
+    the address the speaker just gave, the address is the evidence and a
+    surname the ASR could not spell is expected, not disqualifying --
+
+        said "Betty Rowe"      -> "Betty Crowell"
+        said "Stephen Lowes"   -> "Stephen Lowicz"
+
+    Both are right, and a strict surname test would throw them away.
+    """
+    a, b = _tokens(stated), _tokens(candidate)
+    if len(a) < 2 or len(b) < 2:
+        return True
+    if vouched:
+        return True
+    x, y = a[-1].lower(), b[-1].lower()
+    # A TRUNCATED SURNAME IS SUPPORTED BY THE ONE IT TRUNCATES. Display names
+    # and captions cut off ("Jocelyn Mc" for Jocelyn McAdams), and a prefix is
+    # the one surname relationship that is evidence rather than coincidence.
+    if len(x) >= 2 and y.startswith(x):
+        return True
+    return (x == y or fuzz.ratio(x, y) >= 80
+            or soundex(x) == soundex(y))
+
+
+def match(stated, candidates, vouched=()):
+    """(name, tier, score, method) or None. Closed set only -- never open.
+
+    `vouched` names everyone recorded at the stated ADDRESS. Their given name is
+    not held against them (the caller keeps the spoken one), and when exactly
+    ONE person is recorded there the address also supports the surname. See
+    surname_supported() for what that buys.
+    """
     if not stated or not candidates:
         return None
     for c in candidates:
         if c.lower() == stated.lower():
             return c, TIER_EXACT[0], 100, "exact"
-    r = process.extractOne(stated, candidates, scorer=fuzz.partial_ratio,
-                           score_cutoff=TIER_FUZZY[1])
-    if r:
-        return r[0], TIER_FUZZY[0], int(r[1]), "partial_ratio"
+    # Rank by partial_ratio as before, but walk the ranking instead of taking
+    # only the top hit: the best substring match can be a different person while
+    # a slightly lower one is the right one, and rejecting the top used to throw
+    # the whole cue away.
+    vouched = {str(v).lower() for v in (vouched or ())}
+    ranked = process.extract(stated, candidates, scorer=fuzz.partial_ratio,
+                             score_cutoff=TIER_FUZZY[1], limit=10)
+    for cand, score, _ in ranked:
+        # A HOUSEHOLD MEMBER IS NOT ADJUDICATED HERE. When the candidate is
+        # someone recorded at the address the speaker just gave, the directory
+        # is being consulted for the SPELLING OF A SURNAME and the caller
+        # rewrites the result through spoken_form(), which keeps the spoken
+        # given name. So a different given name in that household is not
+        # evidence against the match -- spouses share addresses -- and gating
+        # on it threw away correct work (two speakers at
+        # addresses recorded to a spouse).
+        if cand.lower() not in vouched:
+            if not given_name_compatible(stated, cand):
+                continue
+            if not surname_supported(stated, cand):
+                continue
+        # THE SURNAME IS STILL ADJUDICATED. spoken_form() publishes the
+        # record's surname, so a wrong one here goes out under the speaker's
+        # given name. The address settles it only when ONE person is recorded
+        # there and the given name agrees; with two, "Kathleen Foster" matched
+        # a housemate called Kathleen and would have taken her surname.
+        elif not surname_supported(
+                stated, cand,
+                vouched=len(vouched) == 1 and given_name_compatible(stated, cand)):
+            continue
+        return cand, TIER_FUZZY[0], int(score), "partial_ratio"
     # last resort: phonetic surname, and only when it is UNAMBIGUOUS. Soundex
     # alone was 6.9% wrong against 2.9% for partial_ratio, so it never overrides.
     key = soundex(stated.split()[-1])
-    hits = [c for c in candidates if soundex(c.split()[-1]) == key]
+    hits = [c for c in candidates if soundex(c.split()[-1]) == key
+            # the same gate as above: a matching surname SOUND is even weaker
+            # evidence of a person than a matching surname substring, so a
+            # contradicted given name disqualifies it here too.
+            and given_name_compatible(stated, c)]
     if len(hits) == 1:
         return hits[0], TIER_FUZZY[0], 0, "soundex"
     return None
@@ -319,11 +475,53 @@ def self_test():
     check("soundex truncation fails", soundex("Mc") == soundex("McCarthy"), False)
 
     # closed-set matching
-    cands = ["Jocelyn McCarthy", "Michael Marks", "Zac Bears"]
+    cands = ["Jocelyn McAdams", "Michael Marks", "Zac Bears"]
     check("exact wins", match("Michael Marks", cands)[0], "Michael Marks")
-    check("truncation via partial", match("Jocelyn Mc", cands)[0], "Jocelyn McCarthy")
+    check("truncation via partial", match("Jocelyn Mc", cands)[0], "Jocelyn McAdams")
     check("garbled declines", match("Yutori Arashi", cands), None)
     check("empty declines", match("", cands), None)
+
+    # A CONTRADICTED GIVEN NAME IS A DIFFERENT PERSON. All four of these were
+    # real writes the cue produced on 2026-10-20, read off the dry run rather
+    # than scored, because the free ground truth can only grade clusters a
+    # human already named and every one of these is on a cluster nobody has.
+    check("different person, same surname",
+          match("Nancy Weldon", ["Tom Weldon"]), None)
+    # On the HOUSEHOLD path match() is allowed to land on a relative -- the
+    # record is there for the surname spelling -- so what has to be checked is
+    # the value that gets PUBLISHED, after spoken_form.
+    _hh = ["Ari Harwick"]
+    _hit = match("Emily Harwick", _hh, vouched=_hh)
+    check("household supplies the surname, never the given name",
+          spoken_form("Emily Harwick", _hit[0]) if _hit else None,
+          "Emily Harwick")
+    _hh = ["Jean Vanelli"]
+    _hit = match("Leopoldo Vanelli", _hh, vouched=_hh)
+    check("a relative at the same address is not the speaker",
+          spoken_form("Leopoldo Vanelli", _hit[0]) if _hit else None,
+          "Leopoldo Vanelli")
+    _hh = ["Betty Crowell"]
+    _hit = match("Betty Rowe", _hh, vouched=_hh)
+    check("household fixes a surname the ASR could not spell",
+          spoken_form("Betty Rowe", _hit[0]) if _hit else None,
+          "Betty Crowell")
+    # TWO PEOPLE AT THE ADDRESS AND IT VOUCHES FOR NEITHER SURNAME.
+    check("a housemate with the same given name is not the speaker",
+          match("Kathleen Foster", ["Alice Smith", "Kathleen Kent"],
+                vouched=["Alice Smith", "Kathleen Kent"]), None)
+    check("a shared surname still resolves in a household of two",
+          match("Emily Harwick", ["Ari Harwick", "Kathleen Kent"],
+                vouched=["Ari Harwick", "Kathleen Kent"])[0], "Ari Harwick")
+    check("different person, similar given name",
+          match("Michelle Parker", ["Michael Parkett"]), None)
+    check("same given name, unrelated surname",
+          match("Kathleen Foster", ["Kathleen Kent"]), None)
+    # ... and the two the address vouches for must still get through, or the
+    # rule above has thrown away the cases it exists to serve.
+    check("a different surname from the MEETING's set is refused",
+          match("Kathleen Foster", ["Kathleen Kent"]), None)
+    check("short given name is the same person",
+          match("Ed Marsh", ["Edward Marsh"])[0], "Edward Marsh")
 
     # address extraction, as spoken
     m = ADDRESS.search("my name is Jane Smith and I live at 38 Bradley Road")
@@ -403,6 +601,37 @@ SHOW_HOSTS = {
     "Medford Bytes": ["Danielle Balocca", "Chelli Keshavan"],
     "Medford Happenings": ["John Petrella"],
 }
+
+# SOME SHOWS HAVE NO MEETING TYPE OF THEIR OWN, so the lookup above cannot
+# reach them. "Solidarity Live" is Anna Callahan interviewing one guest per
+# episode, and get_meeting_type() types the whole campaign channel "Election"
+# -- a type it shares with 70 candidate forums and debates that have no host,
+# no titled guest and no two-person shape. Keying this show on its TYPE would
+# hand the elimination rule to every one of those; keying it on its CHANNEL
+# reaches exactly the episodes it was measured on.
+#
+# MEASURED, to the same standard as the two above: Anna Callahan is already
+# named in 33 of the 46 episodes, and the host anchor means the other 13
+# simply do not fire. Across the channel the rule fires on 2 episodes, and the
+# titles that are NOT people ("Tufts Mutual Aid", "The Vote For The Speaker" --
+# both of which title_guests wrongly accepts) are stopped by the
+# exactly-one-open-cluster guard rather than by the name gate. The one case
+# where a human had already named the titled guest agrees (same cluster,
+# SPEAKER_02). n=1 is thin, which is why both names it produces were also
+# checked by eye: TAOkJhjHQMM carries the guest's name on the video's own name tag
+# in every strip of two separate attempts, over a two-cluster meeting whose
+# other cluster is the host.
+SHOW_HOSTS_BY_CHANNEL = {
+    "Anna Callahan for Medford": ["Anna Callahan"],
+}
+
+
+def show_hosts(entry):
+    """Host(s) of the interview show this video belongs to, else None."""
+    hosts = SHOW_HOSTS.get(entry.get("meeting_type") or "")
+    if hosts:
+        return hosts
+    return SHOW_HOSTS_BY_CHANNEL.get((entry.get("channel") or "").strip())
 
 SHOW_PREFIX = re.compile(
     r"^\s*(?:medford\s+happenings|medford\s+bytes)\s*[-:–]*\s*"
@@ -504,7 +733,7 @@ def title_guests(title):
 
 def show_candidates(entry):
     """Host(s) + titled guest(s) for an interview show, else []."""
-    hosts = SHOW_HOSTS.get(entry.get("meeting_type") or "")
+    hosts = show_hosts(entry)
     if hosts is None:
         return []
     return sorted(set(hosts) | set(title_guests(entry.get("title") or "")))
@@ -574,7 +803,7 @@ def show_inference(ids, entry):
     unnamed cluster could be the host rather than the guest, and the show would
     be handing its guest's name to its own presenter.
     """
-    hosts = SHOW_HOSTS.get(entry.get("meeting_type") or "")
+    hosts = show_hosts(entry)
     if not hosts:
         return {}
     guests = title_guests(entry.get("title") or "")
@@ -763,11 +992,23 @@ def apply_to_meeting(meeting_dir, entry, apply=False, parcels=None):
         household = []
         if addr and parcels.loaded:
             household = parcels.candidates(addr[0], addr[1])
-        hit = match(stated, sorted(set(cands) | set(household)))
+        # match() lets the address vouch for a SURNAME only when it resolves to
+        # exactly one person.
+        hit = match(stated, sorted(set(cands) | set(household)),
+                    vouched=household)
         if not hit:
             continue
         name, tier, score, method = hit
-        if name in household and name not in cands:
+        # THE SPOKEN GIVEN NAME ALWAYS WINS ON THE HOUSEHOLD PATH, and the
+        # "and name not in cands" that used to be here is the whole bug. When
+        # the household member ALSO appears in the meeting's candidate set --
+        # which is exactly what happens when a relative spoke earlier, or when
+        # the Zoom account is in their name -- spoken_form was skipped and
+        # THEIR full name was published over the speaker's words. That is how
+        # "Emily Harwick" became "Ari Harwick" and "Leopoldo Vanelli" became
+        # "Jean Vanelli", twice. Where the match came from the household, the
+        # record supplies a surname spelling and nothing else.
+        if name in household:
             name = spoken_form(stated, name)
         if method == "soundex":
             # 6.9% wrong against 2.9% for partial_ratio. It earns its place
@@ -780,10 +1021,32 @@ def apply_to_meeting(meeting_dir, entry, apply=False, parcels=None):
             # unlike the exact tier it would be writing a name nobody said in
             # those words. Left for a human.
             continue
+        # THE LAST GATE, AND THE ONE THE MEASUREMENTS COULD NOT SEE. Every
+        # score in this file is validated against clusters a HUMAN has already
+        # named -- and every name written here is on a cluster nobody has
+        # named. Those are different populations, and on 2026-10-20 the
+        # difference was four names that contradicted the speaker's own words
+        # while every measurement said 3.0%. This check needs no human labels:
+        # the name about to be published must not contradict the given name
+        # the speaker said in the very turn it was read from. It is redundant
+        # with the gates in match() by design -- it is the invariant, stated
+        # where the write happens, so a future cue cannot route around it.
+        if cue.startswith("self_introduction") and not given_name_compatible(stated, name):
+            continue
         out[spk] = (name, tier, score, "%s/%s" % (cue, method))
 
     if apply:
-        for spk, (name, tier, score, how) in out.items():
+        import apply_corrections          # here, not at the top: heavy, and only needed to write
+        for spk, (name, tier, score, how) in list(out.items()):
+            # A PLACEHOLDER IS NAMED AT ITS HOME, never here. The value
+            # "<yt_id>_SPEAKER_nn" says whose voice this is; writing a name over
+            # it names this one meeting and cuts it out of the cluster (see
+            # apply_corrections.cluster_home). propagate() carries it back.
+            if apply_corrections.CROSS_REF.match(str(ids.get(spk) or "")):
+                if not _name_at_home(apply_corrections.cluster_home(ids, spk),
+                                     name, tier, score, how):
+                    del out[spk]
+                continue
             SP.record(meeting_dir, spk, name, tier, score=score,
                       from_="identify_from_text:%s" % how, provenance=prov)
             ids[spk] = name
@@ -796,6 +1059,23 @@ def apply_to_meeting(meeting_dir, entry, apply=False, parcels=None):
         SP.save_provenance(meeting_dir, prov)
         SP.atomic_write_json(SP.speaker_ids_path(meeting_dir), ids)
     return out
+
+
+def _name_at_home(home, name, tier, score, how):
+    """Name a cluster in the meeting that owns it. False if it may not be."""
+    if not home:
+        return False
+    hdir, hspk, hpath = home
+    ids = _read_ids(hdir)
+    prov = SP.load_provenance(hdir)
+    if hspk not in ids or is_named(ids[hspk]) or SP.is_protected(prov, hspk):
+        return False
+    ids[hspk] = name
+    SP.record(hdir, hspk, name, tier, score=score,
+              from_="identify_from_text:%s" % how, provenance=prov)
+    SP.save_provenance(hdir, prov)
+    SP.atomic_write_json(hpath, ids)
+    return True
 
 
 def _read_ids(meeting_dir):
@@ -852,6 +1132,18 @@ def apply_all(apply=False, limit=0, quiet=False):
           % ("WROTE" if apply else "would write", total, meetings))
     for k, n in by_cue.most_common():
         print("    %-46s %d" % (k, n))
+
+    # PROPAGATE, OR THE NAME ONLY REACHES ONE MEETING. apply_to_meeting writes
+    # the label in the meeting it READ, and the meetings whose speaker_ids
+    # point at that cluster are the whole reason one identification is worth
+    # anything. apply_named() and apply_reviewed_names.py both end this way and
+    # this function did not -- names written here stayed where they were found
+    # until somebody ran propagate by hand.
+    if apply and total:
+        import track_speakers
+        print()
+        print("propagating...")
+        track_speakers.propagate()
     return total
 
 

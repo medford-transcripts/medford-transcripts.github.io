@@ -60,7 +60,9 @@ from datetime import datetime, timezone
 
 SOURCES = {"manual", "reference_voice", "embedding_match", "propagated",
            "backfill_high_confidence", "transcript_context",
-           "transcript_context_fuzzy", "video_overlay", "unknown"}
+           "transcript_context_fuzzy", "video_overlay", "unknown",
+           "self_introduction", "spelled_on_record", "video_caption",
+           "display_name", "frame_confirms_fragment"}
 
 # Sources propagate() will not overwrite.
 #
@@ -99,6 +101,49 @@ SOURCES = {"manual", "reference_voice", "embedding_match", "propagated",
 # the overlay CORRECTED the ASR. That is a good number and far too small a
 # sample to freeze a name against future correction -- n=14 is the whole basis.
 # Promote it only when the sweep finishes and the count is worth the claim.
+#
+# THE FIVE BELOW ARE SEPARATE BECAUSE THE BASIS IS SEPARATE, which is the rule
+# this list has followed since "backfill_high_confidence" refused to be called
+# "manual". A source name that outlives the evidence for it is the failure mode
+# this repo keeps hitting, so a name read off live captions does not get to
+# call itself a Zoom overlay, and a name a person SPELLED does not get lumped
+# in with one an ASR guessed. Added 2026-10-20; all five NOT protected, for the
+# same reason video_overlay is not -- the counts are small and an embedding
+# match should stay free to correct them.
+#
+# "self_introduction" -- the speaker said their own full name inside their own
+# turn ("My name is Jane Smith"), a reader confirmed the turn boundary
+# in the SRT, and the surname is attested in the parcel directory. It is NOT
+# transcript_context: that one SELECTS from a small closed set (a roster of
+# seven, a show's host plus its titled guest), while this one VERIFIES a name
+# the speaker supplied against a 20,000-name directory. Selecting and verifying
+# have different error modes and must not share a name.
+#
+# "spelled_on_record" -- the speaker spelled their own surname letter by letter
+# ("Jane Smythe, S-M-Y-T-H-E"). Stronger than every other source here and
+# the only one with no ASR spelling risk at all: two independent transcriptions
+# of the same audio can disagree about a surname and still agree about the
+# letters, because the letters are each a separate word.
+#
+# "video_caption" -- read from the platform's own live captions burned into the
+# frame. That is a SECOND, INDEPENDENT ASR of the same audio, which is exactly
+# what makes it useful: when Zoom's captions read "I'm Gina Marlowe" and ours
+# read "Gina Merlow", the disagreement is between two transcribers, not
+# between a transcriber and the truth, and a third source settles it. Its
+# failure mode is ours: it is still a machine hearing a name.
+#
+# "display_name" -- the name the participant typed into Zoom, read from a
+# camera-off name card or a gallery tile, rather than from the active-speaker
+# overlay. Distinct from video_overlay because the overlay asserts "this person
+# is talking NOW" and a display name does not -- the alignment has to come from
+# somewhere else, and a handle ("jsmith") usually needs a third source to
+# expand at all.
+#
+# "frame_confirms_fragment" -- the name written is the TRANSCRIPT'S; the frame
+# supplied only a fragment (a first name, initials, a handle) that corroborates
+# it. The frame is the corroboration, not the source of the name, so calling
+# this video_overlay would credit the pixel with a full name it never carried.
+# 7 of the sweep's 93 names are this shape.
 PROTECTED_SOURCES = {"manual", "backfill_high_confidence", "transcript_context"}
 
 PROVENANCE_FILENAME = "speaker_provenance.json"

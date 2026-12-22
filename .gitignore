@@ -207,3 +207,9 @@ video_id_frames/
 # embeddings.pkl, voices_folder*/). Ignored by type, because naming them one at
 # a time already missed two.
 *.pkl
+
+# WORKING NOTES THAT DISCUSS NAMED RESIDENTS -- who was misidentified, who shares
+# an address. Kept on disk, not published. Code comments use invented names.
+PENDING.md
+RESUME.md
+apply_reviewed_names.py
