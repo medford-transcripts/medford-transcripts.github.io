@@ -5,7 +5,7 @@
  "model": "gemini-4-hydrogen",
  "model_requested": "gemini",
  "transcript_sha": "ace882228303a4fd",
- "subject": "",
+ "subject": "CPA Annual Public Hearing",
  "overview": "The Community Preservation Committee held its annual public hearing to review funded projects, revenue trends, and community survey results, and then conducted regular business to recommend a community garden grant and receive prior meeting minutes.",
  "items": [
   {
@@ -51,5 +51,6 @@
   "input_tokens": 36411,
   "output_tokens": 466,
   "model_version": "gemini-4-hydrogen"
- }
+ },
+ "subject_source": "summary"
 }
