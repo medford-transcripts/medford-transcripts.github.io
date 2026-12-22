@@ -1632,7 +1632,34 @@ def _git(*args):
     return subprocess.run(["git"] + list(args), capture_output=True, text=True)
 
 
-def git_publish(paths, message, rebase=True):
+def _merge_remote():
+    """Bring in commits pushed from elsewhere. False if that needs a person.
+
+    MERGE, NOT `pull --rebase`. A rebase refuses to start while any tracked
+    file is modified, and this tree nearly always has some, so it failed every
+    time with nobody checking -- harmless until someone else pushed, and then
+    every push would have been rejected. --autostash is not the answer: it
+    briefly reverts video_data.json and the source under two running loops. A
+    merge touches only the files the other side changed, and refuses without
+    changing anything if one of those is modified here.
+    """
+    r = _git("fetch", "--quiet", "origin", "main")
+    if r.returncode != 0:
+        print("git fetch FAILED: %s" % (r.stderr or r.stdout)[:160])
+        return False
+    if _git("merge-base", "--is-ancestor", "FETCH_HEAD", "HEAD").returncode == 0:
+        return True                      # nothing new over there
+    r = _git("merge", "--no-edit", "--quiet", "FETCH_HEAD")
+    if r.returncode == 0:
+        return True
+    print("MERGE WITH origin/main FAILED, NOT PUSHING -- resolve by hand: %s"
+          % (r.stderr or r.stdout)[:400])
+    if os.path.exists(os.path.join(".git", "MERGE_HEAD")):
+        _git("merge", "--abort")
+    return False
+
+
+def git_publish(paths, message, sync=True):
     """Stage `paths`, commit if anything is staged, push, and VERIFY.
 
     Returns True if the remote ends up holding our HEAD. Missing paths are
@@ -1654,8 +1681,8 @@ def git_publish(paths, message, rebase=True):
 
     # Push even with nothing newly committed: an earlier push may have failed
     # and left good commits stranded locally.
-    if rebase:
-        _git("pull", "--rebase", "--quiet", "origin", "main")
+    if sync and not _merge_remote():
+        return False
     r = _git("push", "--quiet", "origin", "main")
     if r.returncode != 0:
         print("git push FAILED: %s" % (r.stderr or r.stdout)[:160])

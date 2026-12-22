@@ -82,6 +82,26 @@ echo ============================================================>> "%LOG%"
 
 echo [%NOW%] starting %SCRIPT% %ARGS%  (logging to %LOG%)
 
+REM INGEST READER CORRECTIONS FIRST, because it spends no API allowance at
+REM all -- it is one CSV fetch -- so it must not sit behind a step that can
+REM stop on quota. Nothing else in this file pulls the responses sheet, which
+REM meant a stranger's correction was visible only when someone ran the script
+REM by hand. Measured 2026-10-14: 0 submissions had arrived since 09-29, so
+REM the gap had cost nothing yet; it was still the one path into this archive
+REM that depended on somebody remembering.
+REM
+REM IT QUEUES, IT NEVER APPLIES. Submissions land with status "pending" for
+REM human review (status "accepted" for the whitelisted owner tokens), and
+REM applying is a separate deliberate run of apply_corrections.py. A public
+REM write path into a civic record is an abuse target and these corrections
+REM are meant to become eval ground truth, so an unreviewed auto-apply would
+REM defeat the purpose -- see ingest_corrections.py's own header.
+REM
+REM Dedup is by content hash, so re-fetching the same sheet every hour only
+REM ever adds genuinely new rows and preserves existing review decisions.
+REM That is what makes an hourly attempt safe rather than merely cheap.
+"%PY%" -u ingest_corrections.py >> "%LOG%" 2>&1
+
 REM BACKFILL FIRST, while there is still allowance to spend. The subject
 REM field was added after 248 summaries had been written; deriving those
 REM from the summaries already on disk is ~2 requests, where asking again

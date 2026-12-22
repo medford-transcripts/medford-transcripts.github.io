@@ -312,9 +312,45 @@ def main():
     review = [h for h in fresh
               if (days_apart(video_data, h[1], h[2]) or 0) > args.window]
     fresh = [h for h in fresh if h not in review]
+
+    def visible(yt_id):
+        return not video_data.get(yt_id, {}).get("skip")
+
+    # LINKED IS NOT DEDUPED, and the gap between the two had no owner.
+    #
+    # `linked` only asks whether a duplicate_id exists. It does not ask whether
+    # either copy is still VISIBLE, so a pair could be marked as duplicates and
+    # publish both halves forever: this tool counted it under "already marked"
+    # and skipped it, and identify_duplicate_videos could not reach it either,
+    # because that one groups on (meeting_type, meeting_date) and these are
+    # exactly the pairs where one of those disagrees.
+    #
+    # Measured 2026-10-14: of 91 linked pairs with both copies visible, 8 have
+    # both copies TRANSCRIBED AND SUMMARISED -- so every derived view counts
+    # that meeting twice. Five differ by one day (the Castus/MCM archive dates
+    # the day the city posted a meeting, YouTube the day it happened), two
+    # differ by meeting_type, one by both:
+    #
+    #   9XNxJ6SowDU/MCM00001825  MCM00001387/qepI_nDiY5s  MCM00001601/bQ7rGA39hAo
+    #   MCM00001623/qorztDP2QHI  MCM00001824/P8rYkRI7D6M  (one day apart)
+    #   AhbnPsYYkrc/MCM00001794  L-37LV9dgxU/MCM00001748  (type differs)
+    #   MCM00001618/S3LvuQi6-yY  (both)
+    #
+    # The other 83 both-visible pairs are the INTENDED state and must stay:
+    # identify_duplicate_videos deliberately leaves a transcribed copy visible
+    # rather than hide it behind a keeper that has no transcript yet. So the
+    # test is not "both visible", it is "both visible AND both transcribed" --
+    # a state no rule in this codebase intends. Every pair in `hits` already
+    # has a transcript on both sides by construction, which is what makes this
+    # the right place to notice it.
+    relink = [h for h in hits
+              if linked(h[1], h[2]) and visible(h[1]) and visible(h[2])
+              and h not in review]
+
     print("pairs over threshold   : %d" % len(hits))
     print("  already marked       : %d" % (len(hits) - len(fresh)))
     print("  NOT marked           : %d" % len(fresh))
+    print("  marked but BOTH still published : %d" % len(relink))
     print()
     skipped_for_review = []
     for score, a, b in fresh:
@@ -337,6 +373,23 @@ def main():
                       % (score, yt_id, entry.get("date"), best, why,
                          (entry.get("title") or "")[:38]))
 
+    if relink:
+        print()
+        print("  MARKED AS DUPLICATES BUT BOTH STILL PUBLISHED -- both copies")
+        print("  are transcribed, so every derived view counts them twice.")
+        for score, a, b in relink:
+            print()
+            for yt_id in (a, b):
+                entry = video_data.get(yt_id, {})
+                base = (entry.get("upload_date") or "") + "_" + yt_id
+                has_summary = os.path.exists(os.path.join(base, base + ".summary.json"))
+                print("    %.2f %-12s %-10s %6ss %-34s summary=%s %s"
+                      % (score, yt_id, utils.meeting_date(entry),
+                         entry.get("duration"),
+                         (entry.get("meeting_type") or "")[:34],
+                         "yes" if has_summary else "no",
+                         (entry.get("title") or "")[:34]))
+
     if excerpts:
         print()
         print("  EXCERPTS (similar but very different length -- NOT marked):")
@@ -350,7 +403,16 @@ def main():
         return 0
 
     changed = 0
-    for score, a, b in fresh:
+    # `relink` joins `fresh` here rather than getting its own pass, so it
+    # inherits every guard below unchanged: manual_correction is untouchable,
+    # a skip this tool did not set is left alone, and _leading_gap can still
+    # swap the keeper or refer the pair for review instead of hiding a copy
+    # that holds content the other lacks. A re-marked pair differs from a new
+    # one only in already having a duplicate_id, and rank() decides the keeper
+    # from the entries, not from the existing link direction -- so this can
+    # correct a link that points the wrong way as well as one that never hid
+    # anything.
+    for score, a, b in fresh + relink:
         ea, eb = video_data.get(a, {}), video_data.get(b, {})
         # same keeper rules as identify_duplicate_videos
         def rank(yt_id, entry):

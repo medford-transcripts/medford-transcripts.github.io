@@ -91,16 +91,42 @@ def normalize_sponsor(s: str) -> str | None:
     return s or None
 
 def save_file(url, filename):
+    """Download url to filename unless it already exists.
 
-    if not os.path.exists(filename):
-        print("Fetching " + filename)
-        #ipdb.set_trace()
-        response = requests.get(url)
-        with open(filename, 'wb') as f:
-            f.write(response.content)
-    else:
-        pass
-        #print(filename + ' already exists')
+    Refuses to write an error page: a non-200, or a .pdf that does not start
+    with %PDF, raises instead. Because an existing file is never refetched, a
+    bad write here would have been permanent.
+    """
+    if os.path.exists(filename):
+        return
+    print("Fetching " + filename)
+    response = requests.get(url, timeout=120)
+    response.raise_for_status()
+    if filename.lower().endswith(".pdf") and not response.content.startswith(b"%PDF"):
+        raise ValueError("not a PDF (%s, %d bytes)"
+                         % (response.headers.get("content-type"), len(response.content)))
+    with open(filename, 'wb') as f:
+        f.write(response.content)
+
+
+def published_file_url(url_base, published):
+    """Download URL for one of an event's publishedFiles.
+
+    streamUrl WENT NULL on every published file, old and new, sometime
+    between 2026-09-25 (the last successful fetch) and early October: the API
+    still lists the agenda, packet and minutes, but with streamUrl None.
+    scrape() passed that None to requests.get, the exception was swallowed as
+    "failed to download", and nothing dated after 2026-09-30 arrived until
+    2026-11-18. fileId is still populated and
+    GetMeetingFileStream serves the PDF from it, so use that whenever
+    streamUrl is missing.
+    """
+    if published.get("streamUrl"):
+        return published["streamUrl"]
+    if published.get("fileId"):
+        return ("%s/v1/Meetings/GetMeetingFileStream(fileId=%s,plainText=false)"
+                % (url_base, published["fileId"]))
+    raise ValueError("published file has neither streamUrl nor fileId")
 
 def _events(url_base, headers):
     """Every event the API publishes, following OData paging.
@@ -176,9 +202,11 @@ def scrape(url_base="https://medfordma.api.civicclerk.com"):
             if not pdfname.endswith(expected_exts):
                 pdfname = pdfname + '.pdf'
             try:
-                save_file(published["streamUrl"], clean(pdfname))
-            except Exception:
-                print("failed to download " + pdfname)
+                save_file(published_file_url(url_base, published), clean(pdfname))
+            except Exception as error:
+                # say WHY: a bare "failed" hid a dead field for six weeks
+                print("failed to download %s (%s: %s)"
+                      % (pdfname, type(error).__name__, error))
 
     # resolutions and attachments hang off the AGENDA
     for agenda_id in agenda_ids:

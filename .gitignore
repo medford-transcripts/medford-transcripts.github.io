@@ -19,7 +19,7 @@ clips
 concat.txt
 # exclude voice samples for automatic speaker tracking 
 # (experimental and big)
-voices_folder
+voices_folder*
 # exclude credentials for security
 hf_token.txt
 hf_token_invalid.txt
@@ -202,3 +202,8 @@ regen_progress.txt
 # addresses.json are not tracked. sweep.json lives here too: it is the sweep's
 # working record, and the measurement it produces is reported in PENDING.md.
 video_id_frames/
+
+# EVERY PICKLE HERE IS A MODEL OR A VOICEPRINT (speaker_references.pkl,
+# embeddings.pkl, voices_folder*/). Ignored by type, because naming them one at
+# a time already missed two.
+*.pkl

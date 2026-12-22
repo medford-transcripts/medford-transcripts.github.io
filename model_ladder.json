@@ -18,13 +18,8 @@
     "score": 2
    }
   },
-  "last_maintenance": "2026-12-08T11:05:38",
-  "missing": {
-   "gemini-3-pro": [
-    "2026-12-07",
-    "2026-12-08"
-   ]
-  },
+  "last_maintenance": "2026-12-21T10:05:40",
+  "missing": {},
   "models": {
    "gemini-2.5-flash": {
     "date": "2026-12-07",
@@ -34,6 +29,11 @@
    "gemini-2.5-pro": {
     "date": "2026-12-07",
     "detail": "This model models/gemini-2.5-pro is no longer available to new users. Please update your code to use models/gemini-3.8-f",
+    "status": "retired"
+   },
+   "gemini-3-pro": {
+    "date": "2026-12-09",
+    "reason": "absent from the model list on 2026-12-07, 2026-12-08, 2026-12-09",
     "status": "retired"
    },
    "gemini-3.5-flash": {
@@ -55,10 +55,19 @@
     "detail": "You exceeded your current quota, please check your plan and billing details. For",
     "status": "paid"
    },
+   "gemini-4-helium": {
+    "date": "2026-12-18",
+    "served_by": "gemini-helium",
+    "status": "alias"
+   },
    "gemini-4-neon": {
     "date": "2026-12-07",
     "detail": "You exceeded your current quota, please check your plan and billing details. For",
     "status": "paid"
+   },
+   "gemini-helium": {
+    "date": "2026-12-18",
+    "status": "appended"
    }
   },
   "unfinished": false

@@ -373,7 +373,8 @@ def score(summary):
     return s, hits
 
 
-def _existing_bakeoff(served, bakeoff_dir=BAKEOFF_DIR):
+def _existing_bakeoff(served, bakeoff_dir=None):
+    bakeoff_dir = bakeoff_dir or BAKEOFF_DIR   # at call time, so a test can redirect it
     if not os.path.isdir(bakeoff_dir):
         return None
     for fn in sorted(os.listdir(bakeoff_dir)):

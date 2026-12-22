@@ -151,12 +151,18 @@ class Realign(unittest.TestCase):
         out = ap.realign(self.blocks, 0, 4, turns, MAPPING)
         self.assertTrue(all(b["speaker"] == "SPEAKER_01" for b in out))
 
-    def test_unknown_name_passes_through_literally(self):
+    def test_unknown_name_on_a_named_cluster_mints_a_label(self):
+        """The name goes in the mapping; the .srt only ever gets a label."""
+        mapping, minted = dict(MAPPING), []
         turns = self.turns(("Someone New", "Thank you, really appreciate this. "
                                            "Seems really well thought out. "
                                            "Completely open honors."))
-        out = ap.realign(self.blocks, 0, 4, turns, MAPPING)
-        self.assertEqual(out[0]["speaker"], "Someone New")
+        out = ap.realign(self.blocks, 0, 4, turns, mapping, minted=minted)
+        label = out[0]["speaker"]
+        self.assertNotIn(label, set(MAPPING) | {b["speaker"] for b in self.blocks})
+        self.assertEqual({b["speaker"] for b in out}, {label})
+        self.assertEqual(mapping[label], "Someone New")
+        self.assertEqual(minted, [(label, "Someone New")])
 
     def test_times_never_go_backwards(self):
         turns = self.turns(
