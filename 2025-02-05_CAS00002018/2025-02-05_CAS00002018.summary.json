@@ -1,0 +1,51 @@
+{
+ "video_id": "CAS00002018",
+ "provider": "gemini",
+ "generated_at": "2026-12-23T21:07:13Z",
+ "model": "gemini-4-hydrogen",
+ "model_requested": "gemini",
+ "transcript_sha": "e589925d8e6b3902",
+ "subject": "",
+ "overview": "City and school leaders presented Medford's annual State of the City Address, reviewing accomplishments and ongoing priorities in education, city legislation, economic development, infrastructure, and community services. No formal actions or votes were taken at the event.",
+ "items": [
+  {
+   "title": "Opening Remarks and Poet Laureate Reading",
+   "t": 4,
+   "summary": "Mayor Breanna Lungo-Koehn welcomed attendees and elected officials, followed by Poet Laureate Vijaya Sundaram reading an original poem celebrating Medford's community, unity, and diversity.",
+   "speakers": [
+    "Breanna Lungo-Koehn",
+    "Vijaya Sundaram"
+   ]
+  },
+  {
+   "title": "School Committee Update",
+   "t": 408,
+   "summary": "School Committee Vice Chair Jenny Graham highlighted the appointment of Interim Superintendent Dr. Suzanne Galusi, the $7 million override to expand the school day and fix the high school schedule, settled union contracts, ongoing building maintenance, and advancement in the MSBA process for Medford High School.",
+   "speakers": [
+    "Jenny Graham"
+   ]
+  },
+  {
+   "title": "City Council Update",
+   "t": 941,
+   "summary": "City Council President Zac Bears reviewed the council's two-year governing agenda and 99 meetings in 2024, noting the passage of nine ordinances—including budget and welcoming city ordinances—alongside ongoing zoning updates, charter review for the November ballot, and voter-approved override investments.",
+   "speakers": [
+    "Zac Bears"
+   ]
+  },
+  {
+   "title": "Mayor's State of the City Address",
+   "t": 1296,
+   "summary": "Mayor Breanna Lungo-Koehn reflected on five years in office and outlined progress on the city charter, zoning reform, Medford Square redevelopment proposals, a Wellington transformation study, affordable housing programs, street and tree maintenance, and public safety hiring and equipment upgrades.",
+   "speakers": [
+    "Breanna Lungo-Koehn"
+   ]
+  }
+ ],
+ "dropped": 0,
+ "usage": {
+  "input_tokens": 14026,
+  "output_tokens": 398,
+  "model_version": "gemini-4-hydrogen"
+ }
+}
