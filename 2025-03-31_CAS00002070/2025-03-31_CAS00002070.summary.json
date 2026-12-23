@@ -1,17 +1,17 @@
 {
  "video_id": "CAS00002070",
  "provider": "gemini",
- "generated_at": "2026-12-23T10:05:32Z",
- "model": "gemini-3.6-flash",
+ "generated_at": "2026-12-23T11:11:36Z",
+ "model": "gemini-3-flash-preview",
  "model_requested": "gemini",
- "transcript_sha": "38441d1d15656026",
- "subject": "",
- "overview": "The Medford Bicycling Advisory Commission met to discuss administrative secretary duties, community tabling events, and snow removal issues affecting local bike lanes.",
+ "transcript_sha": "e2cff1f379c42fb6",
+ "subject": "Winter Infrastructure Maintenance and Event Planning",
+ "overview": "The commission discussed logistics for upcoming community events and addressed recurring issues with snow removal and icing in bike lanes and on river paths.",
  "items": [
   {
-   "title": "Secretary Duties and Administration",
+   "title": "Secretary Roles and Meeting Minutes",
    "t": 2,
-   "summary": "The commission discussed dividing secretary duties and exploring transcription software, deferring formal approval of administrative roles to the next meeting.",
+   "summary": "The commission discussed splitting secretary duties and utilizing transcription software, deferring a formal vote on the matter until a quorum is present.",
    "speakers": [
     "Daniel Nuzzo-Mueller",
     "Jared Powell",
@@ -19,20 +19,31 @@
    ]
   },
   {
-   "title": "Upcoming Events and Tabling",
+   "title": "Circle the Square Planning",
    "t": 149,
-   "summary": "Members reviewed tabling plans for Circle the Square on June 21, confirmed the event fee is waived for city commissions, and discussed potential Bike Month activities in May.",
+   "summary": "Members coordinated volunteer tabling for the June 21st Circle the Square event and noted that city commissions are exempt from the registration fee.",
    "speakers": [
     "Daniel Nuzzo-Mueller",
-    "Jared Powell",
     "Bruce Kulik",
+    "Jared Powell",
     "Milva McDonald"
    ]
   },
   {
-   "title": "Infrastructure and Winter Snow Clearing",
+   "title": "Bike Month and School Events",
+   "t": 329,
+   "summary": "The group identified upcoming dates for Bike Month in May and the Massachusetts Walk, Bike, and Roll to School Day on May 7th.",
+   "speakers": [
+    "Milva McDonald",
+    "Daniel Nuzzo-Mueller",
+    "Bruce Kulik",
+    "Jared Powell"
+   ]
+  },
+  {
+   "title": "Snow Removal and Path Maintenance",
    "t": 532,
-   "summary": "Members discussed snow and ice blockage in bike lanes on College Avenue and Fellsway, city sidewalk plowing operations, and social media outreach for road conditions.",
+   "summary": "The commission reviewed hazardous conditions caused by snow piles and flooding on College Avenue, Fellsway, and the Mystic River paths.",
    "speakers": [
     "Daniel Nuzzo-Mueller",
     "Jared Powell",
@@ -40,12 +51,23 @@
     "Milva McDonald",
     "Jenny Graham"
    ]
+  },
+  {
+   "title": "Communication and Social Media Strategy",
+   "t": 998,
+   "summary": "Members discussed using social media to crowdsource real-time reports on path conditions after winter storms but declined to use Nextdoor for commission business.",
+   "speakers": [
+    "Milva McDonald",
+    "Bruce Kulik",
+    "Jenny Graham",
+    "Daniel Nuzzo-Mueller"
+   ]
   }
  ],
  "dropped": 0,
  "usage": {
   "input_tokens": 7186,
-  "output_tokens": 292,
-  "model_version": "gemini-3.6-flash"
+  "output_tokens": 495,
+  "model_version": "gemini-3-flash-preview"
  }
 }
