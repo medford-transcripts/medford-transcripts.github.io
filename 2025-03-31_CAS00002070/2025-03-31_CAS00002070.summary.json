@@ -1,0 +1,51 @@
+{
+ "video_id": "CAS00002070",
+ "provider": "gemini",
+ "generated_at": "2026-12-23T10:05:32Z",
+ "model": "gemini-3.6-flash",
+ "model_requested": "gemini",
+ "transcript_sha": "38441d1d15656026",
+ "subject": "",
+ "overview": "The Medford Bicycling Advisory Commission met to discuss administrative secretary duties, community tabling events, and snow removal issues affecting local bike lanes.",
+ "items": [
+  {
+   "title": "Secretary Duties and Administration",
+   "t": 2,
+   "summary": "The commission discussed dividing secretary duties and exploring transcription software, deferring formal approval of administrative roles to the next meeting.",
+   "speakers": [
+    "Daniel Nuzzo-Mueller",
+    "Jared Powell",
+    "Bruce Kulik"
+   ]
+  },
+  {
+   "title": "Upcoming Events and Tabling",
+   "t": 149,
+   "summary": "Members reviewed tabling plans for Circle the Square on June 21, confirmed the event fee is waived for city commissions, and discussed potential Bike Month activities in May.",
+   "speakers": [
+    "Daniel Nuzzo-Mueller",
+    "Jared Powell",
+    "Bruce Kulik",
+    "Milva McDonald"
+   ]
+  },
+  {
+   "title": "Infrastructure and Winter Snow Clearing",
+   "t": 532,
+   "summary": "Members discussed snow and ice blockage in bike lanes on College Avenue and Fellsway, city sidewalk plowing operations, and social media outreach for road conditions.",
+   "speakers": [
+    "Daniel Nuzzo-Mueller",
+    "Jared Powell",
+    "Bruce Kulik",
+    "Milva McDonald",
+    "Jenny Graham"
+   ]
+  }
+ ],
+ "dropped": 0,
+ "usage": {
+  "input_tokens": 7186,
+  "output_tokens": 292,
+  "model_version": "gemini-3.6-flash"
+ }
+}
