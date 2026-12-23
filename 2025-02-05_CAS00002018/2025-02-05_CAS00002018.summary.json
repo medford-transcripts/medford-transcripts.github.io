@@ -5,7 +5,7 @@
  "model": "gemini-4-hydrogen",
  "model_requested": "gemini",
  "transcript_sha": "e589925d8e6b3902",
- "subject": "",
+ "subject": "Annual State of the City Address",
  "overview": "City and school leaders presented Medford's annual State of the City Address, reviewing accomplishments and ongoing priorities in education, city legislation, economic development, infrastructure, and community services. No formal actions or votes were taken at the event.",
  "items": [
   {
@@ -47,5 +47,6 @@
   "input_tokens": 14026,
   "output_tokens": 398,
   "model_version": "gemini-4-hydrogen"
- }
+ },
+ "subject_source": "summary"
 }
