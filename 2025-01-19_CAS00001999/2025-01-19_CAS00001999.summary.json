@@ -1,0 +1,54 @@
+{
+ "video_id": "CAS00001999",
+ "provider": "gemini",
+ "generated_at": "2026-12-24T14:22:13Z",
+ "model": "gemini-4-hydrogen",
+ "model_requested": "gemini",
+ "transcript_sha": "f98421d3c21628e7",
+ "subject": "Tufts Classic Girls Basketball",
+ "overview": "Broadcast of the Medford High School girls basketball game against Somerville High School at the Tufts Classic, resulting in a 33-29 win for Medford.",
+ "items": [
+  {
+   "title": "First Quarter",
+   "t": 384,
+   "summary": "Somerville took a 7-5 lead after the first quarter using full-court press defense and offensive rebounding, while Medford's Emma Malerba exited briefly with an ankle injury.",
+   "speakers": [
+    "Anthony Petrelis",
+    "James"
+   ]
+  },
+  {
+   "title": "Second Quarter",
+   "t": 1496,
+   "summary": "The teams entered halftime tied 12-12 after Medford took an early lead through Dixon and Lily Kiley before Somerville responded with baskets from Nora Gamache and Denia Grant-Johnson.",
+   "speakers": [
+    "Anthony Petrelis",
+    "James"
+   ]
+  },
+  {
+   "title": "Third Quarter",
+   "t": 2724,
+   "summary": "Medford pulled ahead 20-17 at the end of the third quarter by converting six consecutive free throws while Somerville struggled with turnovers and missed foul shots.",
+   "speakers": [
+    "Anthony Petrelis",
+    "James"
+   ]
+  },
+  {
+   "title": "Fourth Quarter and Final Result",
+   "t": 4118,
+   "summary": "Medford defeated Somerville 33-29 to win the Tufts Classic, withstanding a late Somerville press and three-pointers from Nora Gamache through second-half free throws and a final loose-ball recovery by Emma Malerba.",
+   "speakers": [
+    "Anthony Petrelis",
+    "James"
+   ]
+  }
+ ],
+ "dropped": 0,
+ "usage": {
+  "input_tokens": 40224,
+  "output_tokens": 436,
+  "model_version": "gemini-4-hydrogen"
+ }
+}
