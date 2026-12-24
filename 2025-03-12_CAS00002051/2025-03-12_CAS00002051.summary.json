@@ -1,0 +1,56 @@
+{
+ "video_id": "CAS00002051",
+ "provider": "gemini",
+ "generated_at": "2026-12-24T01:05:35Z",
+ "model": "gemini-4-hydrogen",
+ "model_requested": "gemini",
+ "transcript_sha": "58a616a6a8801316",
+ "subject": "",
+ "overview": "This broadcast covers Medford High School boys' basketball senior night against Boston Latin at Cooper Gymnasium. Boston Latin defeated Medford 68-54, dropping the Mustangs to 11-5 and out of playoff contention.",
+ "items": [
+  {
+   "title": "Player Introductions and National Anthem",
+   "t": 0,
+   "summary": "Players and seniors for both teams were introduced before the playing of the national anthem.",
+   "speakers": []
+  },
+  {
+   "title": "First Quarter",
+   "t": 208,
+   "summary": "Boston Latin opened with an 8-0 run and held a 10-point lead at the end of the first quarter.",
+   "speakers": [
+    "Matthew Galusi"
+   ]
+  },
+  {
+   "title": "Second Quarter and Halftime",
+   "t": 1089,
+   "summary": "Boston Latin expanded its advantage behind outside shooting and defense to take a 17-point lead into halftime, despite a breakaway dunk from Medford senior Justin Marino.",
+   "speakers": [
+    "Matthew Galusi"
+   ]
+  },
+  {
+   "title": "Third Quarter",
+   "t": 2233,
+   "summary": "Boston Latin extended its margin past 20 points and led by 21 at the end of the third quarter, despite scoring pushes by Marino.",
+   "speakers": [
+    "Matthew Galusi"
+   ]
+  },
+  {
+   "title": "Fourth Quarter and Final Result",
+   "t": 3160,
+   "summary": "Boston Latin secured a 68-54 win in Medford's final home game of the season, eliminating the Mustangs from playoff contention ahead of the girls' basketball senior night the following evening.",
+   "speakers": [
+    "Matthew Galusi"
+   ]
+  }
+ ],
+ "dropped": 0,
+ "usage": {
+  "input_tokens": 26260,
+  "output_tokens": 346,
+  "model_version": "gemini-4-hydrogen"
+ }
+}
