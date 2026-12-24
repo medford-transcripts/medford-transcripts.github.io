@@ -1,0 +1,36 @@
+{
+ "video_id": "CAS00001985",
+ "provider": "gemini",
+ "generated_at": "2026-12-24T18:05:50Z",
+ "model": "gemini-4-hydrogen",
+ "model_requested": "gemini",
+ "transcript_sha": "20ecdf2bc590d067",
+ "subject": "",
+ "overview": "This recording covers a Medford High girls basketball game against Lynn Classical, with a transcript consisting mainly of crowd noise and fragmented, heavily garbled public address announcements.",
+ "items": [
+  {
+   "title": "First Half",
+   "t": 1,
+   "summary": "Crowd chants and brief public address announcements of fouls, points, and substitutions continue until an announcement marks the end of the first half.",
+   "speakers": []
+  },
+  {
+   "title": "Second Half",
+   "t": 1971,
+   "summary": "Crowd cheering and fragmented public address calls for substitutions and fouls continue through the second half.",
+   "speakers": []
+  },
+  {
+   "title": "Closing Announcement",
+   "t": 4264,
+   "summary": "A closing public address announcement references Mustang 42 and January 14th in heavily garbled audio.",
+   "speakers": []
+  }
+ ],
+ "dropped": 0,
+ "usage": {
+  "input_tokens": 6007,
+  "output_tokens": 232,
+  "model_version": "gemini-4-hydrogen"
+ }
+}
