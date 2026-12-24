@@ -5,7 +5,7 @@
  "model": "gemini-4-hydrogen",
  "model_requested": "gemini",
  "transcript_sha": "20ecdf2bc590d067",
- "subject": "",
+ "subject": "Medford High Girls Basketball vs. Lynn Classical",
  "overview": "This recording covers a Medford High girls basketball game against Lynn Classical, with a transcript consisting mainly of crowd noise and fragmented, heavily garbled public address announcements.",
  "items": [
   {
@@ -32,5 +32,6 @@
   "input_tokens": 6007,
   "output_tokens": 232,
   "model_version": "gemini-4-hydrogen"
- }
+ },
+ "subject_source": "summary"
 }
