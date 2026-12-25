@@ -1,62 +1,79 @@
 {
  "video_id": "CAS00002295",
  "provider": "gemini",
- "generated_at": "2026-12-25T06:05:59Z",
- "model": "gemini-4-hydrogen",
+ "generated_at": "2026-12-25T07:08:18Z",
+ "model": "gemini-3.6-flash",
  "model_requested": "gemini",
- "transcript_sha": "fae2980fa14feb32",
- "subject": "",
- "overview": "At its first meeting of 2026, the City Council elected its leadership, confirmed an acting city clerk, approved municipal wage adjustments and capital appropriations, and referred a review of the city's ambulance contract transition to a Committee of the Whole.",
+ "transcript_sha": "7f296f951da65584",
+ "subject": "Ambulance Contract Transition Review",
+ "overview": "The Medford City Council held its 2026 organizational meeting, electing council leadership and confirming an acting city clerk. The Council also referred a proposed review of the city's emergency medical services contract transition to a Committee of the Whole following extensive debate among officials, union representatives, and residents.",
  "items": [
   {
-   "title": "Election of Council President (26-001)",
+   "title": "Election of Council President for 2026",
    "t": 82,
-   "summary": "Elected Isaac B. \"Zac\" Bears as Council President for 2026 and administered his oath.",
+   "summary": "Elected Councilor Isaac 'Zach' Bears as Council President for 2026.",
    "speakers": [
-    "George Scarpelli",
     "Emily Lazzaro",
-    "Zac Bears",
-    "Rich Eliseo"
+    "George Scarpelli",
+    "Rich Eliseo",
+    "Zac Bears"
    ]
   },
   {
-   "title": "Election of Council Vice President (26-002)",
+   "title": "Election of Council Vice President for 2026",
    "t": 375,
-   "summary": "Elected Emily Lazzaro as Council Vice President for 2026 and administered her oath.",
+   "summary": "Elected Councilor Emily Lazzaro as Council Vice President for 2026.",
    "speakers": [
     "Zac Bears",
     "Anna Callahan",
-    "Emily Lazzaro",
-    "Rich Eliseo"
+    "Rich Eliseo",
+    "Emily Lazzaro"
    ]
   },
   {
-   "title": "City Messenger Appointment (26-003)",
+   "title": "Appointment of City Messenger for 2026–2027",
    "t": 560,
-   "summary": "Tabled the 2026–2027 City Messenger appointment after briefly discussing updating the vacant role for constituent services and council support.",
+   "summary": "Tabled discussion on filling the vacant City Messenger position to allow further consideration of updated job duties.",
    "speakers": [
     "Zac Bears",
-    "Anna Callahan"
+    "Anna Callahan",
+    "Justin Tseng"
    ]
   },
   {
-   "title": "Standing Rules, Committee Transfers, Records, and Committee Report (26-004, 26-005, 22-231)",
+   "title": "Standing Committee Rules and Transfer of Papers",
    "t": 789,
-   "summary": "Adopted prior-year standing committee rules, transferred 2025 papers to the 2026 Council as amended, and approved the December 16, 2025 meeting records and Planning and Permitting Committee report on a draft condominium conversion ordinance.",
+   "summary": "Adopted the prior year's standing committee rules and approved transferring pending papers from the 2025 Council to the 2026 Council.",
    "speakers": [
     "Zac Bears",
-    "Justin Tseng",
-    "Emily Lazzaro",
+    "Justin Tseng"
+   ]
+  },
+  {
+   "title": "Approval of Meeting Records",
+   "t": 857,
+   "summary": "Approved the meeting records of December 16, 2025.",
+   "speakers": [
+    "Zac Bears",
+    "Emily Lazzaro"
+   ]
+  },
+  {
+   "title": "Planning and Permitting Committee Report",
+   "t": 875,
+   "summary": "Approved the committee report from December 16, 2025, regarding a draft condominium conversion ordinance.",
+   "speakers": [
+    "Zac Bears",
     "Matt Leming"
    ]
   },
   {
-   "title": "Ambulance and EMS Contract Transition Review (26-011)",
-   "t": 949,
-   "summary": "Referred a resolution to hold a Committee of the Whole review of the ambulance contract transition from Armstrong Ambulance to Cataldo next Tuesday, inviting city officials, Police and Fire chiefs, the dispatch director, and both providers. Councilors, Teamsters Local 25 representative Nancy Campbell, Armstrong CEO Rich Raymond, and EMS workers and residents questioned the lack of public data and transparency, citing Armstrong's 25-year record and raising labor and staffing concerns ahead of the January 19 changeover. Chief of Staff Nina Nazarian, Fire Chief Todd Evans, and Police Chief Jack Buckley defended the procurement-exempt decision, stating Cataldo will provide equal or greater coverage and behavioral support while citing past contractual and response-time issues with Armstrong.",
+   "title": "Resolution for Review of Ambulance EMS Contract Transition",
+   "t": 971,
+   "summary": "Referred a resolution requesting a comprehensive review of the city's EMS provider transition from Armstrong Ambulance to Cataldo Ambulance to a Committee of the Whole meeting.",
    "speakers": [
-    "George Scarpelli",
     "Zac Bears",
+    "George Scarpelli",
     "Justin Tseng",
     "Matt Leming",
     "Nancy Campbell",
@@ -74,9 +91,9 @@
    ]
   },
   {
-   "title": "Common Victualler's Licenses: Wonder and Medford Hyatt Place (26-006)",
+   "title": "Common Victualler Licenses",
    "t": 6772,
-   "summary": "Approved common victualler's licenses for Wonder HDR Holdings LLC (55 Station Landing) and Colwyn Management Inc., DBA Medford Hyatt Place (116 Riverside Avenue).",
+   "summary": "Approved common victualler licenses for Wunder HDR Holdings at 55 Station Landing and Colwyn Management for the Medford Hyatt Place at 116 Riverside Ave.",
    "speakers": [
     "Zac Bears",
     "George Scarpelli",
@@ -85,9 +102,9 @@
    ]
   },
   {
-   "title": "Confirmation of Acting City Clerk (26-008)",
+   "title": "Confirmation of Acting City Clerk",
    "t": 7137,
-   "summary": "Confirmed Assistant City Clerk Richard Eliseo Jr. as Acting City Clerk following Adam Hurtubise's departure, as amended to compensate him at the City Clerk's pay rate.",
+   "summary": "Confirmed Assistant City Clerk Richard Eliseo Jr. as Acting City Clerk, amending the resolution to compensate him at the full City Clerk rate.",
    "speakers": [
     "Zac Bears",
     "George Scarpelli",
@@ -95,9 +112,9 @@
    ]
   },
   {
-   "title": "Support for Tufts SMFA Professors of the Practice (26-009)",
+   "title": "Resolution Supporting SMFA Faculty at Tufts University",
    "t": 7300,
-   "summary": "Approved a resolution supporting Tufts University School of the Museum of Fine Arts professors of the practice in contract negotiations, updated with current faculty counts and cost-of-living proposals.",
+   "summary": "Approved a resolution supporting unionized School of the Museum of Fine Arts faculty at Tufts University in their ongoing contract negotiations.",
    "speakers": [
     "Zac Bears",
     "Matt Leming",
@@ -105,9 +122,9 @@
    ]
   },
   {
-   "title": "City Services on Private Ways (26-010)",
+   "title": "Resolution on City Services and Information for Private Ways",
    "t": 7792,
-   "summary": "Approved a resolution to hold a public forum on city services on private ways, amended to request a KP Law legal memo and create a resident informational guide instead of drafting an ordinance. Councilors, DPW Commissioner Tim McGivern, and residents discussed state-law spending limits, plowing, temporary repairs, and converting private ways to public streets.",
+   "summary": "Approved a resolution as amended to coordinate with city departments to draft an informational resource for private way residents and seek legal clarification on city authority regarding private roads.",
    "speakers": [
     "Zac Bears",
     "George Scarpelli",
@@ -123,20 +140,19 @@
    ]
   },
   {
-   "title": "Municipal Union Wage Adjustments (26-012)",
+   "title": "Union Wage Adjustments Ordinance",
    "t": 9896,
-   "summary": "Waived three readings and ordained 2022–2027 wage adjustments for DPW superintendents, building inspectors, and the recreation union.",
+   "summary": "Waived three readings and ordained wage adjustments for DPW superintendents, building department inspectors, and the recreation union.",
    "speakers": [
     "Zac Bears",
     "George Scarpelli",
-    "Rich Eliseo",
-    "Justin Tseng"
+    "Rich Eliseo"
    ]
   },
   {
-   "title": "Capital Stabilization and Water Main Appropriations (26-013)",
+   "title": "Capital Stabilization Fund Appropriations",
    "t": 10048,
-   "summary": "Approved $37,223 from the Capital Stabilization Fund for a hybrid DPW SUV and $325,000 from the Water and Sewer Capital Stabilization Fund for water main replacement design.",
+   "summary": "Approved $37,223 from the Capital Stabilization Fund for a DPW vehicle and $325,000 from the Water and Sewer Capital Stabilization Fund for water main replacement design.",
    "speakers": [
     "Zac Bears",
     "Tim McGivern",
@@ -152,7 +168,7 @@
   {
    "title": "Public Participation",
    "t": 10825,
-   "summary": "Heard public comments from Robin Dooling opposing Green Line Extension permit parking fees, Simon Alcindor on ward meetings, ordinance updates, Route 60 rotary snow clearing, and board agendas, Gaston Fiore on assisted living EMS demand, and Andrew Castagnetti.",
+   "summary": "Heard public remarks regarding GLX zone permit parking fees, state maintenance near the Route 60 rotary, municipal website ordinance updates, and emergency response demands at care facilities.",
    "speakers": [
     "Zac Bears",
     "Robin Dooling",
@@ -166,8 +182,8 @@
  ],
  "dropped": 0,
  "usage": {
-  "input_tokens": 66640,
-  "output_tokens": 1789,
-  "model_version": "gemini-4-hydrogen"
+  "input_tokens": 66647,
+  "output_tokens": 1324,
+  "model_version": "gemini-3.6-flash"
  }
 }
