@@ -1,0 +1,45 @@
+{
+ "video_id": "CAS00001970",
+ "provider": "gemini",
+ "generated_at": "2026-12-25T13:10:32Z",
+ "model": "gemini-4-hydrogen",
+ "model_requested": "gemini",
+ "transcript_sha": "5e56f34c87cb36c3",
+ "subject": "",
+ "overview": "Hosts Carlos Laredo and James Cloddish recap the fall soccer season, interview the girls' and boys' hockey coaches ahead of the winter season, and promote the upcoming Thanksgiving football game.",
+ "items": [
+  {
+   "title": "Fall Soccer Season Recap",
+   "t": 0,
+   "summary": "Hosts Carlos Laredo and James Cloddish review the fall season, noting that the boys' soccer team struggled while the girls' soccer team reached the playoffs before losing to Boston Latin.",
+   "speakers": [
+    "Carlos Laredo",
+    "James Cloddish"
+   ]
+  },
+  {
+   "title": "Winter Hockey Coach Interviews",
+   "t": 61,
+   "summary": "Girls' hockey coach Miss Anzilli and new boys' hockey head coach Ned discuss league and schedule challenges, roster depth and building player numbers, and goals of reaching the state tournament.",
+   "speakers": [
+    "Carlos Laredo",
+    "Miss Anzilli",
+    "Ned"
+   ]
+  },
+  {
+   "title": "Winter Coverage and Thanksgiving Football Promotion",
+   "t": 239,
+   "summary": "James Cloddish closes the episode by previewing upcoming winter sports coverage and promoting the Thanksgiving football game.",
+   "speakers": [
+    "James Cloddish"
+   ]
+  }
+ ],
+ "dropped": 0,
+ "usage": {
+  "input_tokens": 3385,
+  "output_tokens": 322,
+  "model_version": "gemini-4-hydrogen"
+ }
+}

@@ -5,7 +5,7 @@
  "model": "gemini-3-flash-preview",
  "model_requested": "gemini",
  "transcript_sha": "c0d66a16aece7c5b",
- "subject": "",
+ "subject": "Medford High School Fall Sports Review",
  "overview": "The broadcast reviewed the current standings and performance of Medford High School fall sports programs, highlighting the golf team's GBL championship and significant turnarounds in the football and boys soccer seasons. Hosts also conducted interviews with the band president and the football captain regarding team culture and upcoming competitions.",
  "items": [
   {
@@ -102,5 +102,6 @@
   "input_tokens": 7713,
   "output_tokens": 819,
   "model_version": "gemini-3-flash-preview"
- }
+ },
+ "subject_source": "summary"
 }
