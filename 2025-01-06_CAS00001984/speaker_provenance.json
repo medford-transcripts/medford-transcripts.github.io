@@ -1,0 +1,34 @@
+{
+    "SPEAKER_00": {
+        "value": "CAS00002129_SPEAKER_01",
+        "source": "embedding_match",
+        "score": 0.9222938269852197,
+        "from": "CAS00001999_SPEAKER_02",
+        "at": "2026-12-25T20:17:29Z",
+        "previous": "SPEAKER_00"
+    },
+    "SPEAKER_01": {
+        "value": "Matthew Galusi",
+        "source": "embedding_match",
+        "score": 0.9076685318577288,
+        "from": "CAS00002051_SPEAKER_02",
+        "at": "2026-12-25T20:17:29Z",
+        "previous": "SPEAKER_01"
+    },
+    "SPEAKER_02": {
+        "value": "CAS00002051_SPEAKER_05",
+        "source": "embedding_match",
+        "score": 0.916625170574466,
+        "from": "CAS00002051_SPEAKER_05",
+        "at": "2026-12-25T20:17:29Z",
+        "previous": "SPEAKER_02"
+    },
+    "SPEAKER_03": {
+        "value": "Unidentified",
+        "source": "embedding_match",
+        "score": 0.9469928271585332,
+        "from": "CAS00001999_SPEAKER_00",
+        "at": "2026-12-25T20:17:29Z",
+        "previous": "SPEAKER_03"
+    }
+}
