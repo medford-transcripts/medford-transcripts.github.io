@@ -5,7 +5,7 @@
  "model": "gemini-3.6-flash",
  "model_requested": "gemini",
  "transcript_sha": "d0d106e837ca8d7d",
- "subject": "",
+ "subject": "Medford High School Fall Sports",
  "overview": "Hosts James Klugisch and Carlos Laredo provided updates on Medford High School's fall sports teams and interviewed girls soccer captain Cece Colombo.",
  "items": [
   {
@@ -84,5 +84,6 @@
   "input_tokens": 4630,
   "output_tokens": 568,
   "model_version": "gemini-3.6-flash"
- }
+ },
+ "subject_source": "summary"
 }
