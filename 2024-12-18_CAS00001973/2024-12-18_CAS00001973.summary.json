@@ -5,7 +5,7 @@
  "model": "gemini-3.6-flash",
  "model_requested": "gemini",
  "transcript_sha": "9daecc6490bb42bc",
- "subject": "",
+ "subject": "Medford Fall Sports Recaps and Athlete Interviews",
  "overview": "Hosts recapped recent results and upcoming schedules for Medford fall sports teams. They also interviewed boys' soccer captain Arthur and silver-medal crew rowers Owen Barzak Kroll and Jaden Wu.",
  "items": [
   {
@@ -53,5 +53,6 @@
   "input_tokens": 4860,
   "output_tokens": 334,
   "model_version": "gemini-3.6-flash"
- }
+ },
+ "subject_source": "summary"
 }
