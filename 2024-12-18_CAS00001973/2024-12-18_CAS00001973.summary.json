@@ -1,0 +1,57 @@
+{
+ "video_id": "CAS00001973",
+ "provider": "gemini",
+ "generated_at": "2026-12-25T10:10:00Z",
+ "model": "gemini-3.6-flash",
+ "model_requested": "gemini",
+ "transcript_sha": "9daecc6490bb42bc",
+ "subject": "",
+ "overview": "Hosts recapped recent results and upcoming schedules for Medford fall sports teams. They also interviewed boys' soccer captain Arthur and silver-medal crew rowers Owen Barzak Kroll and Jaden Wu.",
+ "items": [
+  {
+   "title": "Fall Sports Season Recaps",
+   "t": 6,
+   "summary": "Hosts reviewed recent performances, records, and upcoming matches across football, soccer, cross-country, crew, and volleyball.",
+   "speakers": [
+    "James Cluggish",
+    "Carlos Laredo"
+   ]
+  },
+  {
+   "title": "Student Athlete Interview: Arthur",
+   "t": 191,
+   "summary": "Boys' soccer captain Arthur answered quick questions about team preferences and teammates during a hallway interview.",
+   "speakers": [
+    "James Cluggish",
+    "Carlos Laredo",
+    "Arthur"
+   ]
+  },
+  {
+   "title": "Mustang Athlete of the Week: Owen Barzak Kroll",
+   "t": 231,
+   "summary": "Crew athlete Owen Barzak Kroll discussed building team confidence, mentoring newer rowers, and pushing for boat improvements.",
+   "speakers": [
+    "James Cluggish",
+    "Carlos Laredo",
+    "Owen Barzak Kroll"
+   ]
+  },
+  {
+   "title": "Mustang Athlete of the Week: Jaden Wu",
+   "t": 392,
+   "summary": "Crew athlete Jaden Wu shared insights on updated practice efficiency under new coaching and goals for the fall season.",
+   "speakers": [
+    "James Cluggish",
+    "Carlos Laredo",
+    "Jaden Wu"
+   ]
+  }
+ ],
+ "dropped": 0,
+ "usage": {
+  "input_tokens": 4860,
+  "output_tokens": 334,
+  "model_version": "gemini-3.6-flash"
+ }
+}
