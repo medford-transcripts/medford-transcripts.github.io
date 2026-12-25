@@ -1,0 +1,66 @@
+{
+ "video_id": "CAS00001964",
+ "provider": "gemini",
+ "generated_at": "2026-12-25T16:09:21Z",
+ "model": "gemini-3-flash-preview",
+ "model_requested": "gemini",
+ "transcript_sha": "2961ae97f0f46eb2",
+ "subject": "Claus Brothers Reunion and Holiday Special",
+ "overview": "Hostess Laura Duggan conducted a holiday special featuring a fictional visit to the North Pole for a reunion between Santa Claus and his brothers. The program included a history of Saint Nicholas and a reading of the poem \"The Night Before Christmas.\"",
+ "items": [
+  {
+   "title": "Introduction and North Pole Journey",
+   "t": 1,
+   "summary": "Hostess Laura Duggan introduced the Christmas special and traveled to the North Pole to visit the Claus family.",
+   "speakers": [
+    "Laura Duggan",
+    "Day"
+   ]
+  },
+  {
+   "title": "History of Saint Nicholas",
+   "t": 135,
+   "summary": "Mrs. Claus provided a history of Santa Claus, describing his origins as a 3rd-century monk and the development of the gift-giving tradition.",
+   "speakers": [
+    "Laura Duggan",
+    "Mrs. Claus"
+   ]
+  },
+  {
+   "title": "Santa Claus Gift List and Preparations",
+   "t": 219,
+   "summary": "Santa Claus accepted a holiday gift list from the host and discussed his upcoming reunion with his siblings.",
+   "speakers": [
+    "Laura Duggan",
+    "Santa Claus",
+    "Mrs. Claus"
+   ]
+  },
+  {
+   "title": "The Claus Brothers Reunion",
+   "t": 304,
+   "summary": "Santa's brothers, professional athlete Brady Claus and musician Elvis Claus, arrived to discuss childhood memories and receive magical holiday gifts.",
+   "speakers": [
+    "Santa Claus",
+    "Brady Claus",
+    "Elvis Claus",
+    "Laura Duggan"
+   ]
+  },
+  {
+   "title": "Reading of The Night Before Christmas",
+   "t": 576,
+   "summary": "Hostess Laura Duggan performed a full reading of the classic poem \"The Night Before Christmas\" by Clement C. Moore.",
+   "speakers": [
+    "Laura Duggan",
+    "Santa Claus"
+   ]
+  }
+ ],
+ "dropped": 0,
+ "usage": {
+  "input_tokens": 6859,
+  "output_tokens": 453,
+  "model_version": "gemini-3-flash-preview"
+ }
+}
