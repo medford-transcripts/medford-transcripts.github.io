@@ -5,7 +5,7 @@
  "model": "gemini-4-hydrogen",
  "model_requested": "gemini",
  "transcript_sha": "8d5a8f0513b4cb00",
- "subject": "",
+ "subject": "Medford High School Sports Recap",
  "overview": "Hosts James Kluges and Carlos Laredo recapped recent Medford High School football, soccer, cross-country, and volleyball results and interviewed athletes Emma Beartley and Savannah Nash.",
  "items": [
   {
@@ -51,5 +51,6 @@
   "input_tokens": 3327,
   "output_tokens": 458,
   "model_version": "gemini-4-hydrogen"
- }
+ },
+ "subject_source": "summary"
 }

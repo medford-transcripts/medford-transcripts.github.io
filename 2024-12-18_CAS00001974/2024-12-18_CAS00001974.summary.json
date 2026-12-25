@@ -1,0 +1,46 @@
+{
+ "video_id": "CAS00001974",
+ "provider": "gemini",
+ "generated_at": "2026-12-25T09:05:39Z",
+ "model": "gemini-4-hydrogen",
+ "model_requested": "gemini",
+ "transcript_sha": "75a5d7b8318f3915",
+ "subject": "",
+ "overview": "Hosts Carlos Herrera and James Klugisch reviewed upcoming Medford sports schedules and interviewed football captain Gui and newly named volleyball captain Ella Malkiano.",
+ "items": [
+  {
+   "title": "Medford Sports Schedule and Season Updates",
+   "t": 0,
+   "summary": "Hosts previewed upcoming games and recent records for the Medford volleyball, football, rowing, golf, and cross country teams.",
+   "speakers": [
+    "James Klugisch",
+    "Carlos Herrera"
+   ]
+  },
+  {
+   "title": "Interview with Football Captain Gui",
+   "t": 80,
+   "summary": "Football captain Gui discussed increased team intensity after an 0-2 start, his pre-game routine, halftime motivation against Everett, and his outlook for upcoming games.",
+   "speakers": [
+    "Carlos Herrera",
+    "James Klugisch",
+    "Gui"
+   ]
+  },
+  {
+   "title": "Interview with Volleyball Captain Ella Malkiano",
+   "t": 196,
+   "summary": "Newly named volleyball captain and Medford Athlete of the Week Ella Malkiano shared her favorite post-practice meal, hype song, and view on listening to the team as a captain.",
+   "speakers": [
+    "James Klugisch",
+    "Ella Malkiano"
+   ]
+  }
+ ],
+ "dropped": 0,
+ "usage": {
+  "input_tokens": 2820,
+  "output_tokens": 242,
+  "model_version": "gemini-4-hydrogen"
+ }
+}
