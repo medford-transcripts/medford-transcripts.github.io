@@ -1,0 +1,50 @@
+{
+ "video_id": "CAS00001969",
+ "provider": "gemini",
+ "generated_at": "2026-12-26T17:07:45Z",
+ "model": "gemini-3.6-flash",
+ "model_requested": "gemini",
+ "transcript_sha": "c18f5d66970774e6",
+ "subject": "137th Thanksgiving Day Football Game",
+ "overview": "Medford High School defeated Malden High School 34-14 in the 137th Thanksgiving Day football game. Justin Marino led Medford with multiple rushing touchdowns to secure the victory.",
+ "items": [
+  {
+   "title": "First Quarter",
+   "t": 1,
+   "summary": "Medford took an early 6-0 lead following an eight-minute opening drive capped by a Justin Marino touchdown run.",
+   "speakers": [
+    "Anthony Petrelis"
+   ]
+  },
+  {
+   "title": "Second Quarter",
+   "t": 1370,
+   "summary": "Malden briefly took an 8-6 lead on a Jaden McGuffey touchdown run before Justin Marino scored on a long counter run to give Medford a 14-8 lead at halftime.",
+   "speakers": [
+    "Anthony Petrelis"
+   ]
+  },
+  {
+   "title": "Third Quarter",
+   "t": 3568,
+   "summary": "Medford extended its lead to 28-8 after Nathan Brew forced a fumble and Justin Marino added two more rushing touchdowns.",
+   "speakers": [
+    "Anthony Petrelis"
+   ]
+  },
+  {
+   "title": "Fourth Quarter",
+   "t": 5243,
+   "summary": "Prince Xavier scored a rushing touchdown to increase Medford's lead to 34-8 before Malden added a late touchdown by Jaden McGuffey in the final minute.",
+   "speakers": [
+    "Anthony Petrelis"
+   ]
+  }
+ ],
+ "dropped": 0,
+ "usage": {
+  "input_tokens": 59923,
+  "output_tokens": 394,
+  "model_version": "gemini-3.6-flash"
+ }
+}
