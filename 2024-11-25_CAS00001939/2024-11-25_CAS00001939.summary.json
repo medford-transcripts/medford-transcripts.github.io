@@ -1,0 +1,69 @@
+{
+ "video_id": "CAS00001939",
+ "provider": "gemini",
+ "generated_at": "2026-12-26T21:10:56Z",
+ "model": "gemini-3.8-flash",
+ "model_requested": "gemini",
+ "transcript_sha": "0acb7a9ee85a1bc3",
+ "subject": "Purple Heart City Dedication",
+ "overview": "The City of Medford held a dedication ceremony officially designating the municipality as a Purple Heart City and unveiling a new memorial. Guest speakers and officials commemorated local service members who were wounded or killed in action.",
+ "items": [
+  {
+   "title": "Opening Remarks and Pledge of Allegiance",
+   "t": 6,
+   "summary": "Director of Veteran Services Veronica Shaw welcomed attendees, outlined the significance of the Purple Heart City designation, and led the Pledge of Allegiance.",
+   "speakers": [
+    "Veronica Shaw"
+   ]
+  },
+  {
+   "title": "Mayor's Remarks",
+   "t": 243,
+   "summary": "Mayor Breanna Lungo-Koehn spoke on designating Medford as a Purple Heart City and honored local recipients, highlighting World War II Private Kenneth E. Miller.",
+   "speakers": [
+    "Breanna Lungo-Koehn"
+   ]
+  },
+  {
+   "title": "Remarks from City Councilmember Leming",
+   "t": 419,
+   "summary": "City Councilmember Matt Leming shared the historical origins of the Purple Heart dating back to George Washington's Badge of Military Merit and thanked veterans and their families.",
+   "speakers": [
+    "Matt Leming"
+   ]
+  },
+  {
+   "title": "Poetry Reading by Christine Pierce",
+   "t": 672,
+   "summary": "Following a tribute by Shaw to World War II Purple Heart recipient James W. Pierce, his daughter Christine Pierce read the poem 'Forget Me Not.'",
+   "speakers": [
+    "Veronica Shaw",
+    "Christine Pierce"
+   ]
+  },
+  {
+   "title": "Keynote Address by Secretary John Santiago",
+   "t": 871,
+   "summary": "Secretary of the Executive Office of Veterans Services John Santiago delivered the keynote address emphasizing the Commonwealth's commitment to supporting veterans and recognizing Medford's inclusion in the National Purple Heart Trail.",
+   "speakers": [
+    "Veronica Shaw",
+    "John Santiago"
+   ]
+  },
+  {
+   "title": "Proclamation Reading, Monument Unveiling, and Closing",
+   "t": 1245,
+   "summary": "Constance Shaw read Mayor Lungo-Koehn's proclamation declaring Medford a Purple Heart City and recognizing August 7 annually as Purple Heart Day while the monument was unveiled.",
+   "speakers": [
+    "Veronica Shaw",
+    "Constance Shaw"
+   ]
+  }
+ ],
+ "dropped": 0,
+ "usage": {
+  "input_tokens": 6607,
+  "output_tokens": 552,
+  "model_version": "gemini-3.8-flash"
+ }
+}
