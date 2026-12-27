@@ -5,7 +5,7 @@
  "model": "gemini-4-hydrogen",
  "model_requested": "gemini",
  "transcript_sha": "c66910f8d2cf024e",
- "subject": "",
+ "subject": "Medford vs. Chelsea High School Football Game",
  "overview": "Medford High School hosted Chelsea High School in a football game at Hormel Stadium. The Medford Mustangs defeated the Chelsea Red Devils 36-8.",
  "items": [
   {
@@ -44,5 +44,6 @@
   "input_tokens": 12118,
   "output_tokens": 423,
   "model_version": "gemini-4-hydrogen"
- }
+ },
+ "subject_source": "summary"
 }
