@@ -1,48 +1,48 @@
 {
  "video_id": "CAS00001929",
  "provider": "gemini",
- "generated_at": "2026-12-27T16:11:32Z",
+ "generated_at": "2026-12-27T17:09:31Z",
  "model": "gemini-4-hydrogen",
  "model_requested": "gemini",
- "transcript_sha": "537888c3ee153990",
+ "transcript_sha": "c66910f8d2cf024e",
  "subject": "",
- "overview": "Medford High School defeated Chelsea High School 36-8 in a varsity football game at Hormel Stadium on October 24, 2024.",
+ "overview": "Medford High School hosted Chelsea High School in a football game at Hormel Stadium. The Medford Mustangs defeated the Chelsea Red Devils 36-8.",
  "items": [
   {
    "title": "Pregame Introductions and National Anthem",
    "t": 14,
-   "summary": "The announcer introduced the Chelsea and Medford coaches and captains, delivered an MIAA sportsmanship reminder, and presented the Medford High Mustang Marching Band under Michael Dampier performing the National Anthem.",
+   "summary": "The announcer introduced the visiting Chelsea High School Red Devils and the Medford High School Mustangs, reminded attendees of sportsmanship rules, and presented the Medford High School Mustang Marching Band performing the National Anthem.",
    "speakers": []
   },
   {
    "title": "First Quarter",
    "t": 362,
-   "summary": "Medford kicked off to Chelsea, and both teams traded scoreless drives—including a Medford defensive stand on downs inside its own 15-yard line—to end the quarter tied 0-0.",
+   "summary": "Both Chelsea and Medford failed to score on their opening possessions, ending the first quarter tied 0-0.",
    "speakers": []
   },
   {
    "title": "Second Quarter",
    "t": 1829,
-   "summary": "Medford scored three touchdowns—a pass to Prince Xavier with a successful two-point conversion and two rushing touchdowns by number 10 with one successful two-point conversion—to lead 22-0 at halftime.",
+   "summary": "Medford took a 22-0 halftime lead on a touchdown pass to Prince Xavier, two touchdown runs by number 10 Marino, and two successful two-point conversions.",
    "speakers": []
   },
   {
    "title": "Third Quarter",
    "t": 4208,
-   "summary": "Justin Marino scored a rushing touchdown that put him at 1,000 yards for the season, and Prince Xavier added a rushing touchdown and two-point conversion to give Medford a 36-0 lead.",
+   "summary": "Medford extended its lead to 36-0 as Justin Marino surpassed 1,000 rushing yards for the season on a touchdown run and Prince Xavier added another rushing touchdown and a two-point conversion.",
    "speakers": []
   },
   {
-   "title": "Fourth Quarter",
+   "title": "Fourth Quarter and Final Score",
    "t": 5955,
-   "summary": "After both teams traded fumbles, Chelsea scored a touchdown and two-point conversion with 3:25 remaining before Medford closed out the 36-8 victory.",
+   "summary": "After the teams traded fumbles, Chelsea scored a touchdown and two-point conversion, and Medford won by a final score of 36-8.",
    "speakers": []
   }
  ],
  "dropped": 0,
  "usage": {
   "input_tokens": 12118,
-  "output_tokens": 451,
+  "output_tokens": 423,
   "model_version": "gemini-4-hydrogen"
  }
 }
