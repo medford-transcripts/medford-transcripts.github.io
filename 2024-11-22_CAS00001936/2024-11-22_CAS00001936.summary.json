@@ -1,0 +1,50 @@
+{
+ "video_id": "CAS00001936",
+ "provider": "gemini",
+ "generated_at": "2026-12-27T01:06:55Z",
+ "model": "gemini-4-hydrogen",
+ "model_requested": "gemini",
+ "transcript_sha": "b591abe92ea679ea",
+ "subject": "Mustang Puff Flag Football Game",
+ "overview": "The junior and senior classes competed in the second annual Mustang Puff flag football game at Hormel Stadium. After trailing 28-14 at halftime and facing a two-score deficit late in the second half, the seniors rallied to defeat the juniors.",
+ "items": [
+  {
+   "title": "Pre-Game Introductions and National Anthem",
+   "t": 0,
+   "summary": "The junior and senior classes were introduced, followed by the ceremonial coin toss, team photos, and the singing of the national anthem by Sophia Ismael.",
+   "speakers": [
+    "Sophia Ismael"
+   ]
+  },
+  {
+   "title": "First Half",
+   "t": 500,
+   "summary": "The juniors took a 28-14 halftime lead over the seniors, scoring four touchdowns—including an interception return—while the seniors scored twice and had a final-play touchdown overturned.",
+   "speakers": []
+  },
+  {
+   "title": "Halftime and Early Second Half",
+   "t": 2170,
+   "summary": "Following a brief two-minute halftime, the two teams traded touchdowns and defensive stops, with the juniors extending their lead to 42-28 on a drive the announcers noted included extra downs.",
+   "speakers": []
+  },
+  {
+   "title": "Second-Half Comeback",
+   "t": 3499,
+   "summary": "Trailing by two scores, the seniors battled back through multiple touchdowns by Michael Patch and tied the game at 56-56 with 1:18 left when Patch returned an interception for a score.",
+   "speakers": []
+  },
+  {
+   "title": "Final Minute and Game-Winning Drive",
+   "t": 4841,
+   "summary": "An instant-replay review overturned a fourth-down junior completion to give the seniors possession with 52 seconds remaining, allowing Michael Patch to score the go-ahead touchdown before a senior interception sealed the win.",
+   "speakers": []
+  }
+ ],
+ "dropped": 0,
+ "usage": {
+  "input_tokens": 15879,
+  "output_tokens": 490,
+  "model_version": "gemini-4-hydrogen"
+ }
+}
