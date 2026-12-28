@@ -1,0 +1,60 @@
+{
+ "video_id": "CAS00001910",
+ "provider": "gemini",
+ "generated_at": "2026-12-28T23:09:12Z",
+ "model": "gemini-3.8-flash",
+ "model_requested": "gemini",
+ "transcript_sha": "8242f6860325e99a",
+ "subject": "",
+ "overview": "Medford High School hosted Northeast Metro Tech in a varsity football game at Hormel Stadium. The Medford Mustangs defeated the Northeast Knights by a final score of 20 to 6.",
+ "items": [
+  {
+   "title": "Pre-Game Ceremony and Moment of Silence",
+   "t": 78,
+   "summary": "The stadium observed a moment of silence in memory of longtime coach Joe Rossetti prior to the national anthem and kickoff.",
+   "speakers": [
+    "CAS00002583_SPEAKER_07"
+   ]
+  },
+  {
+   "title": "First Quarter",
+   "t": 481,
+   "summary": "Both teams traded turnovers and defensive stops, ending the opening quarter tied 0-0.",
+   "speakers": [
+    "CAS00002129_SPEAKER_01",
+    "CAS00002583_SPEAKER_07"
+   ]
+  },
+  {
+   "title": "Second Quarter",
+   "t": 1537,
+   "summary": "Medford opened the scoring on a Justin Marino touchdown run, and Northeast answered with a rushing touchdown to head into halftime tied 6-6.",
+   "speakers": [
+    "CAS00002129_SPEAKER_01",
+    "CAS00002583_SPEAKER_07"
+   ]
+  },
+  {
+   "title": "Third Quarter",
+   "t": 2918,
+   "summary": "Marino scored another touchdown and converted a two-point rush, followed by a Medford fourth-down defensive stop at the goal line to maintain a 14-6 lead.",
+   "speakers": [
+    "CAS00002129_SPEAKER_01"
+   ]
+  },
+  {
+   "title": "Fourth Quarter",
+   "t": 4336,
+   "summary": "Medford secured a 20-6 victory after scoring on a 49-yard touchdown run and making a final defensive stop on fourth down.",
+   "speakers": [
+    "CAS00002129_SPEAKER_01"
+   ]
+  }
+ ],
+ "dropped": 0,
+ "usage": {
+  "input_tokens": 32240,
+  "output_tokens": 505,
+  "model_version": "gemini-3.8-flash"
+ }
+}
