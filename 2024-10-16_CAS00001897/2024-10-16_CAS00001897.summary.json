@@ -1,49 +1,46 @@
 {
  "video_id": "CAS00001897",
  "provider": "gemini",
- "generated_at": "2026-12-28T13:11:15Z",
- "model": "gemini-3.6-flash",
+ "generated_at": "2026-12-28T14:09:02Z",
+ "model": "gemini-4-hydrogen",
  "model_requested": "gemini",
- "transcript_sha": "9fe0e16d99019279",
- "subject": "School District Capital Plan Review",
- "overview": "The Strategic & Capital Planning Subcommittee reviewed and updated the Medford Public Schools capital plan, evaluating existing projects alongside new facility requests submitted by school leaders. The committee categorized priority items and laid out steps to refine project costs and funding eligibility ahead of its next meeting.",
+ "transcript_sha": "14fe6c67cd18be3c",
+ "subject": "",
+ "overview": "The Strategic and Capital Planning Subcommittee met to review last year's capital plan, add new district-wide project requests, and begin categorizing projects for prioritization ahead of the budget season. No funding votes were taken; the subcommittee continued the meeting to November 19 to finalize recommendations for a December Committee of the Whole.",
  "items": [
   {
-   "title": "Call to Order and Capital Planning Overview",
-   "t": 1,
-   "summary": "Member Jenny Graham opened the remote subcommittee meeting and outlined the capital planning framework designed to prepare facility priorities prior to municipal budget season.",
+   "title": "Capital Planning Process Overview",
+   "t": 74,
+   "summary": "Chair Jenny Graham outlined the goal of updating and prioritizing the district capital plan ahead of operating budget season in alignment with the committee's spring policy, including tagging projects for Community Preservation Act and net school spending eligibility.",
    "speakers": [
-    "Jenny Graham",
-    "Paul Ruseau",
-    "Marice Edouard-Vincent"
+    "Jenny Graham"
    ]
   },
   {
-   "title": "Review of Existing Capital Plan",
+   "title": "Review of Prior Capital Plan",
    "t": 320,
-   "summary": "The subcommittee reviewed projects on the June capital plan submitted to MSBA, including LED light replacements, HVAC overhauls, roof monitoring, plaza settling, and the approved Brooks hot water heater replacement.",
+   "summary": "Graham reviewed the June capital plan submitted to the MSBA—covering LED lighting, Andrews solar and battery work, McGlynn and Andrews HVAC, roofs, security, playgrounds, and Curtis Tufts repairs—and noted that the $267,000 Brooks hot water heater project was approved in October 2024 and is underway.",
    "speakers": [
     "Jenny Graham",
+    "Marice Edouard-Vincent",
     "Paul Ruseau",
-    "Peter Cushing",
-    "Marice Edouard-Vincent"
+    "Peter Cushing"
    ]
   },
   {
-   "title": "New Capital and Maintenance Requests",
+   "title": "New Capital Project Requests",
    "t": 767,
-   "summary": "Dr. Peter Cushing presented new building requests collected from principals, including security system upgrades, high school elevator motor repairs, bike rack installations, door sweeps, pest mitigation, and network closet cooling unit replacements.",
+   "summary": "Peter Cushing reported new requests from building leaders via Operations Hero, including $1.9 million for security and keyless locks after a grant did not come through, $200,000–$250,000 for network closet mini-splits, $20,000–$25,000 for a Medford High freight elevator motor, $20,000–$40,000 for a Curtis Tufts historic assessment, bike racks, and pest-mitigation door sweeps and dumpsters.",
    "speakers": [
-    "Peter Cushing",
     "Jenny Graham",
-    "Paul Ruseau",
-    "Erika Reinfeld"
+    "Peter Cushing",
+    "Paul Ruseau"
    ]
   },
   {
-   "title": "Project Bundling and Maintenance Strategy",
+   "title": "Project Bundling, Recommissioning, and Maintenance",
    "t": 1576,
-   "summary": "The subcommittee discussed bundling related projects—such as McGlynn roof assessments and network closet cooling with the HVAC replacement—and emphasized shifting from reactive break-fix repairs to scheduled preventive maintenance.",
+   "summary": "Members and Cushing discussed bundling McGlynn roof and electrification assessments with the $20 million HVAC project, noted 12-month lead times and district costs for electrical transformer upgrades, and emphasized shifting from break-fix repairs to preventative maintenance.",
    "speakers": [
     "Erika Reinfeld",
     "Jenny Graham",
@@ -52,9 +49,9 @@
    ]
   },
   {
-   "title": "Capital Plan Categorization and Next Steps",
-   "t": 2572,
-   "summary": "The subcommittee organized requests into funded, near-term, and long-term priority categories and agreed to review cost estimates and Net School Spending eligibility before the next meeting.",
+   "title": "Project Categorization and Continuation",
+   "t": 2567,
+   "summary": "The subcommittee sorted projects into funded, HVAC-bundled, near-term, and future buckets—including a $45,500 design and management quote for McGlynn and Andrews plaza ADA remediation—and requested offline eligibility tagging and cost follow-ups before continuing the meeting to November 19.",
    "speakers": [
     "Jenny Graham",
     "Erika Reinfeld",
@@ -62,22 +59,12 @@
     "Paul Ruseau",
     "Marice Edouard-Vincent"
    ]
-  },
-  {
-   "title": "Continuation of Meeting",
-   "t": 4120,
-   "summary": "The subcommittee voted to continue the capital planning meeting to November 19, 2024.",
-   "speakers": [
-    "Jenny Graham",
-    "Paul Ruseau",
-    "Erika Reinfeld"
-   ]
   }
  ],
  "dropped": 0,
  "usage": {
-  "input_tokens": 17966,
-  "output_tokens": 590,
-  "model_version": "gemini-3.6-flash"
+  "input_tokens": 18064,
+  "output_tokens": 765,
+  "model_version": "gemini-4-hydrogen"
  }
 }
