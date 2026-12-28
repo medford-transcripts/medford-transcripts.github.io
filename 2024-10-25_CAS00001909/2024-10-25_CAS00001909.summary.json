@@ -1,48 +1,48 @@
 {
  "video_id": "CAS00001909",
  "provider": "gemini",
- "generated_at": "2026-12-28T00:05:35Z",
+ "generated_at": "2026-12-28T01:14:33Z",
  "model": "gemini-4-hydrogen",
  "model_requested": "gemini",
- "transcript_sha": "b6033d5096e4a2cb",
+ "transcript_sha": "29ec6c3741120b8a",
  "subject": "Medford vs. Lynn English Football Game",
- "overview": "Medford High School hosted Lynn English High School in an MIA-sanctioned football game at Hormel Stadium. After trailing 12-0 at halftime, Medford rallied in the second half to secure a 20-18 comeback victory and improve to 4-3.",
+ "overview": "Medford High School hosted Lynn English in a varsity football game at Hormel Stadium. After trailing 12-0 at halftime, Medford rallied in the second half to defeat Lynn English 20-18.",
  "items": [
   {
-   "title": "Pregame Ceremonies and Opening Kickoff",
+   "title": "Pregame and National Anthem",
    "t": 2,
-   "summary": "Medford won the coin toss and deferred, sportsmanship rules and the National Anthem performed by the Mustang Marching Band under Michael Vanpeer were presented, and Medford kicked off to Lynn English.",
+   "summary": "Medford won the coin toss and deferred, followed by a sportsmanship announcement and the National Anthem performed by the Mustang Marching Band under the direction of Michael Vanpeer.",
    "speakers": []
   },
   {
    "title": "First Quarter",
-   "t": 278,
-   "summary": "Following punts by both teams and multiple penalties, Lynn English scored on a rushing touchdown by Xavier Beauchamp and missed the two-point conversion to lead 6-0 at the end of the quarter.",
+   "t": 198,
+   "summary": "Following early punts and penalties by both teams, Lynn English scored on a rushing touchdown by Xavier Beauchamp and missed the two-point conversion to take a 6-0 lead.",
    "speakers": []
   },
   {
    "title": "Second Quarter",
    "t": 1868,
-   "summary": "Medford turned the ball over on downs and later intercepted a fourth-down pass at the two-yard line before punting, and Lynn English added a second rushing touchdown while failing the two-point try to take a 12-0 halftime lead.",
+   "summary": "Medford stopped one Lynn English drive with an interception at the two-yard line, but Lynn English scored a second rushing touchdown and missed the two-point try to lead 12-0 at halftime.",
    "speakers": []
   },
   {
    "title": "Third Quarter",
    "t": 3589,
-   "summary": "Medford answered with a rushing touchdown by Justin Marino and a touchdown pass following a recovered Lynn English bad snap, missing both two-point conversions to tie the game 12-12 entering the fourth quarter.",
+   "summary": "Medford tied the game 12-12 on a rushing touchdown by Justin Marino and a subsequent touchdown pass following a Medford fumble recovery, with both two-point conversion attempts failing.",
    "speakers": []
   },
   {
-   "title": "Fourth Quarter",
+   "title": "Fourth Quarter and Final Result",
    "t": 5318,
-   "summary": "Lynn English scored an early rushing touchdown to go up 18-12, but Medford responded with a touchdown pass and a two-point conversion run by Marino to take a 20-18 lead. Medford then recovered a Lynn English fumble and converted a late fourth down to seal the victory.",
+   "summary": "After Lynn English scored to lead 18-12, Medford answered with a touchdown pass and a successful two-point conversion run by Justin Marino to take a 20-18 lead. Medford then recovered a Lynn English fumble and ran out the clock in victory formation to secure the comeback win and improve to 4-3.",
    "speakers": []
   }
  ],
  "dropped": 0,
  "usage": {
   "input_tokens": 32626,
-  "output_tokens": 518,
+  "output_tokens": 489,
   "model_version": "gemini-4-hydrogen"
  }
 }
