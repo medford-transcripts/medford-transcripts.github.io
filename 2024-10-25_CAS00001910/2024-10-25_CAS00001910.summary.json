@@ -5,7 +5,7 @@
  "model": "gemini-3.8-flash",
  "model_requested": "gemini",
  "transcript_sha": "8242f6860325e99a",
- "subject": "",
+ "subject": "Medford vs. Northeast Metro Tech Football Game",
  "overview": "Medford High School hosted Northeast Metro Tech in a varsity football game at Hormel Stadium. The Medford Mustangs defeated the Northeast Knights by a final score of 20 to 6.",
  "items": [
   {
@@ -56,5 +56,6 @@
   "input_tokens": 32240,
   "output_tokens": 505,
   "model_version": "gemini-3.8-flash"
- }
+ },
+ "subject_source": "summary"
 }
