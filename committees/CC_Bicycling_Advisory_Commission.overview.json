@@ -1,119 +1,58 @@
 {
  "committee": "CC Bicycling Advisory Commission",
  "provider": "gemini",
- "model": "gemini-3.6-flash",
+ "model": "gemini-4-hydrogen",
  "model_requested": "gemini",
- "generated_at": "2026-11-27T14:06:44Z",
- "sources_sha": "e5fd9c10122c6053",
- "n_meetings": 33,
+ "generated_at": "2026-12-30T07:08:23Z",
+ "sources_sha": "fe495427bf9f20ad",
+ "n_meetings": 38,
  "period_style": "term",
  "span": [
   "2022-04-27",
   "2026-11-17"
  ],
- "overview": "The Medford Bicycling Advisory Commission serves in an advisory role to evaluate local cycling infrastructure, safety policies, and public outreach initiatives across Medford. Meeting from April 2022 through November 2026, the commission addresses municipal road projects, bike-share network expansions, and safety gear distribution. Throughout its meetings, the body has regularly reviewed plans for dedicated bike lanes, offered feedback on state-managed roadways, and advocated for traffic safety enforcement. At its November 2026 meeting, work focused on recommending preferred bicycle infrastructure cross-sections for the Boston Avenue corridor in coordination with city and university stakeholders.",
+ "overview": "The CC Bicycling Advisory Commission (also referred to in meeting titles as the Medford Bicycle Advisory Commission or Bicycle Advisory Commission) is a municipal advisory body that reviews roadway and path designs, coordinates safety equipment distributions and outreach events, and advocates for cycling infrastructure and traffic safety policies with city departments, state agencies, and local partners. The archive holds 38 meetings spanning from April 27, 2022, to November 17, 2026, organized across three terms. Across those meetings, the commission has weighed in on local street bike lanes and contraflow projects, state-led regional paths and rotary redesigns, public bike rack installations and Bluebikes expansion, winter snow clearing, and police collaboration on cyclist harassment and crash reporting. It has also distributed free bicycle lights, helmets, and safety guides while working through recurring membership vacancies, officer transitions, and the adoption of a 2026 mission statement and strategic goals. At its most recent meeting in November 2026, the commission voted on prioritized protected bikeway recommendations for Boston Avenue near Tufts University construction and formed an ad hoc working group to coordinate advocacy with city officials and Tufts.",
  "threads": [
   {
-   "name": "Safety equipment distribution",
+   "name": "Local street corridors and bike master plan",
    "status": "ongoing",
-   "summary": "The commission regularly organized and funded distributions of free bicycle light kits and safety helmets for residents and students. Starting with light purchases and helmet rodeo planning in spring 2022, the body authorized repeated orders of light kits and sought grant funding and bank sponsorships. After a donated helmet program concluded, members formed a working group in 2025 to research purchasing helmets directly and soliciting donors. By late 2026, the commission continued approving bulk light orders offset by corporate sponsorships and distributing equipment to school groups.",
+   "summary": "Early meetings reviewed planned bike lanes connecting Medford Square to the Green Line Extension on Main Street, George Street, and College Avenue, lane designs for Salem Street and Winthrop Street, and baseline work on a citywide bicycle master plan. Subsequent updates tracked Traffic Commission approvals for Winthrop Street, Main Street, and Steve Miller Drive, weather-related striping delays, and rising cyclist usage on Winthrop Street alongside intersection safety concerns near Cradock Bridge. In July 2024, the commission adopted comprehensive citywide bicycle policy and infrastructure recommendations for the mayor and City Council, and later voted to request the city's repaving schedule and support Ernie Meunier's High Street (Route 60) one-way bike lane proposal. In 2025 and 2026, members noted city approval of a Riverside Avenue contraflow lane, requested an update to the 2016 Bike Master Plan, and tracked a newly painted contraflow lane on Park Street alongside feasibility reviews for Lawrence Road, Riverside Avenue, and Fulton Street. At its two most recent meetings, the commission reviewed Tufts Boston Avenue redesign concepts—rejecting a hybrid bikeway configuration and approving three prioritized alternatives led by protected bike lanes with north-side parking removal—and formed a working group to advocate with city officials and Tufts University.",
    "citations": [
     {
      "video_id": "MCM00001132",
-     "t": 6185,
+     "t": 6020,
      "date": "2022-04-27",
      "base": "2024-08-06_MCM00001132",
      "meeting_title": "Medford Bicycle Advisory Commission 04-27-22",
-     "title": "Bike Light Kit Distribution and Funding",
-     "label": "M01#7"
+     "title": "Medford Square to GLX Bike Infrastructure Update",
+     "label": "M01#6"
     },
     {
-     "video_id": "MCM00001132",
-     "t": 7061,
-     "date": "2022-04-27",
-     "base": "2024-08-06_MCM00001132",
-     "meeting_title": "Medford Bicycle Advisory Commission 04-27-22",
-     "title": "Helmet Distribution and Bike Rodeo Event",
-     "label": "M01#8"
+     "video_id": "MCM00001153",
+     "t": 528,
+     "date": "2022-05-25",
+     "base": "2024-08-07_MCM00001153",
+     "meeting_title": "Medford Bicycle Advisory Commission 05-25-22",
+     "title": "Salem Street Bike Lanes",
+     "label": "M02#4"
     },
     {
      "video_id": "MCM00001135",
-     "t": 1123,
+     "t": 3560,
      "date": "2022-06-29",
      "base": "2024-08-06_MCM00001135",
      "meeting_title": "Medford Bicycle Advisory Commission 06-29-22",
-     "title": "Bike Light Kit Funding and Sponsorships",
-     "label": "M03#5"
+     "title": "Citywide Bike Plan Development",
+     "label": "M03#9"
     },
     {
-     "video_id": "MCM00001131",
-     "t": 2629,
-     "date": "2023-03-29",
-     "base": "2024-08-06_MCM00001131",
-     "meeting_title": "Medford Bicycle Advisory Commission 03-29-23",
-     "title": "Bike Lights Program",
-     "label": "M11#7"
-    },
-    {
-     "video_id": "MCM00001804",
-     "t": 4068,
-     "date": "2025-09-03",
-     "base": "2025-09-04_MCM00001804",
-     "meeting_title": "Medford Bicycle Advisory Commission 09-03-25",
-     "title": "Safety Equipment and Helmet Working Group",
-     "label": "M23#7"
-    },
-    {
-     "video_id": "MCM00001816",
-     "t": 2749,
-     "date": "2025-09-24",
-     "base": "2025-09-25_MCM00001816",
-     "meeting_title": "Medford Bicycle Advisory Commission 09-24-25",
-     "title": "Bike Light and Helmet Reports",
-     "label": "M24#6"
-    },
-    {
-     "video_id": "CAS00002535",
-     "t": 539,
-     "date": "2026-09-23",
-     "base": "2026-09-25_CAS00002535",
-     "meeting_title": "Bicycle Advisory Commission 09/23/26",
-     "title": "Medford High School Presentation and Prize Request",
-     "label": "M31#3"
-    },
-    {
-     "video_id": "CAS00002535",
-     "t": 3814,
-     "date": "2026-09-23",
-     "base": "2026-09-25_CAS00002535",
-     "meeting_title": "Bicycle Advisory Commission 09/23/26",
-     "title": "Bicycle Light Purchase Approval",
-     "label": "M31#7"
-    }
-   ]
-  },
-  {
-   "name": "Bluebikes expansion",
-   "status": "ongoing",
-   "summary": "The commission worked alongside city staff to expand regional bike-share connectivity across Medford. Early efforts included supporting grant applications for additional stations and coordinating placement to connect Wellington Station with Medford Square. New stations were installed in West Medford and Logan Park by late 2023. Regional grant allocations and municipal installations continued through 2024 and 2026, expanding the local network to 17 active stations.",
-   "citations": [
-    {
-     "video_id": "MCM00001158",
-     "t": 2207,
-     "date": "2022-07-27",
-     "base": "2024-08-07_MCM00001158",
-     "meeting_title": "Medford Bicycle Advisory Commission 07-27-22",
-     "title": "City Infrastructure Projects and Bluebikes Expansion",
-     "label": "M04#7"
-    },
-    {
-     "video_id": "MCM00001159",
-     "t": 341,
-     "date": "2022-12-07",
-     "base": "2024-08-07_MCM00001159",
-     "meeting_title": "Medford Bicycle Advisory Commission 12-07-22",
-     "title": "Bluebikes Grant Support",
-     "label": "M08#3"
+     "video_id": "MCM00001157",
+     "t": 3966,
+     "date": "2022-08-24",
+     "base": "2024-08-07_MCM00001157",
+     "meeting_title": "Medford Bicycle Advisory Commission 08-24-22",
+     "title": "Infrastructure Improvement Updates",
+     "label": "M05#8"
     },
     {
      "video_id": "MCM00001134",
@@ -125,39 +64,271 @@
      "label": "M09#5"
     },
     {
-     "video_id": "MCM00001145",
-     "t": 158,
-     "date": "2023-12-13",
-     "base": "2024-08-07_MCM00001145",
-     "meeting_title": "Medford Bicycle Advisory Commission 12-13-23",
-     "title": "Bluebikes Expansion and Infrastructure Updates",
-     "label": "M18#3"
+     "video_id": "MCM00001142",
+     "t": 4988,
+     "date": "2023-05-24",
+     "base": "2024-08-07_MCM00001142",
+     "meeting_title": "Medford Bicycle Advisory Commission 05-24-23",
+     "title": "Winthrop Street Configuration Planning",
+     "label": "M12#5"
     },
     {
-     "video_id": "MCM00001669",
-     "t": 4450,
-     "date": "2024-12-18",
-     "base": "2024-12-19_MCM00001669",
-     "meeting_title": "Medford Bicycle Advisory Commission 12-18-24",
-     "title": "Bluebikes Federal Expansion Grant",
-     "label": "M20#5"
+     "video_id": "MCM00001141",
+     "t": 5164,
+     "date": "2023-08-23",
+     "base": "2024-08-07_MCM00001141",
+     "meeting_title": "Medford Bicycle Advisory Commission 08-23-23",
+     "title": "Winthrop Street Feedback and Intersection Safety",
+     "label": "M15#7"
     },
     {
-     "video_id": "CAS00002510",
-     "t": 3341,
-     "date": "2026-08-27",
-     "base": "2026-08-28_CAS00002510",
-     "meeting_title": "Bicycle Advisory Commission 08/27/26",
-     "title": "Transportation Department Project Updates",
-     "label": "M30#7"
+     "video_id": "MCM00001838",
+     "t": 1455,
+     "date": "2024-07-31",
+     "base": "2026-12-28_MCM00001838",
+     "meeting_title": "Bicycle Advisory Commission 07-31-24",
+     "title": "Adoption of Citywide Bicycle Recommendations",
+     "label": "M19#3"
+    },
+    {
+     "video_id": "MCM00001544",
+     "t": 3726,
+     "date": "2024-09-25",
+     "base": "2024-09-26_MCM00001544",
+     "meeting_title": "Medford Bicycle Advisory Commission 09-25-24",
+     "title": "Repaving Project Recommendations",
+     "label": "M21#5"
+    },
+    {
+     "video_id": "CAS00002074",
+     "t": 4524,
+     "date": "2025-03-26",
+     "base": "2025-04-01_CAS00002074",
+     "meeting_title": "Bicycle Advisory Commission 03/26/25",
+     "title": "High Street (Route 60) Bike Lane Proposal",
+     "label": "M25#11"
+    },
+    {
+     "video_id": "MCM00001790",
+     "t": 343,
+     "date": "2025-07-30",
+     "base": "2025-07-31_MCM00001790",
+     "meeting_title": "Bicycle Advisory Commission Meeting 07/30/25",
+     "title": "Announcements",
+     "label": "M27#3"
+    },
+    {
+     "video_id": "MCM00001804",
+     "t": 304,
+     "date": "2025-09-03",
+     "base": "2025-09-04_MCM00001804",
+     "meeting_title": "Medford Bicycle Advisory Commission 09-03-25",
+     "title": "Announcements",
+     "label": "M28#2"
+    },
+    {
+     "video_id": "CAS00002535",
+     "t": 4784,
+     "date": "2026-09-23",
+     "base": "2026-09-25_CAS00002535",
+     "meeting_title": "Bicycle Advisory Commission 09/23/26",
+     "title": "Contraflow Infrastructure Projects",
+     "label": "M36#8"
+    },
+    {
+     "video_id": "CAS00002585",
+     "t": 2844,
+     "date": "2026-10-28",
+     "base": "2026-10-30_CAS00002585",
+     "meeting_title": "Bicycle Advisory Commission 10/28/26",
+     "title": "Tufts Boston Avenue Redesign Concepts",
+     "label": "M37#6"
+    },
+    {
+     "video_id": "CAS00002606",
+     "t": 6440,
+     "date": "2026-11-17",
+     "base": "2026-11-19_CAS00002606",
+     "meeting_title": "Bicycle Advisory Commission 11/17/26",
+     "title": "Motion on Hybrid Bikeway Configuration",
+     "label": "M38#2"
+    },
+    {
+     "video_id": "CAS00002606",
+     "t": 6662,
+     "date": "2026-11-17",
+     "base": "2026-11-19_CAS00002606",
+     "meeting_title": "Bicycle Advisory Commission 11/17/26",
+     "title": "Boston Avenue Design Recommendations",
+     "label": "M38#3"
+    },
+    {
+     "video_id": "CAS00002606",
+     "t": 7710,
+     "date": "2026-11-17",
+     "base": "2026-11-19_CAS00002606",
+     "meeting_title": "Bicycle Advisory Commission 11/17/26",
+     "title": "Boston Avenue Working Group",
+     "label": "M38#4"
     }
    ]
   },
   {
-   "name": "Public bike rack installation",
+   "name": "Regional paths, bridges, and state roadway projects",
    "status": "ongoing",
-   "summary": "The commission consistently tracked funding, procurement, and siting priorities for public bike racks across commercial districts and schools. Early efforts focused on re-submitting prioritized rack location maps to city departments and identifying grant opportunities. After securing grant funding for 40 racks in late 2023, the city confirmed plans in 2026 to install 65 new racks, with the commission voting on specific placement allocations along major commercial corridors.",
+   "summary": "The commission regularly reviewed state-owned corridors and regional trail connections, beginning with DCR's Clippership Connector design and Arlington's feasibility study linking the Mystic River Path to the Minuteman Bikeway. Members voted to submit formal comments on MassDOT's Wellington Circle redesign draft report, sought updated design documents for the Mystic River Pedestrian Bridge, and approved a comment letter on MassDOT's South and Main Street intersection project requesting separated cycle tracks, winter snow removal commitments, and study of closing the Route 16 off-ramp. After construction delays pushed the Clippership Connector opening to August 2025, the path opened in mid-2025, prompting the commission to push back against dismount signs and arrange temporary Medford Square wayfinding. Following DCR's repainting of the Route 60 and Mystic Valley Parkway rotaries, the commission sent a protest letter and coordinated with the Arlington Bicycle Advisory Committee to send redesign sketches with sharrows and dashed lines to DCR. In 2026, the body wrote to Tufts University to formalize a cycling path near its proposed Aquatic Center, joined a Historical Commission letter supporting a riverfront South Medford Connector path, and tracked MassDOT's $79 million Mystic River bridge contract, Wellington Greenway Phase 4, and Fellsway underpass bridge construction.",
    "citations": [
+    {
+     "video_id": "MCM00001135",
+     "t": 3250,
+     "date": "2022-06-29",
+     "base": "2024-08-06_MCM00001135",
+     "meeting_title": "Medford Bicycle Advisory Commission 06-29-22",
+     "title": "Project Updates: Clippership Connector and GLX Lanes",
+     "label": "M03#8"
+    },
+    {
+     "video_id": "MCM00001158",
+     "t": 972,
+     "date": "2022-07-27",
+     "base": "2024-08-07_MCM00001158",
+     "meeting_title": "Medford Bicycle Advisory Commission 07-27-22",
+     "title": "Mystic River Path to Minuteman Bikeway Feasibility Study",
+     "label": "M04#5"
+    },
+    {
+     "video_id": "MCM00001137",
+     "t": 4276,
+     "date": "2023-07-05",
+     "base": "2024-08-06_MCM00001137",
+     "meeting_title": "Medford Bicycle Advisory Commission 07-05-23",
+     "title": "Wellington Circle Redesign Study Comments",
+     "label": "M13#6"
+    },
+    {
+     "video_id": "MCM00001133",
+     "t": 1459,
+     "date": "2023-07-26",
+     "base": "2024-08-06_MCM00001133",
+     "meeting_title": "Medford Bicycle Advisory Commission 07-26-23",
+     "title": "Mystic River Pedestrian Bridge",
+     "label": "M14#3"
+    },
+    {
+     "video_id": "MCM00001544",
+     "t": 2478,
+     "date": "2024-09-25",
+     "base": "2024-09-26_MCM00001544",
+     "meeting_title": "Medford Bicycle Advisory Commission 09-25-24",
+     "title": "Clippership Connector Status",
+     "label": "M21#3"
+    },
+    {
+     "video_id": "CAS00002580",
+     "t": 542,
+     "date": "2025-04-30",
+     "base": "2026-10-26_CAS00002580",
+     "meeting_title": "Bicycle Advisory Commission 04/30/25",
+     "title": "South and Main Street Intersection Project Review",
+     "label": "M26#3"
+    },
+    {
+     "video_id": "MCM00001790",
+     "t": 343,
+     "date": "2025-07-30",
+     "base": "2025-07-31_MCM00001790",
+     "meeting_title": "Bicycle Advisory Commission Meeting 07/30/25",
+     "title": "Announcements",
+     "label": "M27#3"
+    },
+    {
+     "video_id": "MCM00001790",
+     "t": 3945,
+     "date": "2025-07-30",
+     "base": "2025-07-31_MCM00001790",
+     "meeting_title": "Bicycle Advisory Commission Meeting 07/30/25",
+     "title": "Clippership Connector Access and Wayfinding",
+     "label": "M27#9"
+    },
+    {
+     "video_id": "MCM00001804",
+     "t": 5888,
+     "date": "2025-09-03",
+     "base": "2025-09-04_MCM00001804",
+     "meeting_title": "Medford Bicycle Advisory Commission 09-03-25",
+     "title": "Route 60 Rotary Repainting",
+     "label": "M28#9"
+    },
+    {
+     "video_id": "MCM00001816",
+     "t": 388,
+     "date": "2025-09-24",
+     "base": "2025-09-25_MCM00001816",
+     "meeting_title": "Medford Bicycle Advisory Commission 09-24-25",
+     "title": "Arlington-Medford Rotary Safety Coordination",
+     "label": "M29#2"
+    },
+    {
+     "video_id": "CAS00002357",
+     "t": 3117,
+     "date": "2026-03-25",
+     "base": "2026-03-27_CAS00002357",
+     "meeting_title": "Bicycle Advisory Commission 03/25/26",
+     "title": "Tufts Aquatic Center Path",
+     "label": "M32#8"
+    },
+    {
+     "video_id": "CAS00002357",
+     "t": 6145,
+     "date": "2026-03-25",
+     "base": "2026-03-27_CAS00002357",
+     "meeting_title": "Bicycle Advisory Commission 03/25/26",
+     "title": "Mystic River Rotary",
+     "label": "M32#11"
+    },
+    {
+     "video_id": "CAS00002492",
+     "t": 2247,
+     "date": "2026-07-22",
+     "base": "2026-07-23_CAS00002492",
+     "meeting_title": "Bicycle Advisory Commission 07/22/26",
+     "title": "South Medford Connector Path",
+     "label": "M34#8"
+    },
+    {
+     "video_id": "CAS00002535",
+     "t": 262,
+     "date": "2026-09-23",
+     "base": "2026-09-25_CAS00002535",
+     "meeting_title": "Bicycle Advisory Commission 09/23/26",
+     "title": "Announcements",
+     "label": "M36#2"
+    },
+    {
+     "video_id": "CAS00002585",
+     "t": 2658,
+     "date": "2026-10-28",
+     "base": "2026-10-30_CAS00002585",
+     "meeting_title": "Bicycle Advisory Commission 10/28/26",
+     "title": "Greenway and Bridge Project Updates",
+     "label": "M37#5"
+    }
+   ]
+  },
+  {
+   "name": "Public bike racks and Bluebikes expansion",
+   "status": "ongoing",
+   "summary": "Early in the archive, public bike rack installations were placed on hold while city staff prioritized Green Line Extension and Bluebikes connectivity, leading the commission to request funding and volunteer installation help from the mayor and City Council and to endorse grant applications for racks and bike-share stations. Across 2022 and 2023, the body tracked new Bluebikes stations—including installations in West Medford and Logan Park—while resubmitting a prioritized bike rack location map to the DPW and Traffic Commission and noting a grant for 40 new racks. After MassDOT delayed issuing bike rack grant contracts due to federal funding delays in 2024 and members noted a $21.6 million regional federal Bluebikes grant, the commission created working groups in 2025 to seek a dedicated bike rack budget line item and designate sidewalk installation locations with city staff. In 2026, the commission confirmed the city would install 65 grant-funded bike racks, prioritized roughly 100 business district locations with Emily O'Brien as point person, and approved distributing 15 new racks across Boston Avenue, Salem Street, and Main Street while noting the installation of the 17th Bluebikes station.",
+   "citations": [
+    {
+     "video_id": "MCM00001135",
+     "t": 2191,
+     "date": "2022-06-29",
+     "base": "2024-08-06_MCM00001135",
+     "meeting_title": "Medford Bicycle Advisory Commission 06-29-22",
+     "title": "Bike Infrastructure and Rack Updates",
+     "label": "M03#6"
+    },
     {
      "video_id": "MCM00001136",
      "t": 3579,
@@ -166,6 +337,24 @@
      "meeting_title": "Medford Bicycle Advisory Commission 10-26-22",
      "title": "Bike Rack Funding and Installation",
      "label": "M07#6"
+    },
+    {
+     "video_id": "MCM00001159",
+     "t": 341,
+     "date": "2022-12-07",
+     "base": "2024-08-07_MCM00001159",
+     "meeting_title": "Medford Bicycle Advisory Commission 12-07-22",
+     "title": "Bluebikes Grant Support",
+     "label": "M08#3"
+    },
+    {
+     "video_id": "MCM00001144",
+     "t": 151,
+     "date": "2023-03-01",
+     "base": "2024-08-07_MCM00001144",
+     "meeting_title": "Medford Bicycle Advisory Commission 03-01-23",
+     "title": "Announcements and Bike Rack Grant Support",
+     "label": "M10#2"
     },
     {
      "video_id": "MCM00001137",
@@ -186,13 +375,58 @@
      "label": "M16#4"
     },
     {
-     "video_id": "MCM00001143",
-     "t": 2642,
-     "date": "2023-10-25",
-     "base": "2024-08-07_MCM00001143",
-     "meeting_title": "Medford Bicycle Advisory Commission 10-25-23",
-     "title": "City Engagement: Bike Racks and Passing Signage",
-     "label": "M17#4"
+     "video_id": "MCM00001145",
+     "t": 158,
+     "date": "2023-12-13",
+     "base": "2024-08-07_MCM00001145",
+     "meeting_title": "Medford Bicycle Advisory Commission 12-13-23",
+     "title": "Bluebikes Expansion and Infrastructure Updates",
+     "label": "M18#3"
+    },
+    {
+     "video_id": "CAS00002211",
+     "t": 3016,
+     "date": "2024-08-28",
+     "base": "2025-09-11_CAS00002211",
+     "meeting_title": "Bicycle Advisory Commission 08/28/24",
+     "title": "Infrastructure Updates: Bike Racks and Parking Meters",
+     "label": "M20#9"
+    },
+    {
+     "video_id": "MCM00001669",
+     "t": 4450,
+     "date": "2024-12-18",
+     "base": "2024-12-19_MCM00001669",
+     "meeting_title": "Medford Bicycle Advisory Commission 12-18-24",
+     "title": "Bluebikes Federal Expansion Grant",
+     "label": "M22#5"
+    },
+    {
+     "video_id": "CAS00002074",
+     "t": 2755,
+     "date": "2025-03-26",
+     "base": "2025-04-01_CAS00002074",
+     "meeting_title": "Bicycle Advisory Commission 03/26/25",
+     "title": "Committee of the Whole Recap and Budget Working Group",
+     "label": "M25#7"
+    },
+    {
+     "video_id": "CAS00002074",
+     "t": 3580,
+     "date": "2025-03-26",
+     "base": "2025-04-01_CAS00002074",
+     "meeting_title": "Bicycle Advisory Commission 03/26/25",
+     "title": "Bike Rack Locations Working Group",
+     "label": "M25#9"
+    },
+    {
+     "video_id": "MCM00001816",
+     "t": 2214,
+     "date": "2025-09-24",
+     "base": "2025-09-25_MCM00001816",
+     "meeting_title": "Medford Bicycle Advisory Commission 09-24-25",
+     "title": "Bike Rack Installation Estimates",
+     "label": "M29#4"
     },
     {
      "video_id": "CAS00002367",
@@ -201,7 +435,7 @@
      "base": "2026-04-02_CAS00002367",
      "meeting_title": "Bicycle Advisory Commission 02/25/26",
      "title": "Bike Rack Planning and Installation",
-     "label": "M26#1"
+     "label": "M31#1"
     },
     {
      "video_id": "CAS00002357",
@@ -210,146 +444,157 @@
      "base": "2026-03-27_CAS00002357",
      "meeting_title": "Bicycle Advisory Commission 03/25/26",
      "title": "Bike Rack Installation Sites",
-     "label": "M27#12"
+     "label": "M32#12"
+    },
+    {
+     "video_id": "CAS00002510",
+     "t": 3341,
+     "date": "2026-08-27",
+     "base": "2026-08-28_CAS00002510",
+     "meeting_title": "Bicycle Advisory Commission 08/27/26",
+     "title": "Transportation Department Project Updates",
+     "label": "M35#7"
     }
    ]
   },
   {
-   "name": "Boston Avenue corridor design",
+   "name": "Safety equipment and educational materials",
    "status": "ongoing",
-   "summary": "The commission monitored road design and redevelopment plans along Boston Avenue, beginning with restoration advocacy during a university project. Members joined advisory discussions regarding raised crosswalks and formally requested the preservation of key cycling paths near proposed Tufts University developments. In late 2026, the body evaluated redesign concepts to prioritize safe bike lanes over street parking. The commission ultimately approved a prioritized list of design alternatives for Boston Avenue and formed an ad hoc working group to lead advocacy efforts with city and university representatives.",
+   "summary": "Procuring and distributing free bike light kits and youth helmets has continued across all three terms, beginning with an April 2022 authorization to buy 240 additional light sets and plans for a Tufts Park helmet fitting and bike rodeo. Ernie Meunier repeatedly coordinated bulk bike light purchases and distributions to local schools, community events, and the police department—including 240 kits approved in 2022 and early 2023, 157 kits distributed in fall 2024, and an early bulk order in April 2025 ahead of potential tariff increases. Helmet distributions relied on donations such as 70 Project KidSafe helmets; after the previous free helmet program was discontinued in 2025, the commission formed a working group to solicit sponsors and pursue municipal funding for bulk youth helmet purchases. The commission also approved buying 500 League of American Bicyclists educational guides, received City Council approval for a bike light donation program, and in September 2026 authorized $1,100 to purchase 960 bike lights offset by a recurring $500 sponsorship from Beacon Bank.",
    "citations": [
     {
-     "video_id": "MCM00001130",
-     "t": 6328,
-     "date": "2023-09-27",
-     "base": "2024-08-06_MCM00001130",
-     "meeting_title": "Medford Bicycle Advisory Commission 09-27-23",
-     "title": "Infrastructure and Boston Avenue Restoration",
-     "label": "M16#7"
+     "video_id": "MCM00001132",
+     "t": 6185,
+     "date": "2022-04-27",
+     "base": "2024-08-06_MCM00001132",
+     "meeting_title": "Medford Bicycle Advisory Commission 04-27-22",
+     "title": "Bike Light Kit Distribution and Funding",
+     "label": "M01#7"
     },
     {
-     "video_id": "CAS00002357",
-     "t": 2751,
-     "date": "2026-03-25",
-     "base": "2026-03-27_CAS00002357",
-     "meeting_title": "Bicycle Advisory Commission 03/25/26",
-     "title": "Tufts Boston Avenue Advisory Group",
-     "label": "M27#7"
+     "video_id": "MCM00001132",
+     "t": 7061,
+     "date": "2022-04-27",
+     "base": "2024-08-06_MCM00001132",
+     "meeting_title": "Medford Bicycle Advisory Commission 04-27-22",
+     "title": "Helmet Distribution and Bike Rodeo Event",
+     "label": "M01#8"
     },
     {
-     "video_id": "CAS00002357",
-     "t": 3117,
-     "date": "2026-03-25",
-     "base": "2026-03-27_CAS00002357",
-     "meeting_title": "Bicycle Advisory Commission 03/25/26",
-     "title": "Tufts Aquatic Center Path",
-     "label": "M27#8"
+     "video_id": "MCM00001155",
+     "t": 6181,
+     "date": "2022-09-27",
+     "base": "2024-08-07_MCM00001155",
+     "meeting_title": "Medford Bicycle Advisory Commission 09-27-22",
+     "title": "Bike Light Distribution and Purchase Approval",
+     "label": "M06#7"
     },
     {
-     "video_id": "CAS00002585",
-     "t": 2844,
-     "date": "2026-10-28",
-     "base": "2026-10-30_CAS00002585",
-     "meeting_title": "Bicycle Advisory Commission 10/28/26",
-     "title": "Tufts Boston Avenue Redesign Concepts",
-     "label": "M32#6"
+     "video_id": "MCM00001134",
+     "t": 6562,
+     "date": "2023-01-25",
+     "base": "2024-08-06_MCM00001134",
+     "meeting_title": "Medford Bicycle Advisory Commission 01-25-23",
+     "title": "Bike Lights and Helmet Distribution",
+     "label": "M09#8"
     },
     {
-     "video_id": "CAS00002606",
-     "t": 6662,
-     "date": "2026-11-17",
-     "base": "2026-11-19_CAS00002606",
-     "meeting_title": "Bicycle Advisory Commission 11/17/26",
-     "title": "Boston Avenue Design Recommendations",
-     "label": "M33#3"
-    },
-    {
-     "video_id": "CAS00002606",
-     "t": 7710,
-     "date": "2026-11-17",
-     "base": "2026-11-19_CAS00002606",
-     "meeting_title": "Bicycle Advisory Commission 11/17/26",
-     "title": "Boston Avenue Working Group",
-     "label": "M33#4"
-    }
-   ]
-  },
-  {
-   "name": "Clippership Connector project",
-   "status": "settled",
-   "summary": "The commission tracked progress on the Clippership Connector shared-use path from early design phases through final construction. Initial meetings covered design updates from state agencies and groundbreaking announcements. Although construction delays postponed the project completion to 2025, the official opening of the Clippership Connector occurred in July 2025. Following the opening, the commission focused on access improvements and temporary wayfinding signage through Medford Square.",
-   "citations": [
-    {
-     "video_id": "MCM00001135",
-     "t": 3250,
-     "date": "2022-06-29",
-     "base": "2024-08-06_MCM00001135",
-     "meeting_title": "Medford Bicycle Advisory Commission 06-29-22",
-     "title": "Project Updates: Clippership Connector and GLX Lanes",
-     "label": "M03#8"
-    },
-    {
-     "video_id": "MCM00001144",
-     "t": 3177,
-     "date": "2023-03-01",
-     "base": "2024-08-07_MCM00001144",
-     "meeting_title": "Medford Bicycle Advisory Commission 03-01-23",
-     "title": "Infrastructure Updates",
-     "label": "M10#5"
-    },
-    {
-     "video_id": "MCM00001143",
-     "t": 3615,
-     "date": "2023-10-25",
-     "base": "2024-08-07_MCM00001143",
-     "meeting_title": "Medford Bicycle Advisory Commission 10-25-23",
-     "title": "Infrastructure Updates",
-     "label": "M17#6"
+     "video_id": "MCM00001131",
+     "t": 378,
+     "date": "2023-03-29",
+     "base": "2024-08-06_MCM00001131",
+     "meeting_title": "Medford Bicycle Advisory Commission 03-29-23",
+     "title": "Helmet Donation and Distribution Planning",
+     "label": "M11#2"
     },
     {
      "video_id": "MCM00001544",
-     "t": 2478,
+     "t": 5134,
      "date": "2024-09-25",
      "base": "2024-09-26_MCM00001544",
      "meeting_title": "Medford Bicycle Advisory Commission 09-25-24",
-     "title": "Clippership Connector Status",
-     "label": "M19#3"
+     "title": "Bicycle Light Distribution",
+     "label": "M21#7"
+    },
+    {
+     "video_id": "CAS00002580",
+     "t": 3467,
+     "date": "2025-04-30",
+     "base": "2026-10-26_CAS00002580",
+     "meeting_title": "Bicycle Advisory Commission 04/30/25",
+     "title": "Bike Lights Report and Funding Request",
+     "label": "M26#5"
     },
     {
      "video_id": "MCM00001790",
-     "t": 343,
+     "t": 2445,
      "date": "2025-07-30",
      "base": "2025-07-31_MCM00001790",
      "meeting_title": "Bicycle Advisory Commission Meeting 07/30/25",
-     "title": "Announcements",
-     "label": "M22#3"
-    },
-    {
-     "video_id": "MCM00001790",
-     "t": 3945,
-     "date": "2025-07-30",
-     "base": "2025-07-31_MCM00001790",
-     "meeting_title": "Bicycle Advisory Commission Meeting 07/30/25",
-     "title": "Clippership Connector Access and Wayfinding",
-     "label": "M22#9"
+     "title": "Bike Lights and Educational Materials",
+     "label": "M27#7"
     },
     {
      "video_id": "MCM00001804",
-     "t": 5163,
+     "t": 4068,
      "date": "2025-09-03",
      "base": "2025-09-04_MCM00001804",
      "meeting_title": "Medford Bicycle Advisory Commission 09-03-25",
-     "title": "Clipper Ship Connector Wayfinding",
-     "label": "M23#8"
+     "title": "Safety Equipment and Helmet Working Group",
+     "label": "M28#7"
+    },
+    {
+     "video_id": "MCM00001816",
+     "t": 2749,
+     "date": "2025-09-24",
+     "base": "2025-09-25_MCM00001816",
+     "meeting_title": "Medford Bicycle Advisory Commission 09-24-25",
+     "title": "Bike Light and Helmet Reports",
+     "label": "M29#6"
+    },
+    {
+     "video_id": "CAS00002281",
+     "t": 2772,
+     "date": "2025-12-11",
+     "base": "2025-12-10_CAS00002281",
+     "meeting_title": "Bicycle Advisory Commission 12/11/25",
+     "title": "Local Infrastructure and Program Updates",
+     "label": "M30#8"
+    },
+    {
+     "video_id": "CAS00002473",
+     "t": 4601,
+     "date": "2026-06-24",
+     "base": "2026-06-30_CAS00002473",
+     "meeting_title": "Bicycle Advisory Commission 06/24/26",
+     "title": "Budget Update and Public Safety Supplies",
+     "label": "M33#7"
+    },
+    {
+     "video_id": "CAS00002535",
+     "t": 3814,
+     "date": "2026-09-23",
+     "base": "2026-09-25_CAS00002535",
+     "meeting_title": "Bicycle Advisory Commission 09/23/26",
+     "title": "Bicycle Light Purchase Approval",
+     "label": "M36#7"
     }
    ]
   },
   {
-   "name": "State roadway safety and rotary redesigns",
+   "name": "Roadway safety, police engagement, and winter maintenance",
    "status": "ongoing",
-   "summary": "The commission regularly engaged state agencies like DCR and MassDOT regarding safety deficiencies on state-controlled roads and rotaries in Medford. Members requested formal safety reviews following crashes on Middlesex Avenue and analyzed safety hazards along the Route 16 bridge corridor. The commission repeatedly protested repainting designs at local rotaries, collaborating with neighboring towns to propose sharrows and unified safety markings. The body also established a shared photo project to document inadequate snow removal on state-controlled bike paths.",
+   "summary": "Crashes and road hazards frequently prompted commission action, starting with a 2022 letter seeking stop signs and markings at uncontrolled intersections after Ernie Meunier's Woburn Street crash, a MassDOT safety review letter after a fatal Middlesex Avenue crash, and an endorsed pothole prioritization document for the DPW. Following a member's road rage incident in September 2024, the commission formed a working group on aggressive driving, authorized Emily O'Brien to represent it in talks with the mayor and police chief, and later created a three-member police working group to pursue SeeClickFix categories for bike harassment, four-foot passing law outreach, and officer training. After a cyclist fatality in mid-2026 and additional serious crashes, the body established a new working group to engage with the Medford Police Department and outlined priorities for the interim police chief covering traffic division training, harassment stings, and dooring collision reporting. Alongside enforcement, the commission addressed winter snow removal and icing on bike lanes and river paths by creating a shared photo album documenting impassable state-controlled infrastructure and agreeing in October 2026 to submit priority winter clearing corridors to city administration.",
    "citations": [
+    {
+     "video_id": "MCM00001155",
+     "t": 286,
+     "date": "2022-09-27",
+     "base": "2024-08-07_MCM00001155",
+     "meeting_title": "Medford Bicycle Advisory Commission 09-27-22",
+     "title": "Uncontrolled Intersections and Letter to the City",
+     "label": "M06#3"
+    },
     {
      "video_id": "MCM00001136",
      "t": 890,
@@ -360,65 +605,13 @@
      "label": "M07#3"
     },
     {
-     "video_id": "MCM00001669",
-     "t": 2423,
-     "date": "2024-12-18",
-     "base": "2024-12-19_MCM00001669",
-     "meeting_title": "Medford Bicycle Advisory Commission 12-18-24",
-     "title": "Route 16 Auburn Street Walkthrough Recap",
-     "label": "M20#4"
-    },
-    {
-     "video_id": "MCM00001804",
-     "t": 5888,
-     "date": "2025-09-03",
-     "base": "2025-09-04_MCM00001804",
-     "meeting_title": "Medford Bicycle Advisory Commission 09-03-25",
-     "title": "Route 60 Rotary Repainting",
-     "label": "M23#9"
-    },
-    {
-     "video_id": "MCM00001816",
-     "t": 388,
-     "date": "2025-09-24",
-     "base": "2025-09-25_MCM00001816",
-     "meeting_title": "Medford Bicycle Advisory Commission 09-24-25",
-     "title": "Arlington-Medford Rotary Safety Coordination",
-     "label": "M24#2"
-    },
-    {
-     "video_id": "CAS00002367",
-     "t": 1234,
-     "date": "2026-02-25",
-     "base": "2026-04-02_CAS00002367",
-     "meeting_title": "Bicycle Advisory Commission 02/25/26",
-     "title": "Snow Removal Advocacy and Infrastructure Maintenance",
-     "label": "M26#2"
-    },
-    {
-     "video_id": "CAS00002357",
-     "t": 6145,
-     "date": "2026-03-25",
-     "base": "2026-03-27_CAS00002357",
-     "meeting_title": "Bicycle Advisory Commission 03/25/26",
-     "title": "Mystic River Rotary",
-     "label": "M27#11"
-    }
-   ]
-  },
-  {
-   "name": "Police engagement and crash response",
-   "status": "ongoing",
-   "summary": "In response to cyclist collisions and harassment, the commission sought formal collaboration with local law enforcement. Members initially brainstormed safety requirements and training components for police officers in 2022. Following a road rage incident involving a member in 2024, the body formed a working group to meet with the mayor and police chief regarding driver harassment and crash reporting. The commission later established a working group to engage police officials on traffic division training, harassment stings, and accurate dooring collision reporting.",
-   "citations": [
-    {
-     "video_id": "MCM00001135",
-     "t": 5859,
-     "date": "2022-06-29",
-     "base": "2024-08-06_MCM00001135",
-     "meeting_title": "Medford Bicycle Advisory Commission 06-29-22",
-     "title": "Ordinance Components and Implementation",
-     "label": "M03#12"
+     "video_id": "MCM00001144",
+     "t": 1399,
+     "date": "2023-03-01",
+     "base": "2024-08-07_MCM00001144",
+     "meeting_title": "Medford Bicycle Advisory Commission 03-01-23",
+     "title": "Pothole Priorities Guidance Document",
+     "label": "M10#4"
     },
     {
      "video_id": "MCM00001544",
@@ -427,7 +620,7 @@
      "base": "2024-09-26_MCM00001544",
      "meeting_title": "Medford Bicycle Advisory Commission 09-25-24",
      "title": "Working Group on Aggressive Driving",
-     "label": "M19#4"
+     "label": "M21#4"
     },
     {
      "video_id": "MCM00001669",
@@ -436,7 +629,52 @@
      "base": "2024-12-19_MCM00001669",
      "meeting_title": "Medford Bicycle Advisory Commission 12-18-24",
      "title": "Announcements and Police Outreach",
-     "label": "M20#2"
+     "label": "M22#2"
+    },
+    {
+     "video_id": "CAS00002070",
+     "t": 532,
+     "date": "2025-02-26",
+     "base": "2025-03-31_CAS00002070",
+     "meeting_title": "Bicycle Advisory Commission 02/26/25",
+     "title": "Snow Removal and Path Maintenance",
+     "label": "M24#4"
+    },
+    {
+     "video_id": "CAS00002074",
+     "t": 1415,
+     "date": "2025-03-26",
+     "base": "2025-04-01_CAS00002074",
+     "meeting_title": "Bicycle Advisory Commission 03/26/25",
+     "title": "Medford Police Department Recap and Incident Reporting",
+     "label": "M25#6"
+    },
+    {
+     "video_id": "CAS00002580",
+     "t": 3693,
+     "date": "2025-04-30",
+     "base": "2026-10-26_CAS00002580",
+     "meeting_title": "Bicycle Advisory Commission 04/30/25",
+     "title": "Medford Police Department Follow-Up",
+     "label": "M26#6"
+    },
+    {
+     "video_id": "MCM00001804",
+     "t": 1903,
+     "date": "2025-09-03",
+     "base": "2025-09-04_MCM00001804",
+     "meeting_title": "Medford Bicycle Advisory Commission 09-03-25",
+     "title": "Police Working Group and SeeClickFix",
+     "label": "M28#4"
+    },
+    {
+     "video_id": "CAS00002367",
+     "t": 1234,
+     "date": "2026-02-25",
+     "base": "2026-04-02_CAS00002367",
+     "meeting_title": "Bicycle Advisory Commission 02/25/26",
+     "title": "Snow Removal Advocacy and Infrastructure Maintenance",
+     "label": "M31#2"
     },
     {
      "video_id": "CAS00002492",
@@ -445,7 +683,16 @@
      "base": "2026-07-23_CAS00002492",
      "meeting_title": "Bicycle Advisory Commission 07/22/26",
      "title": "Road Safety Advocacy and Police Engagement",
-     "label": "M29#9"
+     "label": "M34#9"
+    },
+    {
+     "video_id": "CAS00002510",
+     "t": 53,
+     "date": "2026-08-27",
+     "base": "2026-08-28_CAS00002510",
+     "meeting_title": "Bicycle Advisory Commission 08/27/26",
+     "title": "Announcements and Safety Incidents",
+     "label": "M35#2"
     },
     {
      "video_id": "CAS00002535",
@@ -454,7 +701,451 @@
      "base": "2026-09-25_CAS00002535",
      "meeting_title": "Bicycle Advisory Commission 09/23/26",
      "title": "Police Department Collaboration",
-     "label": "M31#11"
+     "label": "M36#11"
+    },
+    {
+     "video_id": "CAS00002585",
+     "t": 6610,
+     "date": "2026-10-28",
+     "base": "2026-10-30_CAS00002585",
+     "meeting_title": "Bicycle Advisory Commission 10/28/26",
+     "title": "Winter Snow Removal Planning",
+     "label": "M37#7"
+    }
+   ]
+  },
+  {
+   "name": "Traffic laws, ordinances, and legislative advocacy",
+   "status": "ongoing",
+   "summary": "Early policy discussions centered on brainstorming a city cycling safety ordinance with City Councilor Kit Collins to institutionalize bike improvements during road repaving and utility work, alongside outlining a procedural roadmap for Medford to adopt Vision Zero. After Massachusetts enacted the Act to Reduce Traffic Fatalities, the commission planned public education around the four-foot safe passing distance and local speed limit authority, and in July 2024 formally adopted a list of citywide bicycle policy recommendations for the mayor and City Council. In late 2024 and 2025, members voted to endorse lowering speed limits on state-owned roads in Medford to 25 miles per hour, asked the mayor's office about legal authority to endorse municipal funding overrides, and tracked state automated speed camera bills S178, S2334, and H3754. By 2026, the commission assigned a champion for safety ordinance research, reviewed e-bike classifications and pending state e-bike legislation, authorized its chair to sign road safety petitions and legislative letters between meetings, and planned state-level legislative endorsements after tabling a federal truck safety bill.",
+   "citations": [
+    {
+     "video_id": "MCM00001135",
+     "t": 5244,
+     "date": "2022-06-29",
+     "base": "2024-08-06_MCM00001135",
+     "meeting_title": "Medford Bicycle Advisory Commission 06-29-22",
+     "title": "Complete Streets and Cycling Safety Ordinance",
+     "label": "M03#11"
+    },
+    {
+     "video_id": "MCM00001157",
+     "t": 3409,
+     "date": "2022-08-24",
+     "base": "2024-08-07_MCM00001157",
+     "meeting_title": "Medford Bicycle Advisory Commission 08-24-22",
+     "title": "Vision Zero Implementation",
+     "label": "M05#7"
+    },
+    {
+     "video_id": "MCM00001134",
+     "t": 358,
+     "date": "2023-01-25",
+     "base": "2024-08-06_MCM00001134",
+     "meeting_title": "Medford Bicycle Advisory Commission 01-25-23",
+     "title": "Act to Reduce Traffic Fatalities",
+     "label": "M09#3"
+    },
+    {
+     "video_id": "MCM00001838",
+     "t": 1455,
+     "date": "2024-07-31",
+     "base": "2026-12-28_MCM00001838",
+     "meeting_title": "Bicycle Advisory Commission 07-31-24",
+     "title": "Adoption of Citywide Bicycle Recommendations",
+     "label": "M19#3"
+    },
+    {
+     "video_id": "MCM00001544",
+     "t": 4722,
+     "date": "2024-09-25",
+     "base": "2024-09-26_MCM00001544",
+     "meeting_title": "Medford Bicycle Advisory Commission 09-25-24",
+     "title": "Advocacy for Municipal Overrides",
+     "label": "M21#6"
+    },
+    {
+     "video_id": "MCM00001669",
+     "t": 4585,
+     "date": "2024-12-18",
+     "base": "2024-12-19_MCM00001669",
+     "meeting_title": "Medford Bicycle Advisory Commission 12-18-24",
+     "title": "Infrastructure Updates and State Road Speed Limit Endorsement",
+     "label": "M22#6"
+    },
+    {
+     "video_id": "CAS00002074",
+     "t": 1149,
+     "date": "2025-03-26",
+     "base": "2025-04-01_CAS00002074",
+     "meeting_title": "Bicycle Advisory Commission 03/26/25",
+     "title": "Speed Camera Legislation Report",
+     "label": "M25#5"
+    },
+    {
+     "video_id": "CAS00002281",
+     "t": 1990,
+     "date": "2025-12-11",
+     "base": "2025-12-10_CAS00002281",
+     "meeting_title": "Bicycle Advisory Commission 12/11/25",
+     "title": "E-bike Safety and Education",
+     "label": "M30#6"
+    },
+    {
+     "video_id": "CAS00002473",
+     "t": 1456,
+     "date": "2026-06-24",
+     "base": "2026-06-30_CAS00002473",
+     "meeting_title": "Bicycle Advisory Commission 06/24/26",
+     "title": "Assignment of Goal Ownership",
+     "label": "M33#3"
+    },
+    {
+     "video_id": "CAS00002473",
+     "t": 4982,
+     "date": "2026-06-24",
+     "base": "2026-06-30_CAS00002473",
+     "meeting_title": "Bicycle Advisory Commission 06/24/26",
+     "title": "Infrastructure Issues and Legislation",
+     "label": "M33#8"
+    },
+    {
+     "video_id": "CAS00002492",
+     "t": 4275,
+     "date": "2026-07-22",
+     "base": "2026-07-23_CAS00002492",
+     "meeting_title": "Bicycle Advisory Commission 07/22/26",
+     "title": "Legislative Advocacy Petitions",
+     "label": "M34#10"
+    },
+    {
+     "video_id": "CAS00002535",
+     "t": 6895,
+     "date": "2026-09-23",
+     "base": "2026-09-25_CAS00002535",
+     "meeting_title": "Bicycle Advisory Commission 09/23/26",
+     "title": "Legislative Advocacy",
+     "label": "M36#12"
+    }
+   ]
+  },
+  {
+   "name": "Community outreach, rides, and public events",
+   "status": "ongoing",
+   "summary": "The commission regularly organized group rides and staffed information tables at community events, including the Tufts Park bike rodeo, Circle the Square, the Farmers Market Bike Fest, Tufts Community Day, the Harvest Your Energy Festival, and Bike to School Day caravans. Members coordinated with guest organizer Paul Morgan on large Halloween-themed family bike rides, while declining official commission participation in hands-on bike repairs and a 2025 kids bike swap pending City Solicitor guidance on legal liability. To maintain public communications, the commission renewed its website domain, audited online channels while declining to use Nextdoor, and formed working groups to replenish outreach supplies and update its website. In 2026, members participated in the North of Boston Coalition ride and the Medford Bike Bash, tabled drafting a formal social media response policy until January, and formed a media working group to explore newsletters and improved educational materials for tabling events.",
+   "citations": [
+    {
+     "video_id": "MCM00001132",
+     "t": 7061,
+     "date": "2022-04-27",
+     "base": "2024-08-06_MCM00001132",
+     "meeting_title": "Medford Bicycle Advisory Commission 04-27-22",
+     "title": "Helmet Distribution and Bike Rodeo Event",
+     "label": "M01#8"
+    },
+    {
+     "video_id": "MCM00001135",
+     "t": 300,
+     "date": "2022-06-29",
+     "base": "2024-08-06_MCM00001135",
+     "meeting_title": "Medford Bicycle Advisory Commission 06-29-22",
+     "title": "Announcements and Event Recaps",
+     "label": "M03#3"
+    },
+    {
+     "video_id": "MCM00001158",
+     "t": 326,
+     "date": "2022-07-27",
+     "base": "2024-08-07_MCM00001158",
+     "meeting_title": "Medford Bicycle Advisory Commission 07-27-22",
+     "title": "Website Domain Renewal",
+     "label": "M04#3"
+    },
+    {
+     "video_id": "MCM00001155",
+     "t": 6496,
+     "date": "2022-09-27",
+     "base": "2024-08-07_MCM00001155",
+     "meeting_title": "Medford Bicycle Advisory Commission 09-27-22",
+     "title": "Bike to School Day",
+     "label": "M06#8"
+    },
+    {
+     "video_id": "MCM00001143",
+     "t": 1099,
+     "date": "2023-10-25",
+     "base": "2024-08-07_MCM00001143",
+     "meeting_title": "Medford Bicycle Advisory Commission 10-25-23",
+     "title": "Halloween and Family Bike Ride Planning",
+     "label": "M17#3"
+    },
+    {
+     "video_id": "CAS00002070",
+     "t": 998,
+     "date": "2025-02-26",
+     "base": "2025-03-31_CAS00002070",
+     "meeting_title": "Bicycle Advisory Commission 02/26/25",
+     "title": "Communication and Social Media Strategy",
+     "label": "M24#5"
+    },
+    {
+     "video_id": "CAS00002074",
+     "t": 5823,
+     "date": "2025-03-26",
+     "base": "2025-04-01_CAS00002074",
+     "meeting_title": "Bicycle Advisory Commission 03/26/25",
+     "title": "Status of Online Communication Channels",
+     "label": "M25#12"
+    },
+    {
+     "video_id": "CAS00002580",
+     "t": 4331,
+     "date": "2025-04-30",
+     "base": "2026-10-26_CAS00002580",
+     "meeting_title": "Bicycle Advisory Commission 04/30/25",
+     "title": "Member Recruitment and Kids Bike Swap Liability",
+     "label": "M26#7"
+    },
+    {
+     "video_id": "MCM00001790",
+     "t": 586,
+     "date": "2025-07-30",
+     "base": "2025-07-31_MCM00001790",
+     "meeting_title": "Bicycle Advisory Commission Meeting 07/30/25",
+     "title": "Fall Family Bike Ride",
+     "label": "M27#4"
+    },
+    {
+     "video_id": "MCM00001790",
+     "t": 1419,
+     "date": "2025-07-30",
+     "base": "2025-07-31_MCM00001790",
+     "meeting_title": "Bicycle Advisory Commission Meeting 07/30/25",
+     "title": "Farmers Market and Outreach Working Group",
+     "label": "M27#5"
+    },
+    {
+     "video_id": "CAS00002367",
+     "t": 2353,
+     "date": "2026-02-25",
+     "base": "2026-04-02_CAS00002367",
+     "meeting_title": "Bicycle Advisory Commission 02/25/26",
+     "title": "Administrative Items and Working Groups",
+     "label": "M31#4"
+    },
+    {
+     "video_id": "CAS00002357",
+     "t": 1222,
+     "date": "2026-03-25",
+     "base": "2026-03-27_CAS00002357",
+     "meeting_title": "Bicycle Advisory Commission 03/25/26",
+     "title": "North of Boston Coalition Bike Ride",
+     "label": "M32#4"
+    },
+    {
+     "video_id": "CAS00002473",
+     "t": 3598,
+     "date": "2026-06-24",
+     "base": "2026-06-30_CAS00002473",
+     "meeting_title": "Bicycle Advisory Commission 06/24/26",
+     "title": "Event Recaps: Bike to Work Day and Bike Bash",
+     "label": "M33#6"
+    },
+    {
+     "video_id": "CAS00002535",
+     "t": 3477,
+     "date": "2026-09-23",
+     "base": "2026-09-25_CAS00002535",
+     "meeting_title": "Bicycle Advisory Commission 09/23/26",
+     "title": "Social Media Policy",
+     "label": "M36#6"
+    },
+    {
+     "video_id": "CAS00002585",
+     "t": 338,
+     "date": "2026-10-28",
+     "base": "2026-10-30_CAS00002585",
+     "meeting_title": "Bicycle Advisory Commission 10/28/26",
+     "title": "Commission Membership and Media Working Group",
+     "label": "M37#3"
+    },
+    {
+     "video_id": "CAS00002585",
+     "t": 1022,
+     "date": "2026-10-28",
+     "base": "2026-10-30_CAS00002585",
+     "meeting_title": "Bicycle Advisory Commission 10/28/26",
+     "title": "Event Recaps and Outreach Materials",
+     "label": "M37#4"
+    }
+   ]
+  },
+  {
+   "name": "Commission governance, membership, and strategic goals",
+   "status": "ongoing",
+   "summary": "At the start of the archive in April 2022, the commission reviewed its ad hoc status and elected Emily O'Brien as chair, Bruce Kulik as vice chair, and Daniel Nuzzo-Mueller as secretary, meeting remotely under extended state Open Meeting Law provisions. Member resignations and vacancies periodically left the body without a quorum—preventing formal votes in several meetings across all three terms—and prompted repeated recruitment drives. Leadership shifted in December 2024 with the election of Nuzzo-Mueller as chair and O'Brien as vice chair, followed by Kulik's approval as secretary; after Nuzzo-Mueller announced his resignation in July 2026, Chris Stivers was elected chair while vice chair and secretary elections were tabled. To focus its advocacy and assist Medford's transportation office—where members advocated filling vacant planner and engineer positions—the commission formally adopted a 2026 mission statement and five strategic goals in June 2026, requested expansion to 13 members, and began developing a simplified prioritized project list.",
+   "citations": [
+    {
+     "video_id": "MCM00001132",
+     "t": 0,
+     "date": "2022-04-27",
+     "base": "2024-08-06_MCM00001132",
+     "meeting_title": "Medford Bicycle Advisory Commission 04-27-22",
+     "title": "Remote Meeting Statement",
+     "label": "M01#1"
+    },
+    {
+     "video_id": "MCM00001132",
+     "t": 1224,
+     "date": "2022-04-27",
+     "base": "2024-08-06_MCM00001132",
+     "meeting_title": "Medford Bicycle Advisory Commission 04-27-22",
+     "title": "Commission Orientation and Member Introductions",
+     "label": "M01#4"
+    },
+    {
+     "video_id": "MCM00001132",
+     "t": 5266,
+     "date": "2022-04-27",
+     "base": "2024-08-06_MCM00001132",
+     "meeting_title": "Medford Bicycle Advisory Commission 04-27-22",
+     "title": "Election of Commission Officers",
+     "label": "M01#5"
+    },
+    {
+     "video_id": "MCM00001158",
+     "t": 123,
+     "date": "2022-07-27",
+     "base": "2024-08-07_MCM00001158",
+     "meeting_title": "Medford Bicycle Advisory Commission 07-27-22",
+     "title": "Call to Order and Roll Call",
+     "label": "M04#2"
+    },
+    {
+     "video_id": "MCM00001145",
+     "t": 54,
+     "date": "2023-12-13",
+     "base": "2024-08-07_MCM00001145",
+     "meeting_title": "Medford Bicycle Advisory Commission 12-13-23",
+     "title": "Quorum Check",
+     "label": "M18#2"
+    },
+    {
+     "video_id": "MCM00001669",
+     "t": 1552,
+     "date": "2024-12-18",
+     "base": "2024-12-19_MCM00001669",
+     "meeting_title": "Medford Bicycle Advisory Commission 12-18-24",
+     "title": "Election of Officers",
+     "label": "M22#3"
+    },
+    {
+     "video_id": "MCM00001722",
+     "t": 45,
+     "date": "2025-01-29",
+     "base": "2025-01-30_MCM00001722",
+     "meeting_title": "Medford Bicycle Advisory Commission 01-29-25",
+     "title": "Call to Order and Quorum",
+     "label": "M23#1"
+    },
+    {
+     "video_id": "CAS00002074",
+     "t": 674,
+     "date": "2025-03-26",
+     "base": "2025-04-01_CAS00002074",
+     "meeting_title": "Bicycle Advisory Commission 03/26/25",
+     "title": "Formal Approval of Secretary and Recorder",
+     "label": "M25#2"
+    },
+    {
+     "video_id": "CAS00002281",
+     "t": 1131,
+     "date": "2025-12-11",
+     "base": "2025-12-10_CAS00002281",
+     "meeting_title": "Bicycle Advisory Commission 12/11/25",
+     "title": "Transportation Planning Personnel Advocacy",
+     "label": "M30#4"
+    },
+    {
+     "video_id": "CAS00002357",
+     "t": 4350,
+     "date": "2026-03-25",
+     "base": "2026-03-27_CAS00002357",
+     "meeting_title": "Bicycle Advisory Commission 03/25/26",
+     "title": "2026 Goals and Mission Statement",
+     "label": "M32#10"
+    },
+    {
+     "video_id": "CAS00002473",
+     "t": 381,
+     "date": "2026-06-24",
+     "base": "2026-06-30_CAS00002473",
+     "meeting_title": "Bicycle Advisory Commission 06/24/26",
+     "title": "Adoption of Mission Statement and 2026 Goals",
+     "label": "M33#2"
+    },
+    {
+     "video_id": "CAS00002473",
+     "t": 2613,
+     "date": "2026-06-24",
+     "base": "2026-06-30_CAS00002473",
+     "meeting_title": "Bicycle Advisory Commission 06/24/26",
+     "title": "Commission Membership and Officer Nominations",
+     "label": "M33#4"
+    },
+    {
+     "video_id": "CAS00002492",
+     "t": 145,
+     "date": "2026-07-22",
+     "base": "2026-07-23_CAS00002492",
+     "meeting_title": "Bicycle Advisory Commission 07/22/26",
+     "title": "Chair Resignation Announcement",
+     "label": "M34#2"
+    },
+    {
+     "video_id": "CAS00002492",
+     "t": 1293,
+     "date": "2026-07-22",
+     "base": "2026-07-23_CAS00002492",
+     "meeting_title": "Bicycle Advisory Commission 07/22/26",
+     "title": "Election of New Chair",
+     "label": "M34#4"
+    },
+    {
+     "video_id": "CAS00002492",
+     "t": 1583,
+     "date": "2026-07-22",
+     "base": "2026-07-23_CAS00002492",
+     "meeting_title": "Bicycle Advisory Commission 07/22/26",
+     "title": "Vice Chair and Secretary Positions",
+     "label": "M34#5"
+    },
+    {
+     "video_id": "CAS00002510",
+     "t": 0,
+     "date": "2026-08-27",
+     "base": "2026-08-28_CAS00002510",
+     "meeting_title": "Bicycle Advisory Commission 08/27/26",
+     "title": "Call to Order and Administrative Tabled Items",
+     "label": "M35#1"
+    },
+    {
+     "video_id": "CAS00002535",
+     "t": 1008,
+     "date": "2026-09-23",
+     "base": "2026-09-25_CAS00002535",
+     "meeting_title": "Bicycle Advisory Commission 09/23/26",
+     "title": "Commission Goals Review",
+     "label": "M36#4"
+    },
+    {
+     "video_id": "CAS00002535",
+     "t": 5221,
+     "date": "2026-09-23",
+     "base": "2026-09-25_CAS00002535",
+     "meeting_title": "Bicycle Advisory Commission 09/23/26",
+     "title": "Membership Vacancies and Recruitment",
+     "label": "M36#9"
     }
    ]
   }
@@ -462,16 +1153,25 @@
  "periods": [
   {
    "period": "2022-2023 term",
-   "narrative": "The commission elected officers, established frameworks for the citywide bike plan, reviewed street redesigns, and initiated equipment distribution programs. Members also engaged in advocacy regarding state road safety reviews and Bluebikes station expansion.",
+   "narrative": "The commission onboarded new members, elected officers, and focused on early bike lane plans for Winthrop, Salem, and Green Line Extension corridors alongside a draft citywide bike plan, Vision Zero concepts, and a cycling safety ordinance. It also distributed bike lights and helmets at community events, advocated for bike racks and Bluebikes expansion, and sent safety letters to city and state officials following local crashes.",
    "citations": [
     {
      "video_id": "MCM00001132",
-     "t": null,
+     "t": 5266,
      "date": "2022-04-27",
      "base": "2024-08-06_MCM00001132",
      "meeting_title": "Medford Bicycle Advisory Commission 04-27-22",
-     "title": "Medford Bicycle Advisory Commission 04-27-22",
-     "label": "M01"
+     "title": "Election of Commission Officers",
+     "label": "M01#5"
+    },
+    {
+     "video_id": "MCM00001153",
+     "t": 528,
+     "date": "2022-05-25",
+     "base": "2024-08-07_MCM00001153",
+     "meeting_title": "Medford Bicycle Advisory Commission 05-25-22",
+     "title": "Salem Street Bike Lanes",
+     "label": "M02#4"
     },
     {
      "video_id": "MCM00001135",
@@ -481,6 +1181,24 @@
      "meeting_title": "Medford Bicycle Advisory Commission 06-29-22",
      "title": "Citywide Bike Plan Development",
      "label": "M03#9"
+    },
+    {
+     "video_id": "MCM00001135",
+     "t": 5244,
+     "date": "2022-06-29",
+     "base": "2024-08-06_MCM00001135",
+     "meeting_title": "Medford Bicycle Advisory Commission 06-29-22",
+     "title": "Complete Streets and Cycling Safety Ordinance",
+     "label": "M03#11"
+    },
+    {
+     "video_id": "MCM00001155",
+     "t": 286,
+     "date": "2022-09-27",
+     "base": "2024-08-07_MCM00001155",
+     "meeting_title": "Medford Bicycle Advisory Commission 09-27-22",
+     "title": "Uncontrolled Intersections and Letter to the City",
+     "label": "M06#3"
     },
     {
      "video_id": "MCM00001136",
@@ -499,13 +1217,40 @@
      "meeting_title": "Medford Bicycle Advisory Commission 12-07-22",
      "title": "Bluebikes Grant Support",
      "label": "M08#3"
+    },
+    {
+     "video_id": "MCM00001137",
+     "t": 4276,
+     "date": "2023-07-05",
+     "base": "2024-08-06_MCM00001137",
+     "meeting_title": "Medford Bicycle Advisory Commission 07-05-23",
+     "title": "Wellington Circle Redesign Study Comments",
+     "label": "M13#6"
+    },
+    {
+     "video_id": "MCM00001130",
+     "t": 3440,
+     "date": "2023-09-27",
+     "base": "2024-08-06_MCM00001130",
+     "meeting_title": "Medford Bicycle Advisory Commission 09-27-23",
+     "title": "Bike Rack Grant and Private Guidelines",
+     "label": "M16#4"
     }
    ]
   },
   {
    "period": "2024-2025 term",
-   "narrative": "The commission created working groups to address driver harassment and road safety, marked the opening of the Clippership Connector, and expanded public gear distribution. Members also advocated for lowered state road speed limits and urged the city to fill vacant transportation planning roles.",
+   "narrative": "The commission transitioned leadership and adopted formal citywide bicycle recommendations while responding to road rage and winter snow-removal concerns by forming police working groups and advocating for 25-mile-per-hour state road speed limits and automated enforcement bills. It also reviewed MassDOT's South and Main Street project, pushed back against dismount signs and DCR rotary markings as the Clippership Connector opened, and laid plans for 2026 strategic goals.",
    "citations": [
+    {
+     "video_id": "MCM00001838",
+     "t": 1455,
+     "date": "2024-07-31",
+     "base": "2026-12-28_MCM00001838",
+     "meeting_title": "Bicycle Advisory Commission 07-31-24",
+     "title": "Adoption of Citywide Bicycle Recommendations",
+     "label": "M19#3"
+    },
     {
      "video_id": "MCM00001544",
      "t": 2731,
@@ -513,7 +1258,16 @@
      "base": "2024-09-26_MCM00001544",
      "meeting_title": "Medford Bicycle Advisory Commission 09-25-24",
      "title": "Working Group on Aggressive Driving",
-     "label": "M19#4"
+     "label": "M21#4"
+    },
+    {
+     "video_id": "MCM00001669",
+     "t": 1552,
+     "date": "2024-12-18",
+     "base": "2024-12-19_MCM00001669",
+     "meeting_title": "Medford Bicycle Advisory Commission 12-18-24",
+     "title": "Election of Officers",
+     "label": "M22#3"
     },
     {
      "video_id": "MCM00001669",
@@ -522,31 +1276,58 @@
      "base": "2024-12-19_MCM00001669",
      "meeting_title": "Medford Bicycle Advisory Commission 12-18-24",
      "title": "Infrastructure Updates and State Road Speed Limit Endorsement",
-     "label": "M20#6"
+     "label": "M22#6"
+    },
+    {
+     "video_id": "CAS00002074",
+     "t": 1149,
+     "date": "2025-03-26",
+     "base": "2025-04-01_CAS00002074",
+     "meeting_title": "Bicycle Advisory Commission 03/26/25",
+     "title": "Speed Camera Legislation Report",
+     "label": "M25#5"
+    },
+    {
+     "video_id": "CAS00002580",
+     "t": 542,
+     "date": "2025-04-30",
+     "base": "2026-10-26_CAS00002580",
+     "meeting_title": "Bicycle Advisory Commission 04/30/25",
+     "title": "South and Main Street Intersection Project Review",
+     "label": "M26#3"
     },
     {
      "video_id": "MCM00001790",
-     "t": 343,
+     "t": 3945,
      "date": "2025-07-30",
      "base": "2025-07-31_MCM00001790",
      "meeting_title": "Bicycle Advisory Commission Meeting 07/30/25",
-     "title": "Announcements",
-     "label": "M22#3"
+     "title": "Clippership Connector Access and Wayfinding",
+     "label": "M27#9"
+    },
+    {
+     "video_id": "MCM00001804",
+     "t": 5888,
+     "date": "2025-09-03",
+     "base": "2025-09-04_MCM00001804",
+     "meeting_title": "Medford Bicycle Advisory Commission 09-03-25",
+     "title": "Route 60 Rotary Repainting",
+     "label": "M28#9"
     },
     {
      "video_id": "CAS00002281",
-     "t": 1131,
+     "t": 611,
      "date": "2025-12-11",
      "base": "2025-12-10_CAS00002281",
      "meeting_title": "Bicycle Advisory Commission 12/11/25",
-     "title": "Transportation Planning Personnel Advocacy",
-     "label": "M25#4"
+     "title": "Commission Goals and Procedures",
+     "label": "M30#3"
     }
    ]
   },
   {
    "period": "2026-2027 term",
-   "narrative": "The commission established formal strategic goals, approved specific locations for dozens of new city bike racks, and organized snow removal advocacy. The body focused heavily on evaluating cross-section recommendations for the Boston Avenue bikeway design.",
+   "narrative": "The commission adopted a 2026 mission statement and strategic goals, elected Chris Stivers as chair after Daniel Nuzzo-Mueller's resignation, and moved forward on installing 65 grant-funded bike racks, purchasing 960 bike lights, and documenting state winter maintenance gaps. Its most recent work centered on police safety collaboration following serious crashes, regional path and bridge updates, and voting on prioritized protected bikeway recommendations for Tufts University's Boston Avenue corridor.",
    "citations": [
     {
      "video_id": "CAS00002367",
@@ -555,7 +1336,7 @@
      "base": "2026-04-02_CAS00002367",
      "meeting_title": "Bicycle Advisory Commission 02/25/26",
      "title": "Bike Rack Planning and Installation",
-     "label": "M26#1"
+     "label": "M31#1"
     },
     {
      "video_id": "CAS00002367",
@@ -564,7 +1345,7 @@
      "base": "2026-04-02_CAS00002367",
      "meeting_title": "Bicycle Advisory Commission 02/25/26",
      "title": "Snow Removal Advocacy and Infrastructure Maintenance",
-     "label": "M26#2"
+     "label": "M31#2"
     },
     {
      "video_id": "CAS00002473",
@@ -573,7 +1354,43 @@
      "base": "2026-06-30_CAS00002473",
      "meeting_title": "Bicycle Advisory Commission 06/24/26",
      "title": "Adoption of Mission Statement and 2026 Goals",
-     "label": "M28#2"
+     "label": "M33#2"
+    },
+    {
+     "video_id": "CAS00002492",
+     "t": 1293,
+     "date": "2026-07-22",
+     "base": "2026-07-23_CAS00002492",
+     "meeting_title": "Bicycle Advisory Commission 07/22/26",
+     "title": "Election of New Chair",
+     "label": "M34#4"
+    },
+    {
+     "video_id": "CAS00002492",
+     "t": 2697,
+     "date": "2026-07-22",
+     "base": "2026-07-23_CAS00002492",
+     "meeting_title": "Bicycle Advisory Commission 07/22/26",
+     "title": "Road Safety Advocacy and Police Engagement",
+     "label": "M34#9"
+    },
+    {
+     "video_id": "CAS00002535",
+     "t": 3814,
+     "date": "2026-09-23",
+     "base": "2026-09-25_CAS00002535",
+     "meeting_title": "Bicycle Advisory Commission 09/23/26",
+     "title": "Bicycle Light Purchase Approval",
+     "label": "M36#7"
+    },
+    {
+     "video_id": "CAS00002585",
+     "t": 2658,
+     "date": "2026-10-28",
+     "base": "2026-10-30_CAS00002585",
+     "meeting_title": "Bicycle Advisory Commission 10/28/26",
+     "title": "Greenway and Bridge Project Updates",
+     "label": "M37#5"
     },
     {
      "video_id": "CAS00002606",
@@ -582,26 +1399,35 @@
      "base": "2026-11-19_CAS00002606",
      "meeting_title": "Bicycle Advisory Commission 11/17/26",
      "title": "Boston Avenue Design Recommendations",
-     "label": "M33#3"
+     "label": "M38#3"
+    },
+    {
+     "video_id": "CAS00002606",
+     "t": 7710,
+     "date": "2026-11-17",
+     "base": "2026-11-19_CAS00002606",
+     "meeting_title": "Bicycle Advisory Commission 11/17/26",
+     "title": "Boston Avenue Working Group",
+     "label": "M38#4"
     }
    ]
   }
  ],
  "dropped": 0,
  "coverage": {
-  "citations": 56,
-  "meetings_cited": 26,
-  "of_meetings": 33,
-  "max_share": 0.071,
-  "even_share": 0.0303,
-  "concentration_ratio": 2.34,
-  "most_cited": "MCM00001135",
+  "citations": 147,
+  "meetings_cited": 38,
+  "of_meetings": 38,
+  "max_share": 0.061,
+  "even_share": 0.0263,
+  "concentration_ratio": 2.32,
+  "most_cited": "CAS00002535",
   "periods_covered": 3,
   "of_periods": 3
  },
  "usage": {
-  "input_tokens": 14911,
-  "output_tokens": 1692,
-  "model_version": "gemini-3.6-flash"
+  "input_tokens": 17403,
+  "output_tokens": 4227,
+  "model_version": "gemini-4-hydrogen"
  }
 }
