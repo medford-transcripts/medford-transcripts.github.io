@@ -1,0 +1,70 @@
+{
+ "video_id": "CAS00001777",
+ "provider": "gemini",
+ "generated_at": "2026-12-30T17:11:24Z",
+ "model": "gemini-3.8-flash",
+ "model_requested": "gemini",
+ "transcript_sha": "1a87f6ddf9cb11d8",
+ "subject": "Black Men's Mental Health and Wellbeing",
+ "overview": "The Medford Office of Outreach and Prevention hosted the final session of its Black Health Series, focusing on mental health challenges, trauma, and wellness among Black men. Guest speaker Mimi Gardner led an interactive presentation, a guided mindfulness exercise, and an open community discussion on access to care.",
+ "items": [
+  {
+   "title": "Welcome and Speaker Introduction",
+   "t": 5,
+   "summary": "Health Equity Coordinator Sophie Antoine-Jane Felix opened the final installment of the Black Health Series and introduced guest speaker Mimi Gardner of Neighbor Health.",
+   "speakers": [
+    "MCM00000940_SPEAKER_03"
+   ]
+  },
+  {
+   "title": "Presentation on Men's Mental Health and Wellbeing",
+   "t": 140,
+   "summary": "Mimi Gardner presented on mental duress, trauma, suicide risk, and societal barriers preventing men of color from seeking mental health care, engaging attendees in a discussion on redefining manhood.",
+   "speakers": [
+    "SPEAKER_03",
+    "SPEAKER_09",
+    "SPEAKER_10",
+    "SPEAKER_01",
+    "SPEAKER_05",
+    "SPEAKER_11"
+   ]
+  },
+  {
+   "title": "Guided Mindfulness and Breathing Exercise",
+   "t": 2426,
+   "summary": "Gardner led the audience through a five-minute deep-breathing and visualization exercise demonstrating accessible stress reduction techniques.",
+   "speakers": [
+    "SPEAKER_02",
+    "SPEAKER_03"
+   ]
+  },
+  {
+   "title": "Audience Discussion and Q&A",
+   "t": 2887,
+   "summary": "Attendees discussed supporting loved ones in crisis, addiction recovery, local housing affordability, and the shortage of clinicians of color.",
+   "speakers": [
+    "SPEAKER_03",
+    "SPEAKER_07",
+    "SPEAKER_05",
+    "SPEAKER_09",
+    "SPEAKER_10",
+    "SPEAKER_01",
+    "MCM00000940_SPEAKER_03"
+   ]
+  },
+  {
+   "title": "Closing Remarks",
+   "t": 3641,
+   "summary": "Sophie Antoine-Jane Felix concluded the series and invited community members to propose topics for future outreach programming through the Medford Health Department.",
+   "speakers": [
+    "MCM00000940_SPEAKER_03"
+   ]
+  }
+ ],
+ "dropped": 0,
+ "usage": {
+  "input_tokens": 20181,
+  "output_tokens": 572,
+  "model_version": "gemini-3.8-flash"
+ }
+}
