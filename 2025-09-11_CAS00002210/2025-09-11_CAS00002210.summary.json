@@ -1,17 +1,17 @@
 {
  "video_id": "CAS00002210",
  "provider": "gemini",
- "generated_at": "2026-12-30T23:08:03Z",
- "model": "gemini-4-hydrogen",
+ "generated_at": "2026-12-31T00:08:02Z",
+ "model": "gemini-3.6-flash",
  "model_requested": "gemini",
- "transcript_sha": "263acc882dee2aea",
+ "transcript_sha": "1faa8c9013fe360b",
  "subject": "",
- "overview": "The Medford Bicycle Advisory Commission approved past minutes, examined infrastructure and enforcement lessons from recent fatal cyclist crashes in Cambridge, and heard city updates on new bike lanes and Bluebike stations. Members also formed a working group to draft a formal priorities list and discussed upcoming outreach events, bike light distribution, and member recruitment.",
+ "overview": "The Medford Bicycle Advisory Commission evaluated local intersection safety following recent fatal cyclist crashes in Cambridge, reviewed city bike lane and Bluebikes expansion updates, and discussed creating a formal citywide bicycle advocacy priority list.",
  "items": [
   {
    "title": "Approval of Minutes",
-   "t": 157,
-   "summary": "Approved the May 13 and June 5 meeting minutes after briefly discussing whether minutes from a meeting without quorum could be approved.",
+   "t": 155,
+   "summary": "The commission approved the meeting minutes for May 13, 2024, and June 5, 2024.",
    "speakers": [
     "Daniel Nuzzo-Mueller",
     "Emily O'Brien",
@@ -21,70 +21,88 @@
    ]
   },
   {
-   "title": "Cambridge Cyclist Fatalities and Medford Intersection Safety",
-   "t": 269,
-   "summary": "Commissioners and city traffic engineer Todd Blake discussed lessons for Medford from two fatal right-hook crashes involving box trucks in Cambridge, weighing the trade-offs of placing bike lanes to the left or right of right-turn lanes. Blake noted an active request to DCR to move curbside bike lanes between through and right-turn lanes on Fellsway West at Fulton and Salem Streets, while members raised concerns about limited traffic enforcement on state-controlled roads.",
+   "title": "Discussion of Cambridge Cyclist Fatalities and Intersection Design",
+   "t": 274,
+   "summary": "Commission members and city staff analyzed two recent fatal right-hook cyclist crashes in Cambridge, discussing signal options, truck conflicts, and design lessons applicable to Medford intersections.",
    "speakers": [
     "Emily O'Brien",
     "Jared Powell",
+    "Jenny Graham",
     "Bruce Kulik",
     "Ernie Meunier",
     "Daniel Fairchild",
-    "Daniel Nuzzo-Mueller",
+    "Milva McDonald",
     "Todd Blake"
    ]
   },
   {
-   "title": "City Bike Lane and Bluebikes Updates",
+   "title": "Bicycle Infrastructure and Bluebikes Expansion Updates",
    "t": 2576,
-   "summary": "Todd Blake reported newly approved bike lanes on Albion and Dexter Streets, four off-road year-round Bluebike stations planned for this summer, and bike lane additions on Middlesex Avenue from private development, while noting legal hurdles for placing Bluebikes at private shopping centers and ongoing follow-up with MassDOT on the Route 16 bridge detour.",
+   "summary": "Transportation Director Todd Blake reported on approved bike lanes on Albion and Dexter Streets and detailed four upcoming off-road Bluebikes station locations.",
    "speakers": [
     "Todd Blake",
-    "Emily O'Brien"
+    "Emily O'Brien",
+    "Milva McDonald"
    ]
   },
   {
-   "title": "Farmers Market Tabling and Event Recap",
+   "title": "Community Events and Clipper Ship Connector",
    "t": 3089,
-   "summary": "Confirmed plans to staff a table at the July 25 Medford Farmers Market and reviewed a recent square outreach event where about 10 bike light kits were distributed, with members urged to follow through on tabling commitments.",
+   "summary": "Members discussed logistics and bike light distribution for the July 25 Farmers Market and reviewed turnout from a recent community outreach event.",
    "speakers": [
     "Emily O'Brien",
     "Daniel Nuzzo-Mueller",
-    "Ernie Meunier",
-    "Daniel Fairchild",
-    "Jared Powell"
-   ]
-  },
-  {
-   "title": "Commission Priorities List and Working Group",
-   "t": 3618,
-   "summary": "Formed a working group of Emily O'Brien, Daniel Nuzzo-Mueller, and Jared Powell to compile member proposals into a concise priority list covering bike racks, traffic enforcement, state road jurisdiction, and school helmet initiatives for future approval and annual tracking.",
-   "speakers": [
-    "Emily O'Brien",
+    "Milva McDonald",
     "Jared Powell",
     "Ernie Meunier",
     "Daniel Fairchild",
+    "Doug Packer"
+   ]
+  },
+  {
+   "title": "Development of City Advocacy Priorities List",
+   "t": 3622,
+   "summary": "The commission discussed compiling a structured list of citywide bicycle infrastructure, enforcement, and education priorities to regularly present to city leaders.",
+   "speakers": [
+    "Emily O'Brien",
+    "Milva McDonald",
+    "Daniel Fairchild",
+    "Jared Powell",
+    "Ernie Meunier",
     "Bruce Kulik",
     "Daniel Nuzzo-Mueller"
    ]
   },
   {
-   "title": "Membership, Bike Light Distribution, and Next Meeting",
+   "title": "Commission Membership and Bike Light Distribution",
    "t": 6155,
-   "summary": "Discussed recruiting two to three new members after a resignation reduced membership to 11, heard an update from Ernie Meunier on distributing about 120 bike lights to schools, and agreed to decide the next meeting date in late July or early August by email.",
+   "summary": "Members discussed recruiting candidates to fill commission vacancies and received an update on recent bike light distributions to local schools.",
    "speakers": [
     "Emily O'Brien",
+    "Daniel Fairchild",
     "Daniel Nuzzo-Mueller",
     "Jared Powell",
     "Ernie Meunier",
-    "Daniel Fairchild"
+    "Milva McDonald"
+   ]
+  },
+  {
+   "title": "Meeting Schedule and Outreach",
+   "t": 6405,
+   "summary": "The commission discussed adjusting the July meeting date to align with the Farmers Market and resuming meeting notices on social media.",
+   "speakers": [
+    "Milva McDonald",
+    "Emily O'Brien",
+    "Ernie Meunier",
+    "Daniel Nuzzo-Mueller",
+    "Jared Powell"
    ]
   }
  ],
  "dropped": 0,
  "usage": {
-  "input_tokens": 36897,
-  "output_tokens": 741,
-  "model_version": "gemini-4-hydrogen"
+  "input_tokens": 36576,
+  "output_tokens": 863,
+  "model_version": "gemini-3.6-flash"
  }
 }
