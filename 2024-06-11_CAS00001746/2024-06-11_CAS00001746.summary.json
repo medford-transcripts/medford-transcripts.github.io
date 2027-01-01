@@ -1,0 +1,84 @@
+{
+ "video_id": "CAS00001746",
+ "provider": "gemini",
+ "generated_at": "2027-01-01T07:08:10Z",
+ "model": "gemini-4-hydrogen",
+ "model_requested": "gemini",
+ "transcript_sha": "5a38dfe698eb5786",
+ "subject": "Memorial Day Ceremony",
+ "overview": "Medford held its 2024 Memorial Day ceremony at Oak Grove Cemetery to honor fallen service members, veterans, and Gold Star families. The program included invocations, speeches from city and veterans officials, historical readings, musical performances, and the decoration of graves.",
+ "items": [
+  {
+   "title": "Opening, Posting of Colors, National Anthem, and Invocation",
+   "t": 27,
+   "summary": "Police Chief Jack Buckley opened the ceremony, followed by the Medford Police and Fire Honor Guards posting the colors, the Girl Scouts and Boy Scouts leading the Pledge of Allegiance, Stacey Clayton singing \"The Star-Spangled Banner,\" and Reverend Matt Razor delivering the invocation.",
+   "speakers": [
+    "Jack Buckley",
+    "Stacey Clayton",
+    "Matt Razor"
+   ]
+  },
+  {
+   "title": "Mayor's Remarks and Guest Introductions",
+   "t": 295,
+   "summary": "Mayor Breanna Lungo-Koehn welcomed attending city and state officials, thanked American Legion Post 45 volunteers and Veterans Services Director Veronica Shaw, and honored fallen heroes, veterans, and Gold Star families.",
+   "speakers": [
+    "Breanna Lungo-Koehn"
+   ]
+  },
+  {
+   "title": "Veterans Services Director's Address and Marching Band Performance",
+   "t": 466,
+   "summary": "Director of Veterans Services Veronica Shaw delivered the Memorial Day address honoring fallen Medford residents Corporal Pimentel, First Lieutenant John S. Messina, and Private First Class Vincent A. Mottola, followed by the Medford High School Marching Band performing \"The Battle Hymn of the Republic.\"",
+   "speakers": [
+    "Veronica Shaw"
+   ]
+  },
+  {
+   "title": "Reading of General Order No. 11 and Musical Selection",
+   "t": 795,
+   "summary": "Fire Chief Todd Evans read General John A. Logan's General Order No. 11 from May 5, 1868, and Stacey Clayton sang \"You'll Never Walk Alone.\"",
+   "speakers": [
+    "Todd Evans",
+    "Stacey Clayton"
+   ]
+  },
+  {
+   "title": "City Council Remarks",
+   "t": 1157,
+   "summary": "City Councilor Matt Leming spoke on military service, the challenges faced by service members and their families, and the sacrifice of the 8,000 service members buried at Oak Grove Cemetery.",
+   "speakers": [
+    "Matt Leming"
+   ]
+  },
+  {
+   "title": "Memorial Day Proclamation",
+   "t": 1378,
+   "summary": "The Massachusetts governor's Memorial Day Proclamation designating May 27, 2024 as Memorial Day was read at the podium.",
+   "speakers": []
+  },
+  {
+   "title": "American Legion Remarks and Marching Band Performance",
+   "t": 1489,
+   "summary": "Donald McMasolino of American Legion Post 45 reflected on the more than 9,000 veterans buried at Oak Grove Cemetery and thanked grave-decorating volunteers, followed by the Medford High School Marching Band performing \"America the Beautiful.\"",
+   "speakers": [
+    "Donald McMasolino"
+   ]
+  },
+  {
+   "title": "Decoration of Graves, Benediction, Taps, and Closing",
+   "t": 1791,
+   "summary": "Mayor Breanna Lungo-Koehn and Director Veronica Shaw decorated the graves, Reverend Matt Razor offered the benediction, Brian Hilliard performed \"Taps,\" and the Honor Guards retired the colors to conclude the service.",
+   "speakers": [
+    "Jack Buckley",
+    "Matt Razor"
+   ]
+  }
+ ],
+ "dropped": 0,
+ "usage": {
+  "input_tokens": 6905,
+  "output_tokens": 882,
+  "model_version": "gemini-4-hydrogen"
+ }
+}
