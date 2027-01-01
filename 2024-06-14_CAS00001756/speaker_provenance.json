@@ -1,0 +1,18 @@
+{
+    "SPEAKER_01": {
+        "value": "CAS00002476_SPEAKER_04",
+        "source": "embedding_match",
+        "score": 0.9222968245710912,
+        "from": "CAS00002035_SPEAKER_00",
+        "at": "2027-01-01T00:48:34Z",
+        "previous": "SPEAKER_01"
+    },
+    "SPEAKER_03": {
+        "value": "Crowd",
+        "source": "embedding_match",
+        "score": 0.9846041928910076,
+        "from": "CAS00002035_SPEAKER_01",
+        "at": "2027-01-01T00:48:34Z",
+        "previous": "SPEAKER_03"
+    }
+}
