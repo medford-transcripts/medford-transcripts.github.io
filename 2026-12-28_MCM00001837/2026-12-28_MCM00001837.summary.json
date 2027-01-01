@@ -1,0 +1,64 @@
+{
+ "video_id": "MCM00001837",
+ "provider": "gemini",
+ "generated_at": "2027-01-01T16:10:08Z",
+ "model": "gemini-3.8-flash",
+ "model_requested": "gemini",
+ "transcript_sha": "5c758e4bc69f5574",
+ "subject": "",
+ "overview": "The commission met without a quorum to discuss upcoming community cycling events, bike infrastructure design speeds, and municipal updates on four-foot passing signs and MassDOT roadway projects. No formal votes or actions were taken.",
+ "items": [
+  {
+   "title": "Quorum and Announcements",
+   "t": 109,
+   "summary": "The commission noted the absence of a quorum and proceeded with informal discussion without taking formal votes.",
+   "speakers": [
+    "Emily O'Brien",
+    "Daniel Nuzzo-Mueller",
+    "Jared Powell",
+    "Daniel Fairchild"
+   ]
+  },
+  {
+   "title": "Upcoming Events and Outreach",
+   "t": 226,
+   "summary": "Members coordinated volunteer coverage and equipment for tabling at Circle the Square and the July bike-themed Farmers Market, and shared information about an upcoming multi-path family ride.",
+   "speakers": [
+    "Jared Powell",
+    "Emily O'Brien",
+    "Daniel Nuzzo-Mueller",
+    "Daniel Fairchild"
+   ]
+  },
+  {
+   "title": "Bicycle Speeds and Infrastructure Design",
+   "t": 923,
+   "summary": "The commission reviewed written comments from absent member Bruce Kulik regarding the risks of designing bike facilities that force transportation cyclists to travel at pedestrian speeds or create conflicts on shared sidewalks.",
+   "speakers": [
+    "Emily O'Brien",
+    "Jenny Graham",
+    "Jared Powell",
+    "Daniel Fairchild"
+   ]
+  },
+  {
+   "title": "City Transportation Updates",
+   "t": 2235,
+   "summary": "Director of Traffic and Transportation Todd Blake discussed locations for new four-foot passing law signs, upcoming bike share station expansions, public feedback on MassDOT's Main Street corridor project, and pedestrian and bike detour signage under I-93.",
+   "speakers": [
+    "Todd Blake",
+    "Emily O'Brien",
+    "Jared Powell",
+    "Daniel Fairchild",
+    "Jenny Graham",
+    "Kaitlin Robinson"
+   ]
+  }
+ ],
+ "dropped": 0,
+ "usage": {
+  "input_tokens": 30458,
+  "output_tokens": 448,
+  "model_version": "gemini-3.8-flash"
+ }
+}
