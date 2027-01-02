@@ -1,0 +1,26 @@
+{
+    "SPEAKER_00": {
+        "value": "John Intoppa",
+        "source": "embedding_match",
+        "score": 0.9967246801548793,
+        "from": "MCM00000879_SPEAKER_01",
+        "at": "2027-01-02T17:28:47Z",
+        "previous": "SPEAKER_00"
+    },
+    "SPEAKER_01": {
+        "value": "Erika Reinfeld",
+        "source": "embedding_match",
+        "score": 0.9994941393051661,
+        "from": "MCM00000879_SPEAKER_02",
+        "at": "2027-01-02T17:28:47Z",
+        "previous": "SPEAKER_01"
+    },
+    "SPEAKER_02": {
+        "value": "Paul Ruseau",
+        "source": "embedding_match",
+        "score": 0.999611908345286,
+        "from": "MCM00000879_SPEAKER_00",
+        "at": "2027-01-02T17:28:47Z",
+        "previous": "SPEAKER_02"
+    }
+}
